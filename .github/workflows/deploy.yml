@@ -40,6 +40,7 @@ jobs:
           cp *.png dist/
           cp sitemap.xml robots.txt dist/
           cp -R assets planos admin missao dist/
+          cp -R lucas dist/
           node tools/check_dist.mjs
           touch dist/.nojekyll
           printf '%s\n' 'ppmt.novabytesolucoes.com.br' > dist/CNAME

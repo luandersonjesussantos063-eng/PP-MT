@@ -191,3 +191,4 @@ body{padding-bottom:calc(var(--mf-bottom-nav) + var(--mf-safe-bottom,env(safe-ar
 .contest-card:hover{border-color:var(--mint);background:#2c3179}.contest-card:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 .contest-card strong{font-size:20px;line-height:1.25}.contest-card small{color:var(--dim);font-size:14px}.contest-code{font-weight:800;font-size:12px;letter-spacing:.1em;color:var(--mint)}
 @media(max-width:380px){.contest-choice{gap:8px}.contest-card{padding:16px 12px}.contest-card strong{font-size:18px}}
+.profile-extra{grid-column:1/-1;text-decoration:none;padding:16px 12px!important;border-color:#ff8fa3}.profile-extra strong{color:#ff8fa3}
