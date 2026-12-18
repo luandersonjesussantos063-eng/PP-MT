@@ -258,7 +258,7 @@ const Q=[
 {id:"l25",m:"L",t:"Organização administrativa",q:"A sociedade de economia mista caracteriza-se por:",a:["ser pessoa jurídica de direito privado, sob a forma de sociedade anônima, com a maioria das ações com direito a voto pertencentes ao ente público","ser pessoa jurídica de direito público, criada diretamente por lei","ter capital exclusivamente público","integrar a administração direta"],e:"A empresa pública tem capital 100% público e pode ter qualquer forma societária; a sociedade de economia mista mistura capital, mas o controle é público e a forma é S.A.",b:"Administração indireta"},
 {id:"l26",m:"L",t:"Poderes",q:"Quando a Administração aplica uma penalidade a um servidor que cometeu infração funcional, exerce o poder:",a:["disciplinar","de polícia","regulamentar","normativo"],e:"O poder disciplinar alcança quem tem vínculo especial com a Administração (servidores). O poder de polícia alcança os particulares em geral.",b:"Poderes administrativos"},
 {id:"l27",m:"L",t:"Poderes",q:"A fiscalização sanitária que interdita uma lanchonete com alimentos vencidos é exemplo de:",a:["poder de polícia","poder disciplinar","poder hierárquico","poder regulamentar"],e:"Poder de polícia = limitar direitos e atividades individuais em favor do interesse público.",b:"Poder de polícia"},
-{id:"l28",m:"L",t:"Atos administrativos",q:"São elementos (requisitos) do ato administrativo:",a:["competência, finalidade, forma, motivo e objeto","imperatividade, autoexecutoriedade e presunção de legitimidade","conveniência, oportunidade e interesse","legalidade, moralidade e publicidade"],e:"Macete COFIFOMOB. A segunda alternativa lista atributos, não elementos.",b:"Elementos do ato administrativo"},
+{id:"l28",m:"L",t:"Atos administrativos",q:"São elementos (requisitos) do ato administrativo:",a:["competência, finalidade, forma, motivo e objeto","imperatividade, autoexecutoriedade e presunção de legitimidade","conveniência, oportunidade e interesse","legalidade, moralidade e publicidade"],e:"Macete COFIFOMOB. Imperatividade, autoexecutoriedade e presunção de legitimidade são atributos, não elementos.",b:"Elementos do ato administrativo"},
 {id:"l29",m:"L",t:"Atos administrativos",q:"No ato administrativo discricionário, a Administração:",a:["tem margem de escolha, dentro da lei, segundo critérios de conveniência e oportunidade","não precisa observar a lei","deve praticar o ato exatamente como a lei descreve, sem escolha","pode ultrapassar os limites da competência"],e:"Discricionariedade não é arbitrariedade: a escolha existe, mas dentro dos limites legais.",b:"Vinculação e discricionariedade"},
 {id:"l30",m:"L",t:"Atos administrativos",q:"Diante de um ato administrativo ilegal:",a:["a própria Administração deve anulá-lo, e o Judiciário também pode fazê-lo quando provocado","somente o Judiciário pode anulá-lo","a Administração deve revogá-lo por conveniência","o ato permanece válido até o fim do mandato do prefeito"],e:"Autotutela (Súmula 473 do STF): a Administração anula seus atos ilegais e revoga os inconvenientes. O Judiciário só anula.",b:"Anulação; Súmula 473 STF"},
 {id:"l31",m:"L",t:"Processo administrativo",q:"Conforme a Constituição Federal, aos litigantes em processo administrativo são assegurados:",a:["o contraditório e a ampla defesa, com os meios e recursos a ela inerentes","apenas o direito de recorrer ao Judiciário","o contraditório somente após a aplicação da pena","a ampla defesa apenas quando houver advogado"],e:"Art. 5º, LV, da CF vale para processos judiciais e administrativos, inclusive os disciplinares.",b:"CF, art. 5º, LV"},
@@ -319,7 +319,11 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const L4="ABCD";
-let filt="T",run=null,tick=null;
+let filt="T",run=null,tick=null,txtOpen=false;
+const SIMKEY=KEY+"-sim";
+const saveSim=()=>{try{if(run&&run.sim)localStorage.setItem(SIMKEY,JSON.stringify({ids:run.list.map(x=>x.q.id),o:run.list.map(x=>x.o),p:run.list.map(x=>x.pick),i:run.i,end:run.end}));else localStorage.removeItem(SIMKEY)}catch(e){}};
+const loadSim=()=>{try{const s=JSON.parse(localStorage.getItem(SIMKEY)||"null");if(!s)return null;const list=s.ids.map((id,n)=>({q:Q.find(q=>q.id===id),o:s.o[n],pick:s.p[n]}));if(list.some(x=>!x.q))return null;return {sim:true,list,i:s.i||0,end:s.end}}catch(e){return null}};
+const clearSim=()=>{try{localStorage.removeItem(SIMKEY)}catch(e){}};
 
 function show(v){
   for(const s of["home","quiz","res","provas"])$("v-"+s).hidden=s!==v;
@@ -341,6 +345,7 @@ function home(){
     return `<div class="bar"><header><span>${MAT[m]}</span><span class="mute">${r.length}/${qs.length} · ${r.length?p+"% de acerto":"sem respostas"}</span></header><div class="tr"><i style="width:${p}%"></i></div></div>`}).join("");
   const F=[["T","Todas"],["P","Português"],["L","Legislação"],["E","Específicos"],["N","Não respondidas"]];
   $("filt").innerHTML=F.map(([k,n])=>`<button class="chip" data-f="${k}" aria-pressed="${filt===k}">${n}</button>`).join("");
+  const sv=loadSim();$("go-sim").textContent=sv?`Continuar simulado (${sv.list.filter(x=>x.pick!==null).length}/40 respondidas)`:"Simulado completo (40 questões, 3h)";
   $("sims").innerHTML=S.sims.length?S.sims.slice(-5).reverse().map(s=>`<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)"><span>${esc(s.d)}</span><span><b style="color:${s.n>=25?"var(--ok)":"var(--rose)"}">${s.n.toFixed(1).replace(".",",")}</b> / 50</span></div>`).join(""):"Nenhum simulado ainda.";
 }
 
@@ -355,17 +360,21 @@ function startTrain(kind){
 }
 
 function startSim(){
+  const saved=loadSim();
+  if(saved){run=saved;startClock();if(run.end<=Date.now())finish();else quiz();return}
   const tx=Math.random()<.5?1:2,pt=Q.filter(q=>q.m==="P"&&q.x===tx),pa=shuf(Q.filter(q=>q.m==="P"&&!q.x));
   const sel=[...pt,...pa.slice(0,10-pt.length),...shuf(Q.filter(q=>q.m==="L")).slice(0,10),...shuf(Q.filter(q=>q.m==="E")).slice(0,20)];
   run={sim:true,list:sel.map(q=>({q,o:shuf([0,1,2,3]),pick:null})),i:0,end:Date.now()+3*3600e3};
+  saveSim();startClock();quiz();
+}
+function startClock(){
   clearInterval(tick);tick=setInterval(()=>{const el=$("tm");if(!run||!run.sim){clearInterval(tick);return}const s=Math.max(0,Math.round((run.end-Date.now())/1000));if(el)el.textContent=fmt(s);if(!s)finish()},1000);
-  quiz();
 }
 const fmt=s=>`${s/3600|0}:${String((s%3600)/60|0).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
 
 function quiz(){
   const it=run.list[run.i],q=it.q,done=it.pick!==null,rev=done&&!run.sim;
-  const tx=q.x?`<details class="txt" ${run.i===0||!run.sim?"":""}><summary>Texto de apoio (questões de Português)</summary>${TEXTOS[q.x].map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:"";
+  const tx=q.x?`<details class="txt" ${txtOpen?"open":""}><summary>Texto de apoio (questões de Português)</summary>${TEXTOS[q.x].map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:"";
   const alts=it.o.map((k,n)=>{
     let c="";
     if(rev){if(k===0)c="ok";else if(it.pick===k)c="no"}
@@ -379,6 +388,7 @@ function quiz(){
       <div class="grid">${run.list.map((x,n)=>`<button data-go="${n}" class="${x.pick!==null?"an":""} ${n===run.i?"cur":""}">${n+1}</button>`).join("")}</div>
       ${last?"":`<button class="big ghost" style="margin-top:16px" data-act="finish">Entregar simulado agora</button>`}`
     :`<div class="nav2"><button data-act="home">Sair</button>${done?`<button class="pri" data-act="next">${last?"Finalizar":"Próxima"}</button>`:""}</div>`;
+  if(run.sim)saveSim();
   $("v-quiz").innerHTML=head+tx+`<p class="enun">${esc(q.q)}</p><div class="alts">${alts}</div>`+exp+nav;
   show("quiz");
 }
@@ -392,7 +402,7 @@ function pick(k){
 }
 
 function finish(){
-  if(!run)return;clearInterval(tick);
+  if(!run||!run.sim)return;clearInterval(tick);clearSim();
   const by={P:[0,0],L:[0,0],E:[0,0]};let nota=0;
   for(const it of run.list){by[it.q.m][1]++;if(it.pick===0){by[it.q.m][0]++;nota+=PESO[it.q.m]}
     if(it.pick!==null)S.ans[it.q.id]={ok:it.pick===0,n:((S.ans[it.q.id]||{}).n||0)+1}}
@@ -411,7 +421,7 @@ document.addEventListener("click",e=>{
   if(b.dataset.k!==undefined&&b.classList.contains("alt")){pick(+b.dataset.k);return}
   if(b.dataset.go!==undefined){run.i=+b.dataset.go;quiz();return}
   const a=b.dataset.act,v=b.dataset.v;
-  if(v==="home"||a==="home"){if(run&&run.sim&&!confirmLeave())return;run=null;clearInterval(tick);home();show("home")}
+  if(v==="home"||a==="home"){run=null;clearInterval(tick);home();show("home")}
   else if(v==="train")startTrain();
   else if(v==="sim"){if(run&&run.sim)quiz();else startSim()}
   else if(v==="provas"){show("provas")}
@@ -423,8 +433,7 @@ document.addEventListener("click",e=>{
   else if(b.id==="go-sim")startSim();
   else if(b.id==="go-err")startTrain("err");
 });
-let warned=false;
-function confirmLeave(){if(warned){warned=false;return true}warned=true;const n=document.querySelector(".nav2");if(n)n.insertAdjacentHTML("beforebegin",`<p style="color:var(--rose)">Simulado em andamento. Toque de novo para sair sem entregar.</p>`);return false}
+document.addEventListener("toggle",e=>{if(e.target.matches&&e.target.matches("details.txt"))txtOpen=e.target.open},true);
 home();
 }
 </script>
