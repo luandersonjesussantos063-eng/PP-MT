@@ -81,6 +81,10 @@ label.sw input{width:22px;height:22px;accent-color:var(--rose)}
 <div id="weak" class="mute" style="font-size:15px"></div>
 <div class="sec">Simulados feitos</div>
 <div id="sims" class="mute" style="font-size:15px">Nenhum simulado ainda.</div>
+<div class="sec">Enviar desempenho ao Claude</div>
+<p class="mute" style="font-size:15px;margin-top:0">Gera um resumo dos seus acertos por assunto. Cole na conversa para receber questões novas focadas nos seus pontos fracos.</p>
+<button class="big ghost" id="go-export">Copiar meu desempenho</button>
+<textarea id="export-box" readonly hidden style="width:100%;min-height:180px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font:14px/1.4 ui-monospace,monospace"></textarea>
 </section>
 
 <section id="v-day" hidden></section>
@@ -397,6 +401,22 @@ document.addEventListener("click",e=>{
   else if(a==="review"){run.i=0;quiz()}
   else if(b.id==="go-train")startTrain();
   else if(b.id==="go-sim")startSim();
+});
+function exportText(){
+  const ids=Object.keys(S.ans).filter(id=>Q.some(q=>q.id===id)),ok=ids.filter(i=>S.ans[i].ok).length;
+  const linhas=Object.keys(AS).map(k=>{const qs=Q.filter(q=>asOf(q)===k),s=statsOf(qs);return s.n?`- ${AS[k].nome}: ${s.k}/${s.n} (${s.p}%), banco ${qs.length}`:null}).filter(Boolean);
+  const nunca=Object.keys(AS).filter(k=>!statsOf(Q.filter(q=>asOf(q)===k)).n).map(k=>AS[k].nome);
+  return ["DESEMPENHO LUCAS TAE — "+new Date().toLocaleDateString("pt-BR"),
+   `Respondidas: ${ids.length} de ${Q.length} · acerto geral: ${ids.length?Math.round(ok/ids.length*100)+"%":"—"} · revisões pendentes: ${dueList().length}`,
+   "Por assunto:",...(linhas.length?linhas:["- nenhum ainda"]),
+   nunca.length?"Ainda sem respostas: "+nunca.join("; "):"",
+   "Simulados: "+(S.sims.length?S.sims.map(s=>s.d+" = "+s.n.toFixed(1).replace(".",",")+"/50").join("; "):"nenhum"),
+   "Erradas (ids): "+ids.filter(i=>!S.ans[i].ok).join(", ")].filter(Boolean).join("\n");
+}
+document.addEventListener("click",async e=>{
+  if(!e.target.closest||!e.target.closest("#go-export"))return;
+  const t=exportText(),box=$("export-box");box.value=t;box.hidden=false;
+  try{await navigator.clipboard.writeText(t);$("go-export").textContent="Copiado! Cole na conversa com o Claude"}catch(err){box.select();$("go-export").textContent="Selecione o texto abaixo e copie"}
 });
 document.addEventListener("change",e=>{if(e.target.id==="assunto")$("tr-resumo").innerHTML=e.target.value?resumoHTML(e.target.value,false):""});
 document.addEventListener("toggle",e=>{if(e.target.matches&&e.target.matches("details.txt"))txtOpen=e.target.open},true);
