@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Questões Lucas 2027</title>
-<meta name="claude:search" content="App de questões de múltipla escolha para o concurso da Prefeitura de Lucas do Rio Verde (Instituto Selecon), cargo Técnico Administrativo Educacional – Área Secretaria. O usuário treina por matéria, faz simulados de 40 questões com nota e tempo de prova, revisa os erros e acessa provas anteriores da banca. Visual escuro, tipo app de estudo para celular.">
+<meta name="claude:search" content="App de estudo para o concurso da Prefeitura de Lucas do Rio Verde (Instituto Selecon), cargo Técnico Administrativo Educacional – Área Secretaria. Traz o estudo do dia ligado ao cronograma, resumos de teoria por assunto, questões inéditas com correção comentada, revisão espaçada dos erros, simulados de 40 questões com nota e links para provas anteriores da banca. Visual escuro, tipo app de estudo para celular.">
 <link rel="canonical" href="https://ppmt.novabytesolucoes.com.br/lucas/">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,9 +13,10 @@
 :root{color-scheme:dark;--bg:#1a0f1f;--card:#26182c;--line:#3a2842;--ink:#fff;--mute:#c4b4cf;--rose:#ff8fa3;--dusk:#8f7aa8;--ok:#7fd8a6;--bad:#ff8fa3}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
-h1,h2{font-family:"Inter Tight",Inter,sans-serif;font-weight:300;line-height:1.05;margin:0}
-button{font:inherit;color:inherit;cursor:pointer}
-button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0}
+h1,h2{font-weight:300}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
 main{max-width:720px;margin:0 auto;padding:20px 16px}
 .mute{color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -23,45 +24,76 @@ main{max-width:720px;margin:0 auto;padding:20px 16px}
 </head>
 <body>
 <style>
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
 .top small{color:var(--dusk);font-size:13px}
-.hero h1{font-size:clamp(34px,8vw,52px)}
+.top a{color:var(--rose)}
+.hero h1{font-size:clamp(32px,8vw,48px)}
 .hero h1 b{font-weight:600;color:var(--rose)}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
 .stat{background:var(--card);border-radius:14px;padding:14px}
-.stat b{display:block;font-family:"Inter Tight";font-size:30px;font-weight:600;line-height:1}
+.stat b{display:block;font-family:"Inter Tight";font-size:28px;font-weight:600;line-height:1}
 .stat span{font-size:13px;color:var(--mute)}
-.bars{display:grid;gap:12px;margin:8px 0 26px}
+.today{background:var(--rose);color:#1a0f1f;border-radius:18px;padding:18px;margin:6px 0 14px}
+.today small{font-weight:600;font-size:13px;opacity:.8}
+.today h2{font-size:26px;font-weight:600;margin:4px 0 6px}
+.today p{margin:0 0 14px}
+.today button{width:100%;min-height:50px;border:0;border-radius:12px;background:#1a0f1f;color:#fff;font-weight:600}
+.bars{display:grid;gap:12px;margin:8px 0 22px}
 .bar{display:grid;gap:5px;font-size:14px}
 .bar .tr{height:10px;background:var(--line);border-radius:99px;overflow:hidden}
 .bar .tr i{display:block;height:100%;background:var(--rose);border-radius:99px}
-.bar header{display:flex;justify-content:space-between}
-.big{display:block;width:100%;padding:16px;border:0;border-radius:14px;background:var(--rose);color:#1a0f1f;font-weight:600;font-size:17px;margin-bottom:10px;min-height:52px}
+.bar header{display:flex;justify-content:space-between;gap:8px}
+.big{display:block;width:100%;padding:15px;border:0;border-radius:14px;background:var(--rose);color:#1a0f1f;font-weight:600;font-size:17px;margin-bottom:10px;min-height:52px}
 .ghost{background:var(--card);color:var(--ink)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
 .chip{border:1px solid var(--line);background:none;border-radius:99px;padding:9px 14px;min-height:44px;font-size:15px}
 .chip[aria-pressed=true]{background:var(--dusk);border-color:var(--dusk);color:#fff}
-.sec{font-size:13px;color:var(--dusk);margin:26px 0 8px;font-weight:600}
+.sec{font-size:13px;color:var(--dusk);margin:24px 0 8px;font-weight:600}
+select{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;min-height:48px;font-size:16px;margin-bottom:12px}
+label.sw{display:flex;align-items:center;gap:10px;min-height:44px;margin-bottom:10px}
+label.sw input{width:22px;height:22px;accent-color:var(--rose)}
+.res-card{background:var(--card);border-radius:14px;padding:4px 16px;margin-bottom:10px}
+.res-card summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
+.res-card ul{margin:0 0 12px;padding-left:20px}
+.res-card li{margin:6px 0;font-size:15px}
+.daynav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.daynav button{min-width:48px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:none}
+.daynav div{text-align:center}
+.daynav small{display:block;color:var(--mute);font-size:13px}
 </style>
 <main>
-<div class="top"><span><b>Técnico Adm. Educacional</b> · Lucas do Rio Verde</span><small>Banca: Instituto Selecon · <a href="../" style="color:var(--rose)">Missão Farda</a></small></div>
+<div class="top"><span><b>Técnico Adm. Educacional</b> · Lucas do Rio Verde</span><small>Banca: Instituto Selecon · <a href="https://ppmt.novabytesolucoes.com.br/">Missão Farda</a></small></div>
 
 <section id="v-home">
 <div class="hero"><h1 id="cd">Faltam <b>—</b> dias para a prova</h1>
 <p class="mute">Prova objetiva em 14/02/2027 · 40 questões · 3 horas · 4 alternativas</p></div>
+<div class="today" id="today"></div>
 <div class="stats">
 <div class="stat"><b id="s-done">0</b><span>respondidas</span></div>
 <div class="stat"><b id="s-pct">—</b><span>de acerto</span></div>
-<div class="stat"><b id="s-err">0</b><span>erros para revisar</span></div>
+<div class="stat"><b id="s-due">0</b><span>revisões hoje</span></div>
 </div>
-<div class="bars" id="bars"></div>
-<div class="sec">Treinar</div>
-<div class="chips" id="filt"></div>
-<button class="big" id="go-train">Começar treino</button>
+<button class="big ghost" id="go-rev">Fazer as revisões de hoje</button>
 <button class="big ghost" id="go-sim">Simulado completo (40 questões, 3h)</button>
-<button class="big ghost" id="go-err">Revisar só os erros</button>
+<div class="sec">Seu desempenho por matéria</div>
+<div class="bars" id="bars"></div>
+<div class="sec">Assuntos mais fracos</div>
+<div id="weak" class="mute" style="font-size:15px"></div>
 <div class="sec">Simulados feitos</div>
 <div id="sims" class="mute" style="font-size:15px">Nenhum simulado ainda.</div>
+</section>
+
+<section id="v-day" hidden></section>
+
+<section id="v-train" hidden>
+<h2 style="font-size:32px;margin-bottom:6px">Treinar</h2>
+<p class="mute" style="margin-top:0">Escolha a matéria e, se quiser, um assunto. O resumo fica a um toque.</p>
+<div class="chips" id="filt"></div>
+<select id="assunto" aria-label="Assunto"></select>
+<label class="sw"><input type="checkbox" id="only-new"> Só questões que ainda não respondi</label>
+<div id="tr-resumo"></div>
+<button class="big" id="go-train">Começar treino</button>
+<button class="big ghost" id="go-err">Treinar só o que já errei</button>
 </section>
 
 <style>
@@ -81,6 +113,7 @@ details.txt p{margin:10px 0;font-size:15px}
 .exp{margin-top:16px;background:var(--card);border-radius:14px;padding:14px 16px;font-size:15px}
 .exp h3{margin:0 0 6px;font-size:16px}
 .exp .src{color:var(--dusk);font-size:13px;margin-top:8px}
+.exp .next{color:var(--mute);font-size:13px;margin-top:6px}
 .nav2{display:flex;gap:10px;margin-top:18px}
 .nav2 button{flex:1;min-height:50px;border-radius:14px;border:0;background:var(--card)}
 .nav2 .pri{background:var(--rose);color:#1a0f1f;font-weight:600}
@@ -89,21 +122,17 @@ details.txt p{margin:10px 0;font-size:15px}
 .grid button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:none;font-size:13px}
 .grid .an{background:var(--dusk);border-color:var(--dusk)}
 .grid .cur{outline:2px solid var(--rose)}
-</style>
-<section id="v-quiz" hidden></section>
-
-<style>
 .res h1{font-size:clamp(40px,10vw,60px)}
 .res h1 b{font-weight:600}
 .rl{display:grid;gap:8px;margin:18px 0}
-.rl div{display:flex;justify-content:space-between;background:var(--card);border-radius:12px;padding:12px 14px}
+.rl div{display:flex;justify-content:space-between;gap:8px;background:var(--card);border-radius:12px;padding:12px 14px}
 .links{display:grid;gap:10px;margin-top:10px}
 .links a{display:block;background:var(--card);border-radius:14px;padding:14px 16px;color:var(--ink);text-decoration:none}
 .links a span{display:block;font-size:13px;color:var(--mute)}
 .links a b{color:var(--rose)}
 </style>
+<section id="v-quiz" hidden></section>
 <section id="v-res" hidden></section>
-
 <section id="v-provas" hidden>
 <h2 style="font-size:34px">Provas anteriores da banca</h2>
 <p class="mute">A Selecon já aplicou prova para este cargo em Lucas do Rio Verde. Abra, resolva no papel e confira o gabarito no site da banca. As questões deste app são inéditas e seguem o estilo dessas provas.</p>
@@ -121,197 +150,32 @@ details.txt p{margin:10px 0;font-size:15px}
 <li>Específicos com lei seca (LAI, ECA art. 56), Manual de Redação Oficial e conceitos de arquivo.</li>
 <li>Em Lucas, a banca já cobrou o Estatuto do servidor: estabilidade, licença para concorrer a cargo eletivo, vencimento.</li>
 </ul>
-</section>
-</main>
+</section></main>
 
 <style>
 .bnav{position:fixed;left:0;right:0;bottom:0;background:#140b18;border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
 .bnav div{display:flex;max-width:720px;width:100%}
-.bnav button{flex:1;background:none;border:0;padding:12px 4px;min-height:60px;font-size:13px;color:var(--mute)}
+.bnav button{flex:1;background:none;border:0;padding:12px 2px;min-height:60px;font-size:13px;color:var(--mute)}
 .bnav button[aria-current=true]{color:var(--rose);font-weight:600}
 </style>
 <nav class="bnav"><div>
 <button data-v="home" aria-current="true">Início</button>
+<button data-v="day">Hoje</button>
 <button data-v="train">Treinar</button>
 <button data-v="sim">Simulado</button>
 <button data-v="provas">Provas</button>
 </div></nav>
 
+<script src="./banco.js"></script>
 <script>
 {
-const TEXTOS={1:[
-"Quando um aluno é transferido no meio do ano, quase ninguém pensa no caminho que seus documentos percorrem. No entanto, é na secretaria escolar que esse percurso começa: o histórico precisa ser conferido, as notas lançadas e a frequência registrada antes que a nova escola receba qualquer papel.",
-"Nos últimos anos, boa parte desse trabalho migrou para sistemas digitais. A mudança trouxe agilidade, mas também novas responsabilidades. Dados de crianças e adolescentes, por exemplo, passaram a exigir cuidado redobrado, já que um simples envio para o endereço errado pode expor informações que a família confiou à escola.",
-"Para a coordenadora pedagógica Marta Ribeiro, 47, o segredo está na organização: “Um arquivo bem cuidado poupa horas de procura e evita que um estudante perca uma vaga por falta de um documento”. Ela lembra que, mesmo com os sistemas, muitos registros ainda precisam ser guardados por longos períodos, alguns de forma permanente.",
-"Por isso, embora raramente apareça nas fotos de formatura, o servidor da secretaria tem papel decisivo na vida escolar. Se seu trabalho falhasse, a escola inteira sentiria os efeitos."],
-2:[
-"Desde o início do ano, os celulares ficam guardados durante as aulas em boa parte das escolas brasileiras. A medida, que dividiu opiniões no começo, já mostra resultados: professores relatam turmas mais atentas e recreios mais barulhentos — no bom sentido.",
-"Nem todos, porém, estão convencidos. Alguns pais temem não conseguir falar com os filhos em caso de emergência. Para atender a essa preocupação, muitas escolas passaram a centralizar os recados na secretaria, que repassa as mensagens aos alunos quando necessário.",
-"Especialistas lembram que a tecnologia não é inimiga da aprendizagem. O problema, afirmam, está no uso sem propósito. Quando o professor planeja a atividade, o mesmo aparelho que distrai pode se transformar em ferramenta de pesquisa."]};
-
-// a[0] é sempre a alternativa correta; a ordem é embaralhada na tela.
-const Q=[
-// ---------- PORTUGUÊS (texto) ----------
-{id:"p01",m:"P",x:1,t:"Interpretação",q:"O principal objetivo do texto é:",a:["evidenciar a importância do trabalho da secretaria escolar, muitas vezes pouco percebido","criticar a substituição de documentos em papel por sistemas digitais","orientar as famílias sobre como pedir a transferência de um aluno","denunciar casos de vazamento de dados de estudantes"],e:"O texto inteiro conduz à conclusão do último parágrafo: o servidor da secretaria “tem papel decisivo”, embora quase ninguém perceba. A digitalização é citada, mas não criticada.",b:"Leitura e compreensão de textos"},
-{id:"p02",m:"P",x:1,t:"Conectivos",q:"No 1º parágrafo, a expressão “No entanto” estabelece, entre as ideias, uma relação de:",a:["oposição","conclusão","causa","finalidade"],e:"“No entanto” é conjunção coordenativa adversativa: opõe “quase ninguém pensa” ao fato de que o percurso começa na secretaria.",b:"Conectivos e relações entre partes do texto"},
-{id:"p03",m:"P",x:1,t:"Conectivos",q:"No 2º parágrafo, “já que” pode ser substituído, sem alteração de sentido, por:",a:["visto que","embora","portanto","a fim de que"],e:"“Já que” introduz causa, assim como “visto que”. “Embora” é concessiva, “portanto” é conclusiva e “a fim de que” é final.",b:"Conectivos: valor causal"},
-{id:"p04",m:"P",x:1,t:"Crase",q:"Em “informações que a família confiou à escola”, o acento grave se justifica porque:",a:["o verbo “confiar” exige a preposição “a”, que se funde ao artigo feminino que acompanha “escola”","toda palavra feminina deve ser precedida de crase","se trata de uma locução adverbial de lugar","o uso da crase é facultativo antes de substantivos"],e:"Quem confia, confia algo A alguém (preposição). “A escola” tem artigo feminino. Preposição + artigo = à.",b:"Crase: regência + artigo"},
-{id:"p05",m:"P",x:1,t:"Pontuação",q:"Em “a coordenadora pedagógica Marta Ribeiro, 47, o segredo está na organização”, as vírgulas isolam um termo com função de:",a:["aposto","vocativo","sujeito","objeto direto"],e:"“47” explica algo sobre Marta Ribeiro (a idade): é aposto explicativo, isolado por vírgulas. A Selecon cobrou exatamente esse tipo de questão em 2022.",b:"Pontuação: vírgula com aposto"},
-{id:"p06",m:"P",x:1,t:"Verbos",q:"Em “Se seu trabalho falhasse, a escola inteira sentiria os efeitos”, a forma verbal “sentiria” está no:",a:["futuro do pretérito do indicativo, indicando um fato hipotético","futuro do presente do indicativo, indicando certeza","pretérito imperfeito do subjuntivo, indicando desejo","pretérito perfeito do indicativo, indicando fato concluído"],e:"Terminação -ria = futuro do pretérito. Junto com “se... falhasse” (imperfeito do subjuntivo), expressa uma hipótese.",b:"Verbos: tempo e modo"},
-{id:"p07",m:"P",x:1,t:"Pronomes",q:"No 1º parágrafo, o pronome “seus”, em “seus documentos”, refere-se a:",a:["aluno","secretaria","ninguém","ano"],e:"Os documentos que percorrem o caminho são do aluno transferido.",b:"Pronomes: referência (coesão)"},
-{id:"p08",m:"P",x:1,t:"Acentuação",q:"A palavra que recebe acento gráfico pela mesma regra de “pedagógica” é:",a:["histórico","já","também","está"],e:"“Pedagógica” e “histórico” são proparoxítonas, e toda proparoxítona é acentuada. “Já” é monossílabo tônico; “também” e “está” são oxítonas.",b:"Acentuação gráfica"},
-{id:"p09",m:"P",x:1,t:"Tipologia",q:"Considerando a organização do texto, predomina o modo:",a:["dissertativo-argumentativo","narrativo","injuntivo","descritivo"],e:"O texto defende uma ideia (a importância da secretaria) e a sustenta com argumentos e com a fala de uma especialista.",b:"Modos de organização do discurso"},
-// ---------- PORTUGUÊS (avulsas) ----------
-{id:"p10",m:"P",t:"Vozes verbais",q:"A frase “A secretaria arquivou os documentos” está corretamente transposta para a voz passiva analítica em:",a:["Os documentos foram arquivados pela secretaria.","Arquivaram-se os documentos pela secretaria.","Os documentos tinham sido arquivados pela secretaria.","A secretaria tinha arquivado os documentos."],e:"Passiva analítica = ser + particípio, mantendo o tempo (arquivou → foram arquivados). “Tinham sido” muda o tempo; “arquivaram-se” é passiva sintética.",b:"Vozes verbais"},
-{id:"p11",m:"P",t:"Regência",q:"Está de acordo com a norma-padrão quanto à regência verbal:",a:["Os alunos preferem estudar a trabalhar.","Os alunos preferem mais estudar do que trabalhar.","O candidato aspira o cargo de técnico.","O servidor esqueceu-se o prazo."],e:"Preferir algo A algo. “Aspirar” no sentido de desejar pede “a” (aspira ao cargo). “Esquecer-se” pronominal pede “de”.",b:"Regência verbal"},
-{id:"p12",m:"P",t:"Parônimos",q:"Como havia um erro no nome do aluno, a secretaria precisou ________ a declaração. A palavra que completa corretamente a frase é:",a:["retificar","ratificar","ractificar","rectificar"],e:"Retificar = corrigir. Ratificar = confirmar. São parônimos, muito cobrados.",b:"Parônimos"},
-{id:"p13",m:"P",t:"Período composto",q:"Em “Embora estivesse cansado, o servidor concluiu o relatório”, a oração destacada no início é classificada como subordinada adverbial:",a:["concessiva","causal","condicional","consecutiva"],e:"“Embora” introduz concessão: um fato que poderia impedir o outro, mas não impede.",b:"Sintaxe do período composto"},
-{id:"p14",m:"P",t:"Figuras de linguagem",q:"Em “Nas férias, li Machado de Assis inteiro”, ocorre a figura de linguagem denominada:",a:["metonímia","metáfora","antítese","hipérbato"],e:"Usa-se o autor no lugar da obra: é metonímia.",b:"Figuras de linguagem"},
-{id:"p15",m:"P",t:"Transitividade",q:"Em “O servidor entregou os documentos ao diretor”, o verbo “entregar” é:",a:["transitivo direto e indireto","transitivo direto","transitivo indireto","intransitivo"],e:"Quem entrega, entrega algo (os documentos, objeto direto) a alguém (ao diretor, objeto indireto).",b:"Transitividade verbal"},
-{id:"p16",m:"P",t:"Pontuação",q:"A frase corretamente pontuada é:",a:["Os documentos, que estavam na gaveta, foram enviados ontem.","Os documentos que estavam na gaveta foram, enviados ontem.","A diretora, solicitou o histórico do aluno.","O aluno, e a mãe compareceram à secretaria."],e:"A oração adjetiva explicativa fica entre vírgulas. Não se separa sujeito do verbo nem verbo do complemento com vírgula.",b:"Pontuação"},
-// ---------- LEGISLAÇÃO ----------
-{id:"l01",m:"L",t:"Art. 37 CF",q:"Um servidor divulga, com recursos públicos, propaganda de uma obra municipal contendo seu nome e sua foto. Essa conduta fere diretamente o princípio da:",a:["impessoalidade","eficiência","legalidade","publicidade"],e:"O §1º do art. 37 proíbe na publicidade oficial nomes, símbolos ou imagens que caracterizem promoção pessoal. Isso é aplicação do princípio da impessoalidade.",b:"CF, art. 37, caput e §1º"},
-{id:"l02",m:"L",t:"Art. 37 CF",q:"O princípio da Administração Pública acrescentado ao art. 37 da Constituição pela Emenda Constitucional nº 19/1998 é o da:",a:["eficiência","moralidade","publicidade","impessoalidade"],e:"A EC 19/1998 (reforma administrativa) incluiu a eficiência. Os outros quatro já estavam no texto original de 1988.",b:"CF, art. 37, caput"},
-{id:"l03",m:"L",t:"Organização administrativa",q:"Integram a administração pública indireta:",a:["autarquias, fundações públicas, empresas públicas e sociedades de economia mista","secretarias municipais, autarquias e fundações","ministérios, secretarias e órgãos de controle","organizações sociais e entidades do terceiro setor"],e:"Secretarias e ministérios são órgãos da administração direta (sem personalidade jurídica própria). Terceiro setor não integra a Administração.",b:"Administração direta e indireta"},
-{id:"l04",m:"L",t:"Organização administrativa",q:"Conforme a Constituição Federal, a autarquia:",a:["somente pode ser criada por lei específica","é criada por decreto do chefe do Executivo","tem sua criação apenas autorizada por lei, dependendo de registro","é pessoa jurídica de direito privado"],e:"Art. 37, XIX: autarquia é CRIADA por lei específica. Empresa pública, sociedade de economia mista e fundação têm a criação AUTORIZADA por lei.",b:"CF, art. 37, XIX"},
-{id:"l05",m:"L",t:"Agentes públicos",q:"Os cargos em comissão, segundo a Constituição Federal:",a:["são de livre nomeação e exoneração e destinam-se apenas a direção, chefia e assessoramento","exigem aprovação prévia em concurso público de provas e títulos","conferem estabilidade após três anos de exercício","só podem ser ocupados por servidores efetivos"],e:"Art. 37, II e V. Quem só pode ocupar funções de confiança são os servidores efetivos, não os cargos em comissão.",b:"CF, art. 37, II e V"},
-{id:"l06",m:"L",t:"Concurso público",q:"De acordo com a Constituição Federal, o prazo de validade do concurso público será de:",a:["até dois anos, prorrogável uma vez por igual período","dois anos, improrrogável","até quatro anos, prorrogável por mais dois","um ano, prorrogável indefinidamente"],e:"Art. 37, III. O edital de Lucas fixou 2 anos, prorrogáveis por igual período.",b:"CF, art. 37, III; Edital 01/2026, item 13.2"},
-{id:"l07",m:"L",t:"Acumulação",q:"Havendo compatibilidade de horários, é permitida a acumulação remunerada de:",a:["um cargo de professor com outro técnico ou científico","dois cargos de técnico administrativo","três cargos de professor","um cargo administrativo com qualquer emprego público"],e:"Art. 37, XVI: dois de professor; um de professor com outro técnico ou científico; dois privativos de profissionais de saúde com profissão regulamentada.",b:"CF, art. 37, XVI"},
-{id:"l08",m:"L",t:"Atos administrativos",q:"O atributo que permite à Administração executar suas decisões diretamente, sem precisar recorrer ao Poder Judiciário, é a:",a:["autoexecutoriedade","presunção de legitimidade","imperatividade","tipicidade"],e:"Imperatividade é impor o ato a terceiros; autoexecutoriedade é executá-lo por meios próprios.",b:"Atributos dos atos administrativos"},
-{id:"l09",m:"L",t:"Atos administrativos",q:"O atributo segundo o qual o ato administrativo se impõe a terceiros, independentemente de sua concordância, é a:",a:["imperatividade","autoexecutoriedade","tipicidade","discricionariedade"],e:"Imperatividade (ou coercibilidade) = poder de criar obrigações unilateralmente.",b:"Atributos dos atos administrativos"},
-{id:"l10",m:"L",t:"Atos administrativos",q:"A revogação do ato administrativo:",a:["incide sobre ato válido, por razões de conveniência e oportunidade, com efeitos a partir dela (ex nunc)","incide sobre ato ilegal, com efeitos retroativos (ex tunc)","só pode ser feita pelo Poder Judiciário","é obrigatória sempre que o ato tiver vício de forma"],e:"Ato ilegal é ANULADO (efeito retroativo). Ato legal que deixou de ser conveniente é REVOGADO (efeito para frente), e só a própria Administração revoga.",b:"Anulação e revogação"},
-{id:"l11",m:"L",t:"Atos administrativos",q:"Certidões, atestados e pareceres são exemplos de atos administrativos:",a:["enunciativos","normativos","negociais","punitivos"],e:"Atos enunciativos apenas atestam ou declaram uma situação ou opinião, sem criar obrigação. Uma secretaria escolar emite esse tipo de documento o tempo todo.",b:"Espécies de atos administrativos"},
-{id:"l12",m:"L",t:"Improbidade",q:"Após as alterações da Lei nº 14.230/2021, os atos de improbidade administrativa previstos na Lei nº 8.429/1992:",a:["exigem conduta dolosa","podem ser praticados na modalidade culposa quando causarem dano ao erário","aplicam-se apenas a agentes políticos eleitos","não admitem a perda da função pública"],e:"Desde 2021 a lei pune apenas atos dolosos. A modalidade culposa que existia para dano ao erário foi extinta.",b:"Lei 8.429/1992, art. 1º, §1º"},
-{id:"l13",m:"L",t:"Improbidade",q:"Um servidor da secretaria recebe dinheiro de um pai para agilizar a emissão de um documento. Pela Lei nº 8.429/1992, a conduta configura ato de improbidade que:",a:["importa enriquecimento ilícito","atenta apenas contra os princípios da Administração","causa prejuízo ao erário","não configura improbidade por envolver valor pequeno"],e:"Receber vantagem econômica de quem tem interesse em ação ou omissão do agente é enriquecimento ilícito (art. 9º, I).",b:"Lei 8.429/1992, art. 9º"},
-{id:"l14",m:"L",t:"Acesso à informação",q:"Não sendo possível conceder o acesso imediato à informação, o órgão deverá responder ao pedido em prazo não superior a:",a:["20 dias, prorrogável por mais 10 dias mediante justificativa","10 dias, prorrogável por mais 5 dias","30 dias, improrrogável","15 dias úteis, prorrogável por igual período"],e:"Lei 12.527/2011, art. 11, §§1º e 2º: 20 dias + 10 de prorrogação justificada.",b:"Lei 12.527/2011, art. 11"},
-{id:"l15",m:"L",t:"Acesso à informação",q:"Sobre o pedido de acesso à informação, a Lei nº 12.527/2011 estabelece que:",a:["são vedadas quaisquer exigências relativas aos motivos da solicitação de informações de interesse público","o requerente deve justificar o motivo do pedido","o pedido só pode ser feito pessoalmente, no órgão","o acesso é restrito a quem comprove interesse direto"],e:"Art. 10, §3º. Basta identificar o requerente e especificar a informação. A Selecon cobrou o art. 10 da LAI na prova de 2022 deste cargo.",b:"Lei 12.527/2011, art. 10, §3º"},
-{id:"l16",m:"L",t:"Acesso à informação",q:"As informações pessoais relativas à intimidade, vida privada, honra e imagem terão acesso restrito pelo prazo máximo de:",a:["100 anos","25 anos","15 anos","5 anos"],e:"Art. 31, §1º, I. Não confunda com informações sigilosas classificadas: ultrassecreta 25, secreta 15, reservada 5 anos.",b:"Lei 12.527/2011, art. 31"},
-{id:"l17",m:"L",t:"Estatuto de Lucas",q:"Segundo o Estatuto dos Servidores de Lucas do Rio Verde (LC nº 223/2022), a posse do candidato nomeado ocorrerá no prazo máximo de:",a:["10 dias úteis, contados da publicação do ato de provimento","30 dias corridos, contados da nomeação","15 dias, contados da homologação do concurso","5 dias úteis, contados da perícia médica"],e:"Art. 12, caput e §1º da LC 223/2022, citado no item 3.6 do edital.",b:"LC 223/2022, art. 12 (edital, item 3.6)"},
-{id:"l18",m:"L",t:"Estatuto de Lucas",q:"De acordo com a LC nº 223/2022, empossado o servidor, o prazo para entrar em exercício é de:",a:["15 dias, contados da posse, sob pena de exoneração","10 dias úteis, contados da nomeação","30 dias, contados da posse, sob pena de advertência","5 dias, contados da publicação da posse"],e:"Art. 14, §§1º e 2º. Não entrar em exercício no prazo leva à exoneração.",b:"LC 223/2022, art. 14 (edital, item 3.9)"},
-{id:"l19",m:"L",t:"Estatuto de Lucas",q:"Conforme a LC nº 223/2022, a posse do servidor depende de:",a:["prévia perícia médica oficial, que avalia a aptidão física e mental","aprovação em estágio probatório","parecer favorável do sindicato da categoria","avaliação especial de desempenho"],e:"Art. 13. Estágio probatório e avaliação de desempenho vêm DEPOIS do exercício.",b:"LC 223/2022, art. 13 (edital, item 3.7)"},
-{id:"l20",m:"L",t:"Estatuto de Lucas",q:"Segundo a LC nº 223/2022, se a candidata nomeada estiver em licença-maternidade no momento da convocação:",a:["os prazos para posse e exercício ficam suspensos até o término da licença","perde o direito à vaga","deve tomar posse no prazo normal e pedir licença depois","é reposicionada para o fim da lista"],e:"Art. 13-A: os prazos ficam suspensos, e a candidata pode pedir para antecipar a posse.",b:"LC 223/2022, art. 13-A (edital, item 3.8)"},
-{id:"l21",m:"L",t:"Estabilidade",q:"Para adquirir estabilidade, o servidor nomeado para cargo efetivo precisa de:",a:["três anos de efetivo exercício e aprovação em avaliação especial de desempenho por comissão instituída para essa finalidade","dois anos de efetivo exercício, sem avaliação","três anos de exercício e aprovação em novo concurso interno","cinco anos de exercício e parecer da chefia imediata"],e:"CF, art. 41, caput e §4º. A Selecon já cobrou a comissão de avaliação da estabilidade em prova de Lucas (2024).",b:"CF, art. 41"},
-{id:"l22",m:"L",t:"Agentes públicos",q:"Das formas de provimento a seguir, a única que é originária, ou seja, não depende de vínculo anterior com o cargo, é a:",a:["nomeação","promoção","readaptação","reversão"],e:"A nomeação é a primeira entrada no cargo. As outras pressupõem que a pessoa já seja servidor.",b:"Formas de provimento"},
-// ---------- ESPECÍFICOS ----------
-{id:"e01",m:"E",t:"Escrituração escolar",q:"O documento que registra toda a vida escolar do aluno, com componentes curriculares, resultados e carga horária, e que é emitido na transferência ou na conclusão, é o:",a:["histórico escolar","diário de classe","boletim escolar","ata de resultados finais"],e:"O diário é da turma e do professor; o boletim é periódico; a ata reúne o resultado da turma inteira.",b:"Escrituração escolar"},
-{id:"e02",m:"E",t:"Escrituração escolar",q:"A ata de resultados finais tem como finalidade:",a:["registrar o resultado de todos os alunos de uma turma ao final do período letivo","registrar diariamente a frequência dos alunos","comunicar à família as notas bimestrais do aluno","autorizar a matrícula de alunos transferidos"],e:"É o documento oficial da turma ao fim do ano: aprovados, reprovados, transferidos etc.",b:"Escrituração escolar"},
-{id:"e03",m:"E",t:"Escrituração escolar",q:"O diário de classe é o documento em que se registram:",a:["a frequência, os conteúdos ministrados e as avaliações da turma","os dados pessoais e a filiação do aluno","os bens patrimoniais da sala de aula","as reuniões do conselho escolar"],e:"É preenchido pelo professor e alimenta a secretaria para o fechamento das notas e da frequência.",b:"Escrituração escolar"},
-{id:"e04",m:"E",t:"LDB",q:"Conforme a LDB, para aprovação na educação básica exige-se frequência mínima de:",a:["75% do total de horas letivas","50% do total de horas letivas","60% das aulas de cada componente","90% dos dias letivos"],e:"Art. 24, VI. O controle de frequência fica a cargo da escola.",b:"Lei 9.394/1996, art. 24, VI"},
-{id:"e05",m:"E",t:"LDB",q:"Segundo a LDB, a carga horária mínima anual do ensino fundamental é de:",a:["800 horas, distribuídas por um mínimo de 200 dias de efetivo trabalho escolar","1.000 horas, distribuídas em 180 dias letivos","800 horas, distribuídas em 180 dias letivos","600 horas, distribuídas em 200 dias letivos"],e:"Art. 24, I. Para o ensino médio, a lei prevê ampliação progressiva da carga horária.",b:"Lei 9.394/1996, art. 24, I"},
-{id:"e06",m:"E",t:"LDB",q:"De acordo com a LDB, cabe a cada instituição de ensino expedir:",a:["históricos escolares, declarações de conclusão de série e diplomas ou certificados de conclusão de cursos","apenas os diplomas de ensino superior","somente os boletins, ficando os históricos com a Secretaria de Estado","certidões de nascimento dos alunos matriculados"],e:"Art. 24, VII. Por isso a escrituração escolar fica na secretaria da escola.",b:"Lei 9.394/1996, art. 24, VII"},
-{id:"e07",m:"E",t:"LDB",q:"Segundo a LDB, a educação escolar compõe-se de:",a:["educação básica, formada pela educação infantil, ensino fundamental e ensino médio, e educação superior","ensino fundamental, ensino médio e pós-graduação","educação infantil e educação básica","ensino regular e educação profissional apenas"],e:"Art. 21. Educação básica = infantil + fundamental + médio.",b:"Lei 9.394/1996, art. 21"},
-{id:"e08",m:"E",t:"LDB",q:"Segundo a LDB, os municípios incumbir-se-ão de oferecer:",a:["a educação infantil em creches e pré-escolas e, com prioridade, o ensino fundamental","prioritariamente o ensino médio","a educação superior e a pós-graduação","apenas o ensino fundamental, vedada a educação infantil"],e:"Art. 11, V. O ensino médio é prioridade dos estados.",b:"Lei 9.394/1996, art. 11, V"},
-{id:"e09",m:"E",t:"LDB",q:"De acordo com a LDB, é dever dos pais ou responsáveis efetuar a matrícula das crianças na educação básica a partir dos:",a:["4 anos de idade","6 anos de idade","3 anos de idade","7 anos de idade"],e:"Art. 6º. A educação básica obrigatória vai dos 4 aos 17 anos.",b:"Lei 9.394/1996, art. 6º"},
-{id:"e10",m:"E",t:"LDB",q:"Conforme a LDB, a classificação em qualquer série ou etapa, exceto a primeira do ensino fundamental, pode ser feita, entre outras formas:",a:["independentemente de escolarização anterior, mediante avaliação feita pela escola","somente por promoção, para alunos da própria escola","apenas por decisão judicial","exclusivamente pela idade do aluno"],e:"Art. 24, II: por promoção, por transferência ou independentemente de escolarização anterior, mediante avaliação.",b:"Lei 9.394/1996, art. 24, II"},
-{id:"e11",m:"E",t:"ECA",q:"Segundo o ECA, os dirigentes de estabelecimentos de ensino fundamental comunicarão ao Conselho Tutelar os casos de:",a:["maus-tratos, reiteração de faltas injustificadas e evasão escolar (esgotados os recursos escolares) e elevados níveis de repetência","qualquer nota abaixo da média","mudança de endereço da família","pedido de transferência para outra escola"],e:"Art. 56 do ECA. A Selecon cobrou exatamente esse artigo na prova de 2022 deste cargo.",b:"Lei 8.069/1990, art. 56"},
-{id:"e12",m:"E",t:"ECA",q:"Entre os direitos assegurados à criança e ao adolescente quanto à educação, o ECA prevê:",a:["acesso a escola pública e gratuita, próxima de sua residência","aprovação automática ao fim de cada ano","dispensa da frequência mínima","escolha livre dos professores de cada disciplina"],e:"Art. 53, V. O artigo também garante contestar critérios de avaliação e ser respeitado pelos educadores.",b:"Lei 8.069/1990, art. 53"},
-{id:"e13",m:"E",t:"ECA",q:"Segundo o ECA, os pais ou responsável:",a:["têm a obrigação de matricular seus filhos ou pupilos na rede regular de ensino","podem optar por não matricular os filhos até os 10 anos","só são obrigados a matricular os filhos no ensino médio","dependem de autorização do Conselho Tutelar para matricular"],e:"Art. 55 do ECA.",b:"Lei 8.069/1990, art. 55"},
-{id:"e14",m:"E",t:"Redação oficial",q:"De acordo com a 3ª edição do Manual de Redação da Presidência da República, os antigos aviso, ofício e memorando passaram a seguir um único padrão, denominado:",a:["padrão ofício","padrão memorando","padrão circular","padrão requerimento"],e:"A edição de 2018 unificou os três no padrão ofício, mudando só o nome do expediente conforme o caso.",b:"Manual de Redação da Presidência, 3ª ed."},
-{id:"e15",m:"E",t:"Redação oficial",q:"Ao redigir um ofício a uma autoridade de hierarquia superior, como o Secretário Municipal de Educação, o fecho adequado é:",a:["Respeitosamente,","Atenciosamente,","Cordialmente,","Sem mais para o momento,"],e:"“Respeitosamente” para autoridades de hierarquia superior; “Atenciosamente” para a mesma hierarquia ou inferior.",b:"Manual de Redação da Presidência: fechos"},
-{id:"e16",m:"E",t:"Redação oficial",q:"O pronome de tratamento adequado para se dirigir ao Prefeito Municipal em uma comunicação oficial é:",a:["Vossa Excelência","Vossa Senhoria","Vossa Magnificência","Vossa Eminência"],e:"Prefeitos recebem “Vossa Excelência”. Magnificência é para reitores; Eminência, para cardeais.",b:"Manual de Redação da Presidência: pronomes de tratamento"},
-{id:"e17",m:"E",t:"Redação oficial",q:"Na redação oficial, a qualidade que consiste em transmitir o máximo de informações com o mínimo de palavras é a:",a:["concisão","impessoalidade","formalidade","padronização"],e:"Concisão = economia de palavras sem perder informação. A Selecon cobrou atributos da redação oficial em 2022.",b:"Manual de Redação da Presidência: atributos"},
-{id:"e18",m:"E",t:"Documentos",q:"Na lavratura de uma ata manuscrita, ao perceber um erro durante a redação, o secretário deve:",a:["usar a palavra “digo” e escrever em seguida a forma correta","apagar com corretivo e reescrever","rasurar e rubricar ao lado","descartar a folha e recomeçar a ata"],e:"A ata não admite rasuras nem corretivo. Erro percebido na hora corrige-se com “digo”; depois de lavrada, com “em tempo”.",b:"Redação de atas"},
-{id:"e19",m:"E",t:"Documentos",q:"O documento utilizado para solicitar a uma autoridade algo a que se tem direito, ou que se supõe ter, é o:",a:["requerimento","atestado","memorando","edital"],e:"O requerimento é um pedido formal. O atestado declara um fato; o edital torna algo público.",b:"Correspondência oficial"},
-{id:"e20",m:"E",t:"Arquivo",q:"O método de arquivamento em que a busca é feita diretamente, sem necessidade de consulta a um índice, é o:",a:["alfabético","numérico simples","numérico cronológico","dígito-terminal"],e:"Os métodos numéricos são indiretos: exigem um índice auxiliar para localizar o documento.",b:"Métodos de arquivamento"},
-{id:"e21",m:"E",t:"Arquivo",q:"Pelas regras de arquivamento alfabético, o nome “Carla Souza Lima” deve ser arquivado como:",a:["LIMA, Carla Souza","SOUZA LIMA, Carla","CARLA Souza Lima","Souza, Carla Lima"],e:"Regra geral: último sobrenome primeiro, seguido do prenome e dos demais nomes.",b:"Regras de alfabetação"},
-{id:"e22",m:"E",t:"Arquivo",q:"Pela teoria das três idades, o arquivo permanente reúne documentos que:",a:["perderam o valor administrativo, mas têm valor histórico, probatório ou informativo e devem ser preservados definitivamente","estão em uso frequente pelo setor que os produziu","aguardam eliminação ou recolhimento, com uso eventual","foram duplicados para backup"],e:"Corrente = uso frequente; intermediário = uso eventual, aguardando destinação; permanente = guarda definitiva.",b:"Teoria das três idades"},
-{id:"e23",m:"E",t:"Arquivo",q:"O instrumento que define os prazos de guarda e a destinação dos documentos (eliminação ou guarda permanente) é a:",a:["tabela de temporalidade","guia de remessa","ficha de protocolo","listagem de empréstimo"],e:"A tabela de temporalidade documental é o instrumento de destinação.",b:"Temporalidade documental"},
-{id:"e24",m:"E",t:"Protocolo",q:"São atividades típicas do setor de protocolo:",a:["recebimento, registro, distribuição, controle da tramitação e expedição de documentos","eliminação de documentos sem valor","restauração de documentos danificados","elaboração da folha de pagamento"],e:"O protocolo controla a entrada, o caminho e a saída dos documentos.",b:"Protocolo e tramitação"},
-{id:"e25",m:"E",t:"Planilha",q:"Em uma planilha, as células A1 a A4 contêm 4, 6, 8 e 10. O resultado da fórmula =MÉDIA(A1:A4) é:",a:["7","28","10","4"],e:"(4+6+8+10)/4 = 28/4 = 7.",b:"Planilha eletrônica: funções"},
-{id:"e26",m:"E",t:"Planilha",q:"Na célula B2 há o valor 5,5. A fórmula =SE(B2>=6;\"Aprovado\";\"Recuperação\") retornará:",a:["Recuperação","Aprovado","FALSO","#VALOR!"],e:"5,5 não é maior nem igual a 6, então a função retorna o segundo resultado.",b:"Planilha eletrônica: função SE"},
-{id:"e27",m:"E",t:"Planilha",q:"Para que a referência à célula A1 não se altere quando a fórmula for copiada para outras células, deve-se usar:",a:["$A$1","A1","#A#1","&A&1"],e:"O cifrão fixa a coluna e a linha: referência absoluta.",b:"Planilha eletrônica: referências"},
-{id:"e28",m:"E",t:"Editor de textos",q:"No Microsoft Word em português, o atalho Ctrl+N aplica ao texto selecionado o efeito:",a:["negrito","itálico","sublinhado","tachado"],e:"Word em português: Ctrl+N negrito, Ctrl+I itálico, Ctrl+S sublinhado. A Selecon cobrou atalho do Word em 2022.",b:"Editor de textos: atalhos"},
-{id:"e29",m:"E",t:"Sistema operacional",q:"No Windows, o atalho de teclado que abre o Explorador de Arquivos é:",a:["Windows + E","Windows + D","Ctrl + Esc","Alt + F4"],e:"Win+D mostra a área de trabalho; Ctrl+Esc abre o menu Iniciar; Alt+F4 fecha a janela.",b:"Sistema operacional: atalhos"},
-{id:"e30",m:"E",t:"E-mail",q:"Ao enviar um e-mail, os endereços informados no campo Cco (cópia oculta):",a:["recebem a mensagem sem que os demais destinatários vejam esses endereços","são vistos por todos os destinatários","recebem apenas o assunto da mensagem","só recebem a mensagem se o remetente confirmar"],e:"Cco serve justamente para proteger os endereços, útil ao escrever para vários pais de alunos, por exemplo.",b:"Correio eletrônico"},
-{id:"e31",m:"E",t:"Segurança",q:"A tentativa de obter senhas e dados pessoais por meio de mensagens falsas que imitam instituições conhecidas é chamada de:",a:["phishing","backup","firewall","cookie"],e:"Firewall é proteção de rede (a Selecon cobrou firewall em 2022); backup é cópia de segurança; cookie é um arquivo do navegador.",b:"Segurança da informação"},
-{id:"e32",m:"E",t:"Nuvem",q:"É exemplo de serviço de armazenamento em nuvem:",a:["Google Drive","pen drive","disco rígido interno","memória RAM"],e:"Nuvem = arquivos em servidores remotos, acessados pela internet de qualquer dispositivo.",b:"Armazenamento em nuvem"},
-{id:"e33",m:"E",t:"LGPD",q:"Pela LGPD, o tratamento de dados pessoais de crianças deve ser realizado:",a:["com consentimento específico e em destaque, dado por pelo menos um dos pais ou pelo responsável legal","livremente, por se tratar de dados de menores","apenas com autorização judicial","somente após a criança completar 12 anos"],e:"Art. 14, §1º da Lei 13.709/2018. Cuidado: a escola também trata dados para cumprir obrigação legal, mas a regra geral cobrada é essa.",b:"Lei 13.709/2018, art. 14"},
-{id:"e34",m:"E",t:"LGPD",q:"É considerado dado pessoal sensível pela LGPD:",a:["dado referente à saúde do aluno","nome completo do aluno","endereço residencial","número de matrícula"],e:"Art. 5º, II: origem racial ou étnica, religião, opinião política, filiação sindical, saúde, vida sexual, dado genético ou biométrico.",b:"Lei 13.709/2018, art. 5º, II"},
-{id:"e35",m:"E",t:"LGPD",q:"Segundo a LGPD, a pessoa natural ou jurídica a quem competem as decisões referentes ao tratamento de dados pessoais é o:",a:["controlador","operador","titular","encarregado"],e:"O operador trata em nome do controlador; o titular é o dono dos dados; o encarregado faz a ponte com a ANPD.",b:"Lei 13.709/2018, art. 5º, VI"},
-{id:"e36",m:"E",t:"Censo escolar",q:"O Censo Escolar da educação básica é coordenado pelo:",a:["Inep","IBGE","Conselho Tutelar","Tribunal de Contas"],e:"O Inep coordena o Censo Escolar anual, com a participação das secretarias de educação e das escolas, que informam os dados.",b:"Censo escolar"},
-{id:"e37",m:"E",t:"Sigilo",q:"Uma pessoa sem vínculo com o aluno liga para a secretaria pedindo suas notas e seu endereço. A conduta correta do servidor é:",a:["negar a informação e orientar que o pedido seja feito pelo responsável legal","informar apenas as notas, que não são dados pessoais","fornecer os dados, pois o serviço público deve ser transparente","pedir que a pessoa envie o pedido por e-mail para ser atendida"],e:"Notas e endereço são dados pessoais. A transparência da LAI não alcança informação pessoal de terceiros.",b:"Sigilo funcional e proteção de dados"},
-{id:"e38",m:"E",t:"Materiais",q:"Conforme a Lei nº 4.320/1964, considera-se material permanente aquele de duração superior a:",a:["dois anos","um ano","cinco anos","seis meses"],e:"Art. 15, §2º. A Selecon cobrou material permanente na prova de 2022 deste cargo.",b:"Lei 4.320/1964, art. 15, §2º"},
-{id:"e39",m:"E",t:"Patrimônio",q:"O procedimento de identificar um bem permanente com número de registro, normalmente por plaqueta, incluindo-o no controle patrimonial, chama-se:",a:["tombamento","alienação","baixa","depreciação"],e:"Baixa é a retirada do bem do patrimônio; alienação é a transferência de propriedade.",b:"Controle patrimonial"},
-{id:"e40",m:"E",t:"Atendimento",q:"No atendimento ao público na secretaria escolar, é postura adequada do servidor:",a:["ouvir a demanda com atenção, informar com clareza e encaminhar ao setor competente quando não puder resolver","resolver qualquer pedido, mesmo fora de sua competência, para não desagradar","evitar dar prazos para não criar compromissos","atender primeiro quem é conhecido da escola"],e:"Atendimento humanizado com impessoalidade: escutar, orientar e encaminhar corretamente.",b:"Atendimento ao público"},
-// ===== LOTE 2 =====
-// ---------- PORTUGUÊS (texto 2) ----------
-{id:"p17",m:"P",x:2,t:"Interpretação",q:"De acordo com o texto, é correto afirmar que:",a:["a restrição ao celular trouxe ganhos, mas o aparelho pode ser útil quando usado com propósito","a tecnologia é apontada como a principal inimiga da aprendizagem","os pais aprovaram a medida por unanimidade desde o início","as escolas proibiram qualquer contato entre pais e alunos durante as aulas"],e:"O texto registra resultados positivos, mostra a resistência de alguns pais e termina dizendo que o problema é o uso sem propósito, não a tecnologia.",b:"Leitura e compreensão de textos"},
-{id:"p18",m:"P",x:2,t:"Conectivos",q:"No 2º parágrafo, a palavra “porém” pode ser substituída, sem prejuízo de sentido, por:",a:["contudo","portanto","pois","assim"],e:"“Porém” e “contudo” são adversativas. Portanto e assim são conclusivas; pois (antes do verbo) é explicativa.",b:"Conectivos"},
-{id:"p19",m:"P",x:2,t:"Período composto",q:"Em “A medida, que dividiu opiniões no começo, já mostra resultados”, a oração destacada entre vírgulas é classificada como:",a:["subordinada adjetiva explicativa","subordinada adjetiva restritiva","subordinada substantiva subjetiva","coordenada sindética explicativa"],e:"O “que” retoma “a medida” (pronome relativo), por isso a oração é adjetiva. As vírgulas indicam que ela é explicativa.",b:"Sintaxe do período composto"},
-{id:"p20",m:"P",x:2,t:"Pontuação",q:"No 1º parágrafo, o travessão em “— no bom sentido” foi empregado para:",a:["introduzir um comentário que esclarece a expressão anterior","marcar a fala de um personagem","isolar um vocativo","indicar a omissão de um verbo"],e:"O autor acrescenta uma ressalva sobre “barulhentos”, para mostrar que o barulho é positivo.",b:"Pontuação: travessão"},
-{id:"p21",m:"P",x:2,t:"Relações de sentido",q:"No 2º parágrafo, a oração “Para atender a essa preocupação” expressa ideia de:",a:["finalidade","causa","condição","concessão"],e:"“Para” + infinitivo indica o objetivo da ação de centralizar os recados.",b:"Relações entre partes do texto"},
-{id:"p22",m:"P",x:2,t:"Classes de palavras",q:"No trecho “recreios mais barulhentos”, a palavra “barulhentos” pertence à classe dos:",a:["adjetivos","advérbios","substantivos","verbos"],e:"Caracteriza o substantivo “recreios” e concorda com ele em gênero e número.",b:"Classes de palavras"},
-{id:"p23",m:"P",x:2,t:"Sintaxe",q:"Em “O problema, afirmam, está no uso sem propósito” (3º parágrafo), o sujeito de “afirmam” é:",a:["oculto, retomando “especialistas”","indeterminado","inexistente","“o problema”"],e:"O verbo está na 3ª pessoa do plural e retoma “especialistas”, citado na frase anterior: é sujeito oculto (elíptico).",b:"Sintaxe do período simples"},
-{id:"p24",m:"P",x:2,t:"Sinônimos",q:"No 2º parágrafo, o verbo “centralizar” tem sentido equivalente a:",a:["concentrar","dispersar","eliminar","adiar"],e:"Centralizar os recados = reuni-los em um só ponto, a secretaria.",b:"Sinônimos"},
-// ---------- PORTUGUÊS (avulsas) ----------
-{id:"p25",m:"P",t:"Ortografia",q:"Todas as palavras estão grafadas corretamente em:",a:["exceção, privilégio, paralisação","excessão, privilégio, paralisação","exceção, previlégio, paralização","excessão, previlégio, paralização"],e:"Exceção (com ç), privilégio (com i) e paralisação (com s, de “paralisar”).",b:"Ortografia"},
-{id:"p26",m:"P",t:"Crase",q:"O acento grave foi empregado INCORRETAMENTE em:",a:["Fui à pé até a escola.","Chegamos à secretaria às sete horas.","Refiro-me à diretora da escola.","Entregou o ofício à coordenadora."],e:"Não há crase antes de palavra masculina: o correto é “a pé”.",b:"Crase"},
-{id:"p27",m:"P",t:"Homônimos",q:"Assinale a alternativa que completa corretamente a frase: “A ______ do conselho escolar será anunciada na ______ de avisos da secretaria.”",a:["sessão – seção","seção – sessão","cessão – sessão","sessão – cessão"],e:"Sessão = reunião; seção = divisão, setor; cessão = ato de ceder.",b:"Homônimos e parônimos"},
-{id:"p28",m:"P",t:"Pronomes",q:"Completa corretamente a frase “O aluno ______ pai telefonou já foi atendido”:",a:["cujo","que o","do qual o","cujo o"],e:"“Cujo” indica posse e não admite artigo depois dele.",b:"Pronomes relativos"},
-{id:"p29",m:"P",t:"Vozes verbais",q:"Em “Expediram-se os certificados de conclusão”, a forma verbal está na voz:",a:["passiva sintética","ativa","reflexiva","passiva analítica"],e:"Verbo transitivo direto + “se” (partícula apassivadora) + sujeito paciente: os certificados foram expedidos.",b:"Vozes verbais"},
-{id:"p30",m:"P",t:"Sintaxe",q:"Em “Os alunos da escola municipal receberam os uniformes novos”, o núcleo do sujeito é:",a:["alunos","escola","municipal","uniformes"],e:"O sujeito é “Os alunos da escola municipal”; a palavra central é “alunos”.",b:"Sintaxe do período simples"},
-{id:"p31",m:"P",t:"Figuras de linguagem",q:"Em “Já pedi esse documento mil vezes”, há a figura de linguagem chamada:",a:["hipérbole","eufemismo","ironia","metonímia"],e:"Exagero intencional para dar ênfase: hipérbole.",b:"Figuras de linguagem"},
-{id:"p32",m:"P",t:"Regência nominal",q:"Está correta, quanto à regência nominal, a frase:",a:["O candidato é apto para a função.","O candidato é apto com a função.","O candidato é apto em a função.","O candidato é apto de a função."],e:"“Apto” rege as preposições “a” ou “para”.",b:"Regência nominal"},
-// ---------- LEGISLAÇÃO ----------
-{id:"l23",m:"L",t:"Art. 37 CF",q:"O princípio segundo o qual a Administração só pode agir quando e como a lei autoriza é o da:",a:["legalidade","eficiência","moralidade","publicidade"],e:"O particular pode fazer tudo o que a lei não proíbe; o administrador, só o que a lei permite.",b:"CF, art. 37, caput"},
-{id:"l24",m:"L",t:"Art. 37 CF",q:"A nomeação de parente do prefeito para cargo em comissão, vedada pela Súmula Vinculante nº 13 do STF (nepotismo), ofende principalmente o princípio da:",a:["moralidade","eficiência","publicidade","legalidade estrita"],e:"O STF fundamentou a vedação ao nepotismo na moralidade e na impessoalidade.",b:"CF, art. 37; Súmula Vinculante 13"},
-{id:"l25",m:"L",t:"Organização administrativa",q:"A sociedade de economia mista caracteriza-se por:",a:["ser pessoa jurídica de direito privado, sob a forma de sociedade anônima, com a maioria das ações com direito a voto pertencentes ao ente público","ser pessoa jurídica de direito público, criada diretamente por lei","ter capital exclusivamente público","integrar a administração direta"],e:"A empresa pública tem capital 100% público e pode ter qualquer forma societária; a sociedade de economia mista mistura capital, mas o controle é público e a forma é S.A.",b:"Administração indireta"},
-{id:"l26",m:"L",t:"Poderes",q:"Quando a Administração aplica uma penalidade a um servidor que cometeu infração funcional, exerce o poder:",a:["disciplinar","de polícia","regulamentar","normativo"],e:"O poder disciplinar alcança quem tem vínculo especial com a Administração (servidores). O poder de polícia alcança os particulares em geral.",b:"Poderes administrativos"},
-{id:"l27",m:"L",t:"Poderes",q:"A fiscalização sanitária que interdita uma lanchonete com alimentos vencidos é exemplo de:",a:["poder de polícia","poder disciplinar","poder hierárquico","poder regulamentar"],e:"Poder de polícia = limitar direitos e atividades individuais em favor do interesse público.",b:"Poder de polícia"},
-{id:"l28",m:"L",t:"Atos administrativos",q:"São elementos (requisitos) do ato administrativo:",a:["competência, finalidade, forma, motivo e objeto","imperatividade, autoexecutoriedade e presunção de legitimidade","conveniência, oportunidade e interesse","legalidade, moralidade e publicidade"],e:"Macete COFIFOMOB. Imperatividade, autoexecutoriedade e presunção de legitimidade são atributos, não elementos.",b:"Elementos do ato administrativo"},
-{id:"l29",m:"L",t:"Atos administrativos",q:"No ato administrativo discricionário, a Administração:",a:["tem margem de escolha, dentro da lei, segundo critérios de conveniência e oportunidade","não precisa observar a lei","deve praticar o ato exatamente como a lei descreve, sem escolha","pode ultrapassar os limites da competência"],e:"Discricionariedade não é arbitrariedade: a escolha existe, mas dentro dos limites legais.",b:"Vinculação e discricionariedade"},
-{id:"l30",m:"L",t:"Atos administrativos",q:"Diante de um ato administrativo ilegal:",a:["a própria Administração deve anulá-lo, e o Judiciário também pode fazê-lo quando provocado","somente o Judiciário pode anulá-lo","a Administração deve revogá-lo por conveniência","o ato permanece válido até o fim do mandato do prefeito"],e:"Autotutela (Súmula 473 do STF): a Administração anula seus atos ilegais e revoga os inconvenientes. O Judiciário só anula.",b:"Anulação; Súmula 473 STF"},
-{id:"l31",m:"L",t:"Processo administrativo",q:"Conforme a Constituição Federal, aos litigantes em processo administrativo são assegurados:",a:["o contraditório e a ampla defesa, com os meios e recursos a ela inerentes","apenas o direito de recorrer ao Judiciário","o contraditório somente após a aplicação da pena","a ampla defesa apenas quando houver advogado"],e:"Art. 5º, LV, da CF vale para processos judiciais e administrativos, inclusive os disciplinares.",b:"CF, art. 5º, LV"},
-{id:"l32",m:"L",t:"Acesso à informação",q:"A Lei de Acesso à Informação dispensa da divulgação obrigatória na internet os municípios com população de até:",a:["10.000 habitantes","50.000 habitantes","100.000 habitantes","5.000 habitantes"],e:"Art. 8º, §4º. Esses municípios continuam obrigados a divulgar a execução orçamentária e financeira em tempo real.",b:"Lei 12.527/2011, art. 8º, §4º"},
-{id:"l33",m:"L",t:"Acesso à informação",q:"Pela Lei nº 12.527/2011, a informação classificada como secreta tem prazo máximo de restrição de acesso de:",a:["15 anos","25 anos","5 anos","100 anos"],e:"Ultrassecreta 25, secreta 15, reservada 5. Informação pessoal: até 100 anos.",b:"Lei 12.527/2011, art. 24"},
-{id:"l34",m:"L",t:"Improbidade",q:"Revelar fato de que tem ciência em razão das atribuições e que deva permanecer em segredo configura, pela Lei nº 8.429/1992, ato de improbidade que:",a:["atenta contra os princípios da Administração Pública","importa enriquecimento ilícito","causa lesão ao erário","não configura improbidade"],e:"Art. 11, III. Na secretaria escolar, dados sigilosos de alunos e servidores entram nessa regra.",b:"Lei 8.429/1992, art. 11, III"},
-{id:"l35",m:"L",t:"Improbidade",q:"Após a Lei nº 14.230/2021, a ação por improbidade administrativa prescreve em:",a:["8 anos, contados a partir da ocorrência do fato","5 anos após o término do mandato","10 anos, contados da descoberta do fato","nunca prescreve"],e:"Art. 23 da Lei 8.429/1992, com a redação de 2021. A ressarcibilidade de dano doloso tem regra própria no STF.",b:"Lei 8.429/1992, art. 23"},
-{id:"l36",m:"L",t:"Estatuto de Lucas",q:"Segundo o Estatuto dos Servidores de Lucas do Rio Verde (LC nº 223/2022), NÃO é penalidade disciplinar prevista:",a:["repreensão","advertência","suspensão","destituição de cargo em comissão"],e:"O Estatuto de Lucas prevê advertência, suspensão, demissão, cassação de aposentadoria e destituição de cargo em comissão. Repreensão aparece em estatutos de outros entes, não neste.",b:"LC 223/2022, seção Das Penalidades"},
-{id:"l37",m:"L",t:"Estatuto de Lucas",q:"De acordo com a LC nº 223/2022, a penalidade de suspensão:",a:["não pode exceder 90 dias","não pode exceder 30 dias","pode chegar a 180 dias","é sempre convertida em multa"],e:"Aplica-se na reincidência de faltas punidas com advertência e na violação das demais proibições que não levem à demissão, até 90 dias.",b:"LC 223/2022, seção Das Penalidades"},
-{id:"l38",m:"L",t:"Estatuto de Lucas",q:"Pela LC nº 223/2022, se o servidor não praticar nova infração, os registros das penalidades de advertência e de suspensão serão cancelados, respectivamente, após:",a:["2 e 3 anos de efetivo exercício","3 e 5 anos de efetivo exercício","1 e 2 anos de efetivo exercício","5 e 10 anos de efetivo exercício"],e:"Atenção: na Lei 8.112/1990 (federal) os prazos são 3 e 5 anos. No Estatuto de Lucas são 2 e 3, uma pegadinha clássica.",b:"LC 223/2022, seção Das Penalidades"},
-{id:"l39",m:"L",t:"Agentes públicos",q:"O emprego público caracteriza-se por:",a:["vínculo regido pela CLT (regime celetista)","vínculo estatutário com estabilidade imediata","ocupação sem necessidade de concurso","ser exclusivo de agentes políticos"],e:"Cargo = regime estatutário; emprego = regime celetista; função = conjunto de atribuições sem cargo (ex.: função de confiança).",b:"Cargo, emprego e função"},
-{id:"l40",m:"L",t:"Agentes públicos",q:"A exoneração de servidor efetivo, a pedido:",a:["é forma de vacância e não tem caráter punitivo","é penalidade aplicada após processo disciplinar","equivale à demissão","impede nova investidura em cargo público"],e:"Demissão é punição; exoneração não. As duas geram vacância do cargo.",b:"Vacância"},
-// ---------- ESPECÍFICOS ----------
-{id:"e41",m:"E",t:"LDB",q:"Segundo a LDB, a educação básica é obrigatória e gratuita dos:",a:["4 aos 17 anos de idade","6 aos 14 anos de idade","0 aos 17 anos de idade","4 aos 14 anos de idade"],e:"Art. 4º, I: pré-escola, ensino fundamental e ensino médio.",b:"Lei 9.394/1996, art. 4º, I"},
-{id:"e42",m:"E",t:"LDB",q:"Conforme a LDB, o ensino fundamental obrigatório tem duração de:",a:["9 anos, iniciando-se aos 6 anos de idade","8 anos, iniciando-se aos 7 anos de idade","9 anos, iniciando-se aos 5 anos de idade","10 anos, iniciando-se aos 6 anos de idade"],e:"Art. 32 da LDB.",b:"Lei 9.394/1996, art. 32"},
-{id:"e43",m:"E",t:"LDB",q:"Na educação infantil, segundo a LDB, a avaliação far-se-á:",a:["mediante acompanhamento e registro do desenvolvimento das crianças, sem o objetivo de promoção","por meio de provas bimestrais com nota mínima","com retenção da criança que não atingir 60% de aproveitamento","somente ao final da pré-escola, para acesso ao ensino fundamental"],e:"Art. 31, I. Não há reprovação na educação infantil.",b:"Lei 9.394/1996, art. 31, I"},
-{id:"e44",m:"E",t:"LDB",q:"Na educação infantil, a LDB exige frequência mínima de:",a:["60% do total de horas","75% do total de horas","50% do total de horas","90% do total de horas"],e:"Art. 31, IV. No ensino fundamental e médio, a exigência é 75%.",b:"Lei 9.394/1996, art. 31, IV"},
-{id:"e45",m:"E",t:"LDB",q:"Entre as incumbências dos estabelecimentos de ensino previstas na LDB, está:",a:["notificar ao Conselho Tutelar a relação dos alunos com faltas acima de 30% do percentual permitido em lei","aplicar multa aos pais de alunos faltosos","excluir do sistema o aluno com mais de 25% de faltas","comunicar à Polícia Militar as faltas injustificadas"],e:"Art. 12, VIII. A secretaria escolar é quem levanta esses dados de frequência.",b:"Lei 9.394/1996, art. 12, VIII"},
-{id:"e46",m:"E",t:"LDB",q:"Segundo a LDB, a escola deve informar pai e mãe, conviventes ou não com seus filhos, sobre:",a:["a frequência e o rendimento dos alunos, bem como a execução da proposta pedagógica","somente as faltas injustificadas","apenas o resultado final do ano","nada, salvo se houver pedido judicial"],e:"Art. 12, VII. Vale também para pais separados que não moram com o aluno.",b:"Lei 9.394/1996, art. 12, VII"},
-{id:"e47",m:"E",t:"LDB",q:"A LDB permite que a escola reclassifique alunos:",a:["inclusive quando se tratar de transferências entre estabelecimentos do País e do exterior, com base nas normas curriculares gerais","apenas por decisão do Conselho Tutelar","somente no primeiro ano do ensino fundamental","em nenhuma hipótese após a matrícula"],e:"Art. 23, §1º. Classificação (art. 24, II) é a primeira colocação; reclassificação é o reposicionamento.",b:"Lei 9.394/1996, art. 23, §1º"},
-{id:"e48",m:"E",t:"ECA",q:"Segundo o ECA, o acesso ao ensino obrigatório e gratuito é:",a:["direito público subjetivo","faculdade do Poder Público","benefício condicionado à renda familiar","direito exclusivo de quem tem 6 a 14 anos"],e:"Art. 54, §1º. Se o poder público não oferece ou oferece de forma irregular, a autoridade pode ser responsabilizada (§2º).",b:"Lei 8.069/1990, art. 54, §1º"},
-{id:"e49",m:"E",t:"ECA",q:"Conforme o ECA, compete ao poder público, em relação ao ensino fundamental:",a:["recensear os educandos, fazer-lhes a chamada e zelar, junto aos pais ou responsável, pela frequência à escola","escolher a escola em que cada aluno estudará, sem participação da família","aplicar as penalidades aos pais de alunos faltosos","dispensar da matrícula os alunos que trabalham"],e:"Art. 54, §3º.",b:"Lei 8.069/1990, art. 54, §3º"},
-{id:"e50",m:"E",t:"ECA",q:"Para o ECA, considera-se criança a pessoa:",a:["até 12 anos de idade incompletos","até 14 anos de idade completos","até 10 anos de idade","até 18 anos de idade incompletos"],e:"Art. 2º: criança até 12 anos incompletos; adolescente de 12 a 18 anos.",b:"Lei 8.069/1990, art. 2º"},
-{id:"e51",m:"E",t:"Arquivo",q:"O arquivo corrente reúne documentos que:",a:["estão em curso ou são consultados com frequência, e ficam próximos do setor que os produziu","já cumpriram seu prazo e aguardam eliminação","têm valor histórico e devem ser guardados para sempre","foram digitalizados e descartados em papel"],e:"Primeira idade: uso frequente, guarda junto ao setor.",b:"Teoria das três idades"},
-{id:"e52",m:"E",t:"Arquivo",q:"Segundo a Lei nº 8.159/1991, os documentos de valor permanente são:",a:["inalienáveis e imprescritíveis","eliminados após 25 anos","vendidos quando perdem o uso administrativo","de guarda facultativa"],e:"Art. 10. Não podem ser vendidos, doados nem eliminados.",b:"Lei 8.159/1991, art. 10"},
-{id:"e53",m:"E",t:"Arquivo",q:"Pela Lei nº 8.159/1991, a eliminação de documentos produzidos por instituições públicas:",a:["depende de autorização da instituição arquivística pública na sua esfera de competência","pode ser feita livremente pelo chefe do setor","é proibida em qualquer caso","depende apenas de digitalização prévia"],e:"Art. 9º. Na prática, segue a tabela de temporalidade aprovada.",b:"Lei 8.159/1991, art. 9º"},
-{id:"e54",m:"E",t:"Arquivo",q:"A gestão de documentos compreende os procedimentos referentes a:",a:["produção, tramitação, uso, avaliação e arquivamento em fase corrente e intermediária, visando à eliminação ou ao recolhimento para guarda permanente","somente à restauração de documentos antigos","exclusivamente à digitalização de processos","apenas à guarda de documentos históricos"],e:"Art. 3º da Lei 8.159/1991.",b:"Lei 8.159/1991, art. 3º"},
-{id:"e55",m:"E",t:"Redação oficial",q:"Em comunicação oficial, a concordância correta com o pronome de tratamento está em:",a:["Vossa Excelência conhece o seu compromisso com a educação.","Vossa Excelência conheceis vosso compromisso com a educação.","Vossa Excelência conhece o vosso compromisso com a educação.","Vossa Excelência conheces teu compromisso com a educação."],e:"Pronomes de tratamento levam verbo e possessivos na 3ª pessoa: conhece, seu.",b:"Manual de Redação da Presidência: concordância"},
-{id:"e56",m:"E",t:"Redação oficial",q:"Na redação oficial, a impessoalidade significa:",a:["ausência de impressões individuais de quem comunica, pois o texto fala em nome do serviço público","uso obrigatório da primeira pessoa do singular","proibição de citar o destinatário","uso de linguagem técnica de difícil compreensão"],e:"Quem fala é sempre o serviço público. A comunicação também deve ser clara e acessível.",b:"Manual de Redação da Presidência: impessoalidade"},
-{id:"e57",m:"E",t:"Documentos",q:"Na lavratura de uma ata, recomenda-se:",a:["escrever sem parágrafos e sem espaços em branco, para evitar acréscimos posteriores","deixar linhas em branco entre os assuntos","usar abreviações livremente para economizar espaço","assinar apenas pelo presidente da reunião, sem identificar os presentes"],e:"Texto corrido impede que alguém insira conteúdo depois da aprovação.",b:"Redação de atas"},
-{id:"e58",m:"E",t:"Planilha",q:"Nas planilhas eletrônicas, toda fórmula deve começar com o sinal:",a:["=","#","@","$"],e:"O igual indica que o conteúdo é uma fórmula. O $ serve para fixar referências.",b:"Planilha eletrônica: fórmulas"},
-{id:"e59",m:"E",t:"Planilha",q:"No Excel, o atalho que insere a data atual na célula selecionada é:",a:["Ctrl + ;","Ctrl + D","Ctrl + Shift + T","Alt + D"],e:"Ctrl+; insere a data; Ctrl+Shift+; insere a hora. A Selecon cobrou atalho de data no Excel em 2022.",b:"Planilha eletrônica: atalhos"},
-{id:"e60",m:"E",t:"Planilha",q:"A fórmula =CONT.SE(B2:B30;\"Aprovado\") retorna:",a:["a quantidade de células do intervalo que contêm “Aprovado”","a soma dos valores das células aprovadas","a média das notas dos aprovados","o primeiro aluno aprovado da lista"],e:"CONT.SE conta as células que atendem ao critério. Muito útil na secretaria para fechar resultados.",b:"Planilha eletrônica: CONT.SE"},
-{id:"e61",m:"E",t:"Editor de textos",q:"No editor de textos, o recurso que registra todas as alterações feitas no documento, permitindo aceitá-las ou rejeitá-las, é:",a:["Controlar Alterações","Pincel de Formatação","Quebra de Página","Mala Direta"],e:"A Mala Direta gera vários documentos a partir de uma lista, por exemplo declarações para muitos alunos.",b:"Editor de textos"},
-{id:"e62",m:"E",t:"Editor de textos",q:"O recurso do editor de textos que gera vários documentos personalizados, como declarações para cada aluno, a partir de uma lista de dados, é a:",a:["Mala Direta","Controlar Alterações","Hifenização","Régua"],e:"Mala Direta combina um modelo com uma planilha de dados.",b:"Editor de textos: mala direta"},
-{id:"e63",m:"E",t:"Sistema operacional",q:"No Windows, o atalho Ctrl + X serve para:",a:["recortar o item selecionado","copiar o item selecionado","colar o item","fechar a janela"],e:"Ctrl+C copia, Ctrl+X recorta, Ctrl+V cola, Ctrl+Z desfaz.",b:"Sistema operacional: atalhos"},
-{id:"e64",m:"E",t:"Internet",q:"Ao acessar o sistema de gestão escolar, o endereço começa com “https”. Isso indica que:",a:["a comunicação entre o navegador e o site é criptografada","o site é obrigatoriamente do governo","o site não pode ter vírus","a navegação não fica registrada no histórico"],e:"O S de HTTPS indica protocolo seguro (TLS). Não garante que o site seja confiável.",b:"Internet: protocolos"},
-{id:"e65",m:"E",t:"Internet",q:"A navegação anônima (ou privada) do navegador:",a:["não salva histórico, cookies e dados de formulário no computador após fechar a janela","torna o usuário invisível para o provedor e para os sites","impede a instalação de vírus","acelera a conexão com a internet"],e:"Ela só evita registros locais. Provedor, rede da escola e sites continuam vendo o acesso.",b:"Navegadores"},
-{id:"e66",m:"E",t:"Segurança",q:"O código malicioso que criptografa os arquivos do computador e exige pagamento para liberá-los é o:",a:["ransomware","spyware","worm","adware"],e:"Ransom = resgate. Backup atualizado é a principal defesa.",b:"Segurança da informação: malware"},
-{id:"e67",m:"E",t:"LGPD",q:"O princípio da LGPD que limita o tratamento ao mínimo necessário para atingir a finalidade é o da:",a:["necessidade","transparência","livre acesso","qualidade dos dados"],e:"Art. 6º, III. Ex.: não pedir dados que a matrícula não exige.",b:"Lei 13.709/2018, art. 6º, III"},
-{id:"e68",m:"E",t:"LGPD",q:"Pela LGPD, o dado anonimizado:",a:["não é considerado dado pessoal, salvo se o processo de anonimização puder ser revertido","é sempre considerado dado pessoal sensível","não pode ser usado em estatísticas","depende de consentimento do titular para cada uso"],e:"Art. 12. Por isso o Censo Escolar divulga dados agregados e anonimizados.",b:"Lei 13.709/2018, art. 12"},
-{id:"e69",m:"E",t:"LGPD",q:"O órgão responsável por fiscalizar o cumprimento da LGPD é a:",a:["Autoridade Nacional de Proteção de Dados (ANPD)","Controladoria-Geral da União","Agência Nacional de Telecomunicações","Polícia Federal"],e:"A ANPD fiscaliza e aplica as sanções da LGPD.",b:"Lei 13.709/2018, art. 55-A e seguintes"},
-{id:"e70",m:"E",t:"Censo escolar",q:"O sistema eletrônico pelo qual as escolas informam os dados do Censo Escolar ao Inep é o:",a:["Educacenso","SISU","e-SUS","Siconfi"],e:"Educacenso é o sistema do Censo Escolar. SISU é o sistema de seleção do ensino superior.",b:"Censo escolar"},
-{id:"e71",m:"E",t:"Atendimento",q:"Ao atender o telefone da secretaria escolar, o servidor deve inicialmente:",a:["identificar a escola ou o setor e o próprio nome, e então ouvir a demanda","perguntar quem está falando antes de se identificar","pedir que a pessoa ligue mais tarde","transferir a ligação para a direção"],e:"A identificação do setor dá segurança ao usuário e agiliza o atendimento.",b:"Atendimento ao público"},
-{id:"e72",m:"E",t:"Materiais",q:"É exemplo de material de consumo em uma secretaria escolar:",a:["papel A4","impressora","armário de aço","computador"],e:"Material de consumo se esgota com o uso ou dura menos de dois anos. Os demais são permanentes.",b:"Lei 4.320/1964, art. 15, §2º"},
-{id:"e73",m:"E",t:"Almoxarifado",q:"No controle de estoque, o critério PEPS determina que:",a:["os primeiros materiais que entram são os primeiros a sair","os últimos materiais que entram são os primeiros a sair","sai primeiro o material de maior valor","o estoque é avaliado pela média de preços"],e:"PEPS (primeiro a entrar, primeiro a sair) evita que materiais vençam no almoxarifado, como os da merenda.",b:"Controle de estoque"},
-{id:"e74",m:"E",t:"Patrimônio",q:"O inventário de bens patrimoniais consiste em:",a:["levantar fisicamente os bens e conferi-los com os registros patrimoniais","comprar novos bens para repor os antigos","vender bens inservíveis","registrar apenas os bens doados"],e:"O inventário confronta o que existe com o que está registrado e aponta divergências.",b:"Controle patrimonial"},
-{id:"e75",m:"E",t:"Ética",q:"Um colega pede ao servidor da secretaria que altere a nota de um aluno no sistema “para ajudar a família”. A conduta correta é:",a:["recusar, pois alterar registro escolar sem base legal fere a legalidade e a moralidade","alterar, se a família for carente","alterar e comunicar depois à direção","alterar apenas se o professor concordar verbalmente"],e:"Só se altera registro com documento e autorização formal (por exemplo, revisão de nota pelo conselho de classe). Fora disso, pode configurar infração e até crime.",b:"Ética no serviço público"}
-];
-
+const TEXTOS=window.LRV_TEXTOS,Q=window.LRV_Q,AS=window.LRV_ASSUNTOS,PLANO=window.LRV_PLANO;
 const MAT={P:"Português",L:"Legislação",E:"Específicos"};
 const PESO={P:1,L:1,E:1.5};
-const KEY="lrv-tae-v1";
+const KEY="lrv-tae-v1",SIMKEY=KEY+"-sim";
+const INTERVALOS=[3,7,14,30,60];
+const AMAP={};for(const[k,v]of Object.entries(AS))for(const t of v.ts){const key=v.m+"|"+t;if(!AMAP[key])AMAP[key]=k}
+const asOf=q=>AMAP[q.m+"|"+q.t]||"";
 let S={ans:{},sims:[]};
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
@@ -319,51 +183,135 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const L4="ABCD";
-let filt="T",run=null,tick=null,txtOpen=false;
-const SIMKEY=KEY+"-sim";
+const iso=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");
+const TODAY=iso(new Date());
+const addDays=(s,n)=>{const[y,m,d]=s.split("-").map(Number);return iso(new Date(y,m-1,d+n))};
+const br=s=>{const[y,m,d]=s.split("-");return d+"/"+m};
+const WD=["dom","seg","ter","qua","qui","sex","sáb"];
+const wd=s=>{const[y,m,d]=s.split("-").map(Number);return WD[new Date(y,m-1,d).getDay()]};
+const due=a=>a&&(a.due?a.due<=TODAY:!a.ok);
+const dueList=()=>Q.filter(q=>due(S.ans[q.id]));
+function grade(q,ok){
+  const a=S.ans[q.id]||{n:0,st:0};
+  const st=ok?(a.st||0)+1:0;
+  S.ans[q.id]={ok,n:(a.n||0)+1,st,due:ok?addDays(TODAY,INTERVALOS[Math.min(st-1,INTERVALOS.length-1)]):addDays(TODAY,1),last:TODAY};
+}
+const nextTxt=a=>!a?"":a.ok?`Volta para revisão em ${br(a.due)}.`:"Volta para revisão amanhã.";
+let filt="T",run=null,tick=null,txtOpen=false,dayIdx=null,resFrom="sim";
+
 const saveSim=()=>{try{if(run&&run.sim)localStorage.setItem(SIMKEY,JSON.stringify({ids:run.list.map(x=>x.q.id),o:run.list.map(x=>x.o),p:run.list.map(x=>x.pick),i:run.i,end:run.end}));else localStorage.removeItem(SIMKEY)}catch(e){}};
 const loadSim=()=>{try{const s=JSON.parse(localStorage.getItem(SIMKEY)||"null");if(!s)return null;const list=s.ids.map((id,n)=>({q:Q.find(q=>q.id===id),o:s.o[n],pick:s.p[n]}));if(list.some(x=>!x.q))return null;return {sim:true,list,i:s.i||0,end:s.end}}catch(e){return null}};
 const clearSim=()=>{try{localStorage.removeItem(SIMKEY)}catch(e){}};
 
 function show(v){
-  for(const s of["home","quiz","res","provas"])$("v-"+s).hidden=s!==v;
-  const nv=v==="quiz"?(run&&run.sim?"sim":"train"):v==="res"?"sim":v;
+  for(const s of["home","day","train","quiz","res","provas"])$("v-"+s).hidden=s!==v;
+  const nv=v==="quiz"?(run&&run.sim?"sim":run&&run.from||"train"):v==="res"?resFrom:v;
   document.querySelectorAll(".bnav button").forEach(b=>b.setAttribute("aria-current",b.dataset.v===nv));
   scrollTo(0,0);
+}
+
+function statsOf(qs){const r=qs.filter(q=>S.ans[q.id]),k=r.filter(q=>S.ans[q.id].ok).length;return{n:r.length,k,p:r.length?Math.round(k/r.length*100):null}}
+function weakest(m){
+  return Object.keys(AS).filter(k=>!m||AS[k].m===m).map(k=>({k,s:statsOf(Q.filter(q=>asOf(q)===k))})).filter(x=>x.s.n>=3).sort((a,b)=>a.s.p-b.s.p);
+}
+function todayIndex(){let i=PLANO.findIndex(p=>p.d===TODAY);if(i<0)i=TODAY<PLANO[0].d?0:PLANO.length-1;return i}
+const FASE={teoria:"Fase 1 · Teoria + questões",questoes:"Fase 2 · Questões",simulado:"Fase 3 · Simulado",revisao:"Fase 3 · Revisão",leve:"Véspera",prova:"Dia da prova"};
+function dayAssuntos(p){
+  let a=[];
+  for(const k of p.a){
+    if(k==="*E")a.push(...Object.keys(AS).filter(x=>AS[x].m==="E"));
+    else if(k==="*fracos"){const w=weakest("E").slice(0,2).map(x=>x.k);a.push(...(w.length?w:["e-ldb","e-redacao"]))}
+    else a.push(k);
+  }
+  return [...new Set(a)];
+}
+function dayTitle(p){
+  if(p.f==="simulado")return "Simulado de 40 questões";
+  if(p.f==="revisao")return "Revisão dos erros"+(p.a.length?" + lei seca":"");
+  if(p.f==="leve")return "Revisão leve e descanso";
+  if(p.f==="prova")return "Prova! Chegue 1h antes";
+  const a=dayAssuntos(p);
+  return p.a.includes("*E")?"Revisão geral de Específicos + "+AS[a.at(-1)].nome:a.map(k=>AS[k].nome).join(" + ");
 }
 
 function home(){
   const d=Math.ceil((new Date(2027,1,14)-new Date(new Date().toDateString()))/864e5);
   $("cd").innerHTML=d>0?`Faltam <b>${d}</b> dias para a prova`:d===0?"<b>Hoje é dia de prova</b>":"Prova realizada";
-  const ids=Object.keys(S.ans),ok=ids.filter(i=>S.ans[i].ok).length;
+  const p=PLANO[todayIndex()];
+  $("today").innerHTML=`<small>${p.d===TODAY?"HOJE":"PRÓXIMO DIA DO PLANO"} · ${wd(p.d)} ${br(p.d)} · ${FASE[p.f]}</small><h2>${esc(dayTitle(p))}</h2><p>${["teoria","questoes"].includes(p.f)?"Leia o resumo e resolva as questões do dia.":p.f==="simulado"?"Faça sem consultar, no tempo de prova.":"Siga o plano do dia."}</p><button data-act="day">Abrir o estudo de hoje</button>`;
+  const ids=Object.keys(S.ans).filter(id=>Q.some(q=>q.id===id)),ok=ids.filter(i=>S.ans[i].ok).length,dl=dueList().length;
   $("s-done").textContent=ids.length;
   $("s-pct").textContent=ids.length?Math.round(ok/ids.length*100)+"%":"—";
-  $("s-err").textContent=ids.length-ok;
-  $("bars").innerHTML=Object.keys(MAT).map(m=>{
-    const qs=Q.filter(q=>q.m===m),r=qs.filter(q=>S.ans[q.id]),k=r.filter(q=>S.ans[q.id].ok).length;
-    const p=r.length?Math.round(k/r.length*100):0;
-    return `<div class="bar"><header><span>${MAT[m]}</span><span class="mute">${r.length}/${qs.length} · ${r.length?p+"% de acerto":"sem respostas"}</span></header><div class="tr"><i style="width:${p}%"></i></div></div>`}).join("");
-  const F=[["T","Todas"],["P","Português"],["L","Legislação"],["E","Específicos"],["N","Não respondidas"]];
-  $("filt").innerHTML=F.map(([k,n])=>`<button class="chip" data-f="${k}" aria-pressed="${filt===k}">${n}</button>`).join("");
+  $("s-due").textContent=dl;
+  $("go-rev").textContent=dl?`Fazer as revisões de hoje (${dl})`:"Nenhuma revisão pendente hoje";
+  $("go-rev").disabled=!dl;
+  $("bars").innerHTML=Object.keys(MAT).map(m=>{const qs=Q.filter(q=>q.m===m),s=statsOf(qs);
+    return `<div class="bar"><header><span>${MAT[m]}</span><span class="mute">${s.n}/${qs.length} · ${s.n?s.p+"% de acerto":"sem respostas"}</span></header><div class="tr"><i style="width:${s.p||0}%"></i></div></div>`}).join("");
+  const w=weakest().slice(0,3);
+  $("weak").innerHTML=w.length?w.map(x=>`<div style="display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)"><span>${esc(AS[x.k].nome)}</span><b style="color:var(--rose)">${x.s.p}%</b></div>`).join(""):"Responda pelo menos 3 questões de um assunto para aparecer aqui.";
   const sv=loadSim();$("go-sim").textContent=sv?`Continuar simulado (${sv.list.filter(x=>x.pick!==null).length}/40 respondidas)`:"Simulado completo (40 questões, 3h)";
   $("sims").innerHTML=S.sims.length?S.sims.slice(-5).reverse().map(s=>`<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)"><span>${esc(s.d)}</span><span><b style="color:${s.n>=25?"var(--ok)":"var(--rose)"}">${s.n.toFixed(1).replace(".",",")}</b> / 50</span></div>`).join(""):"Nenhum simulado ainda.";
 }
 
-function startTrain(kind){
-  let qs=Q;
-  if(kind==="err")qs=Q.filter(q=>S.ans[q.id]&&!S.ans[q.id].ok);
-  else if(filt==="N")qs=Q.filter(q=>!S.ans[q.id]);
-  else if(filt!=="T")qs=Q.filter(q=>q.m===filt);
-  if(!qs.length){$("v-quiz").innerHTML=`<h2 style="font-size:30px">${kind==="err"?"Nenhum erro para revisar":"Você já respondeu todas"}</h2><p class="mute">${kind==="err"?"Responda algumas questões primeiro.":"Escolha outro filtro ou refaça pelo filtro “Todas”."}</p><button class="big" data-act="home">Voltar</button>`;show("quiz");return}
-  run={sim:false,list:shuf(qs).map(q=>({q,o:shuf([0,1,2,3]),pick:null})),i:0};
-  quiz();
+const resumoHTML=(k,open)=>AS[k]?`<details class="res-card" ${open?"open":""}><summary>Resumo · ${esc(AS[k].nome)}</summary><ul>${AS[k].r.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:"";
+
+function day(){
+  if(dayIdx===null)dayIdx=todayIndex();
+  const p=PLANO[dayIdx],a=dayAssuntos(p);
+  const qs=Q.filter(q=>a.includes(asOf(q))),s=statsOf(qs);
+  let body="";
+  if(["teoria","questoes"].includes(p.f)){
+    const n=p.f==="teoria"?10:20;
+    body=`<p class="mute">${p.f==="teoria"?"1º leia o resumo de cada assunto (5 a 10 min). 2º resolva as questões. 3º leia a explicação de cada erro.":"Dia de questões: resolva, leia a explicação de cada erro e volte ao resumo quando errar."}</p>
+    ${p.a.includes("*E")?`<p class="mute">Hoje é revisão geral: os resumos estão fechados, abra só os que precisar.</p>`:""}
+    ${a.map((k,i)=>resumoHTML(k,!p.a.includes("*E")&&i===0)).join("")}
+    <p class="mute" style="font-size:14px">${qs.length} questões no banco para esses assuntos · ${s.n} já respondidas${s.n?" · "+s.p+"% de acerto":""}</p>
+    <button class="big" data-act="daystart" data-n="${n}">Resolver ${Math.min(n,qs.length)} questões do dia</button>`;
+  }else if(p.f==="simulado"){
+    body=`<p>Faça o simulado completo de uma vez, sem consultar nada. Depois corrija e anote os erros.</p><button class="big" data-act="sim">Começar simulado</button>`;
+  }else if(p.f==="revisao"){
+    body=`<p>Refaça as questões que você errou e as revisões pendentes.</p>${a.map(k=>resumoHTML(k,false)).join("")}<button class="big" data-act="rev">Fazer revisões (${dueList().length})</button><button class="big ghost" data-act="err">Refazer todos os erros</button>`;
+  }else if(p.f==="leve"){
+    body=`<p>Leia só os resumos dos assuntos em que você foi pior. Separe documento com foto, caneta azul ou preta de corpo transparente e o cartão de convocação. Durma cedo.</p>${weakest().slice(0,3).map(x=>resumoHTML(x.k,false)).join("")}`;
+  }else body=`<p>Boa prova. Chegue 1h antes do horário do cartão de convocação. Prova de nível médio: 3 horas, normalmente à tarde.</p>`;
+  $("v-day").innerHTML=`<div class="daynav"><button data-act="dprev" ${dayIdx?"":"disabled"} aria-label="Dia anterior">‹</button><div><small>${wd(p.d)} ${br(p.d)} · dia ${dayIdx+1} de ${PLANO.length}${p.d===TODAY?" · hoje":""}</small><b>${FASE[p.f]}</b></div><button data-act="dnext" ${dayIdx<PLANO.length-1?"":"disabled"} aria-label="Próximo dia">›</button></div>
+  <h2 style="font-size:28px;margin-bottom:12px">${esc(dayTitle(p))}</h2>${body}`;
+  show("day");
+}
+function pickForDay(qs,n){
+  const d=shuf(qs.filter(q=>due(S.ans[q.id]))),nw=shuf(qs.filter(q=>!S.ans[q.id])),old=qs.filter(q=>S.ans[q.id]&&!due(S.ans[q.id])).sort((a,b)=>(S.ans[a.id].last||"").localeCompare(S.ans[b.id].last||""));
+  return [...d,...nw,...old].slice(0,n);
+}
+
+function trainView(){
+  const F=[["T","Todas"],["P","Português"],["L","Legislação"],["E","Específicos"]];
+  $("filt").innerHTML=F.map(([k,n])=>`<button class="chip" data-f="${k}" aria-pressed="${filt===k}">${n}</button>`).join("");
+  const sel=$("assunto"),cur=sel.value;
+  const ks=Object.keys(AS).filter(k=>filt==="T"||AS[k].m===filt);
+  sel.innerHTML=`<option value="">Todos os assuntos</option>`+ks.map(k=>{const s=statsOf(Q.filter(q=>asOf(q)===k));return `<option value="${k}">${esc(AS[k].nome)} (${Q.filter(q=>asOf(q)===k).length})${s.n?" · "+s.p+"%":""}</option>`}).join("");
+  if(ks.includes(cur))sel.value=cur;
+  $("tr-resumo").innerHTML=sel.value?resumoHTML(sel.value,false):"";
+  show("train");
+}
+
+function startList(qs,from){
+  if(!qs.length){$("v-quiz").innerHTML=`<h2 style="font-size:28px">Nada para resolver aqui</h2><p class="mute">Você já respondeu tudo neste filtro, ou não há erros e revisões pendentes.</p><button class="big" data-act="home">Voltar</button>`;run=null;show("quiz");return}
+  run={sim:false,from,list:qs.map(q=>({q,o:shuf([0,1,2,3]),pick:null})),i:0};quiz();
+}
+function startTrain(){
+  let qs=Q;const a=$("assunto").value;
+  if(filt!=="T")qs=qs.filter(q=>q.m===filt);
+  if(a)qs=qs.filter(q=>asOf(q)===a);
+  if($("only-new").checked)qs=qs.filter(q=>!S.ans[q.id]);
+  startList(shuf(qs),"train");
 }
 
 function startSim(){
   const saved=loadSim();
   if(saved){run=saved;startClock();if(run.end<=Date.now())finish();else quiz();return}
-  const tx=Math.random()<.5?1:2,pt=Q.filter(q=>q.m==="P"&&q.x===tx),pa=shuf(Q.filter(q=>q.m==="P"&&!q.x));
-  const sel=[...pt,...pa.slice(0,10-pt.length),...shuf(Q.filter(q=>q.m==="L")).slice(0,10),...shuf(Q.filter(q=>q.m==="E")).slice(0,20)];
+  const txs=[...new Set(Q.filter(q=>q.x).map(q=>q.x))];
+  const tx=txs[Math.random()*txs.length|0],pt=Q.filter(q=>q.m==="P"&&q.x===tx),pa=shuf(Q.filter(q=>q.m==="P"&&!q.x));
+  const sel=[...pt.slice(0,10),...pa.slice(0,Math.max(0,10-pt.length)),...shuf(Q.filter(q=>q.m==="L")).slice(0,10),...shuf(Q.filter(q=>q.m==="E")).slice(0,20)];
   run={sim:true,list:sel.map(q=>({q,o:shuf([0,1,2,3]),pick:null})),i:0,end:Date.now()+3*3600e3};
   saveSim();startClock();quiz();
 }
@@ -373,66 +321,84 @@ function startClock(){
 const fmt=s=>`${s/3600|0}:${String((s%3600)/60|0).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
 
 function quiz(){
-  const it=run.list[run.i],q=it.q,done=it.pick!==null,rev=done&&!run.sim;
+  const it=run.list[run.i],q=it.q,done=it.pick!==null,rev=done&&!run.sim,k=asOf(q);
   const tx=q.x?`<details class="txt" ${txtOpen?"open":""}><summary>Texto de apoio (questões de Português)</summary>${TEXTOS[q.x].map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:"";
-  const alts=it.o.map((k,n)=>{
+  const alts=it.o.map((j,n)=>{
     let c="";
-    if(rev){if(k===0)c="ok";else if(it.pick===k)c="no"}
-    else if(it.pick===k)c="sel";
-    return `<button class="alt ${c}" data-k="${k}" ${rev?"disabled":""}><b>${L4[n]}</b><span>${esc(q.a[k])}</span></button>`}).join("");
-  const exp=rev?`<div class="exp"><h3 style="color:${it.pick===0?"var(--ok)":"var(--rose)"}">${it.pick===0?"Acertou.":"Errou. A correta é a "+L4[it.o.indexOf(0)]+"."}</h3>${esc(q.e)}<div class="src">Base: ${esc(q.b)}</div></div>`:"";
-  const head=`<div class="qhead"><span>${run.sim?"Simulado · ":""}Questão ${run.i+1} de ${run.list.length}</span><span class="tag">${MAT[q.m]} · ${esc(q.t)}</span>${run.sim?`<span class="timer" id="tm">${fmt(Math.max(0,Math.round((run.end-Date.now())/1000)))}</span>`:""}</div>`;
+    if(rev){if(j===0)c="ok";else if(it.pick===j)c="no"}
+    else if(it.pick===j)c="sel";
+    return `<button class="alt ${c}" data-k="${j}" ${rev?"disabled":""}><b>${L4[n]}</b><span>${esc(q.a[j])}</span></button>`}).join("");
+  const exp=rev?`<div class="exp"><h3 style="color:${it.pick===0?"var(--ok)":"var(--rose)"}">${it.pick===0?"Acertou.":"Errou. A correta é a "+L4[it.o.indexOf(0)]+"."}</h3>${esc(q.e)}<div class="src">Base: ${esc(q.b)}</div>${run.review?"":`<div class="next">${nextTxt(S.ans[q.id])}</div>`}</div>${it.pick!==0?resumoHTML(k,false):""}`:"";
+  const head=`<div class="qhead"><span>${run.sim?"Simulado · ":""}Questão ${run.i+1} de ${run.list.length}</span><span class="tag">${MAT[q.m]} · ${esc(AS[k]?AS[k].nome:q.t)}</span>${run.sim?`<span class="timer" id="tm">${fmt(Math.max(0,Math.round((run.end-Date.now())/1000)))}</span>`:""}</div>`;
   const last=run.i===run.list.length-1;
   const nav=run.sim
     ?`<div class="nav2"><button data-act="prev" ${run.i?"":"disabled"}>Anterior</button>${last?`<button class="pri" data-act="finish">Entregar simulado</button>`:`<button class="pri" data-act="next">Próxima</button>`}</div>
-      <div class="grid">${run.list.map((x,n)=>`<button data-go="${n}" class="${x.pick!==null?"an":""} ${n===run.i?"cur":""}">${n+1}</button>`).join("")}</div>
+      <div class="grid">${run.list.map((x,n)=>`<button data-go="${n}" class="${x.pick!==null?"an":""} ${n===run.i?"cur":""}" aria-label="Questão ${n+1}">${n+1}</button>`).join("")}</div>
       ${last?"":`<button class="big ghost" style="margin-top:16px" data-act="finish">Entregar simulado agora</button>`}`
-    :`<div class="nav2"><button data-act="home">Sair</button>${done?`<button class="pri" data-act="next">${last?"Finalizar":"Próxima"}</button>`:""}</div>`;
+    :`<div class="nav2"><button data-act="${run.review?"home":"exit"}">Sair</button>${done?`<button class="pri" data-act="next">${last?"Finalizar":"Próxima"}</button>`:""}</div>`;
   if(run.sim)saveSim();
   $("v-quiz").innerHTML=head+tx+`<p class="enun">${esc(q.q)}</p><div class="alts">${alts}</div>`+exp+nav;
   show("quiz");
 }
 
-function pick(k){
+function pick(j){
   const it=run.list[run.i];
   if(!run.sim&&it.pick!==null)return;
-  it.pick=k;
-  if(!run.sim){const a=S.ans[it.q.id]||{n:0};S.ans[it.q.id]={ok:k===0,n:a.n+1};save()}
+  it.pick=j;
+  if(!run.sim){grade(it.q,j===0);save()}
   quiz();
+}
+
+function summary(){
+  const r=run.list.filter(x=>x.pick!==null),k=r.filter(x=>x.pick===0).length;
+  const miss=[...new Set(r.filter(x=>x.pick!==0).map(x=>asOf(x.q)))];
+  $("v-res").innerHTML=`<div class="res"><p class="mute">Fim do bloco</p><h1><b style="color:${k/r.length>=.7?"var(--ok)":"var(--rose)"}">${k}</b> / ${r.length}</h1></div>
+  <p>${r.length-k?`Os erros voltam amanhã na revisão. Releia os resumos abaixo:`:"Sem erros neste bloco. Essas questões voltam para revisão em alguns dias, para fixar."}</p>
+  ${miss.map(m=>resumoHTML(m,false)).join("")}
+  <button class="big" data-act="home">Voltar ao início</button>`;
+  resFrom=run.from||"train";run=null;show("res");
 }
 
 function finish(){
   if(!run||!run.sim)return;clearInterval(tick);clearSim();
   const by={P:[0,0],L:[0,0],E:[0,0]};let nota=0;
   for(const it of run.list){by[it.q.m][1]++;if(it.pick===0){by[it.q.m][0]++;nota+=PESO[it.q.m]}
-    if(it.pick!==null)S.ans[it.q.id]={ok:it.pick===0,n:((S.ans[it.q.id]||{}).n||0)+1}}
+    if(it.pick!==null)grade(it.q,it.pick===0)}
   const dt=new Date();S.sims.push({d:dt.toLocaleDateString("pt-BR"),n:nota});save();
-  const r=run;run={...r,sim:false,review:true};
+  const r=run;run={...r,sim:false,review:true,from:"sim"};resFrom="sim";
   $("v-res").innerHTML=`<div class="res"><p class="mute">Resultado do simulado</p><h1><b style="color:${nota>=25?"var(--ok)":"var(--rose)"}">${nota.toFixed(1).replace(".",",")}</b> / 50</h1>
-  <p>${nota>=25?"Acima do mínimo de 25 pontos (50%). Com cadastro de reserva, o que conta é a classificação: busque o máximo.":"Abaixo do mínimo de 25 pontos (50%). Revise os erros abaixo e repita."}</p></div>
+  <p>${nota>=25?"Acima do mínimo de 25 pontos (50%). Como é cadastro de reserva, quem é chamado depende da classificação: busque o máximo.":"Abaixo do mínimo de 25 pontos (50%). Revise os erros e repita."}</p></div>
   <div class="rl">${Object.keys(MAT).map(m=>`<div><span>${MAT[m]}</span><span>${by[m][0]}/${by[m][1]} · ${(by[m][0]*PESO[m]).toFixed(1).replace(".",",")} pts</span></div>`).join("")}</div>
+  <p class="mute">Os erros entraram na fila de revisão de amanhã.</p>
   <button class="big" data-act="review">Ver correção questão por questão</button><button class="big ghost" data-act="home">Voltar ao início</button>`;
   show("res");
 }
 
 document.addEventListener("click",e=>{
-  const b=e.target.closest("button,[data-k]");if(!b)return;
-  if(b.dataset.f){filt=b.dataset.f;home();return}
-  if(b.dataset.k!==undefined&&b.classList.contains("alt")){pick(+b.dataset.k);return}
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.f){filt=b.dataset.f;trainView();return}
+  if(b.classList.contains("alt")&&b.dataset.k!==undefined){pick(+b.dataset.k);return}
   if(b.dataset.go!==undefined){run.i=+b.dataset.go;quiz();return}
   const a=b.dataset.act,v=b.dataset.v;
-  if(v==="home"||a==="home"){run=null;clearInterval(tick);home();show("home")}
-  else if(v==="train")startTrain();
-  else if(v==="sim"){if(run&&run.sim)quiz();else startSim()}
+  if(v==="home"||a==="home"){if(!(run&&run.sim))run=null;home();show("home")}
+  else if(v==="day"||a==="day"){if(!(run&&run.sim))run=null;dayIdx=todayIndex();day()}
+  else if(v==="train"){if(!(run&&run.sim))run=null;trainView()}
+  else if(v==="sim"||a==="sim"){if(run&&run.sim)quiz();else startSim()}
   else if(v==="provas"){show("provas")}
-  else if(a==="next"){if(run.i<run.list.length-1){run.i++;quiz()}else if(run.sim)finish();else{run=null;home();show("home")}}
+  else if(a==="dprev"){dayIdx--;day()}
+  else if(a==="dnext"){dayIdx++;day()}
+  else if(a==="daystart"){const p=PLANO[dayIdx],as=dayAssuntos(p);startList(pickForDay(Q.filter(q=>as.includes(asOf(q))),+b.dataset.n),"day")}
+  else if(a==="rev"||b.id==="go-rev")startList(shuf(dueList()),"home")
+  else if(a==="err"||b.id==="go-err")startList(shuf(Q.filter(q=>S.ans[q.id]&&!S.ans[q.id].ok)),"train")
+  else if(a==="next"){if(run.i<run.list.length-1){run.i++;quiz()}else if(run.sim)finish();else if(run.review){run=null;home();show("home")}else summary()}
+  else if(a==="exit"){const r=run.list.some(x=>x.pick!==null);if(r)summary();else{run=null;home();show("home")}}
   else if(a==="prev"){run.i--;quiz()}
   else if(a==="finish")finish();
   else if(a==="review"){run.i=0;quiz()}
   else if(b.id==="go-train")startTrain();
   else if(b.id==="go-sim")startSim();
-  else if(b.id==="go-err")startTrain("err");
 });
+document.addEventListener("change",e=>{if(e.target.id==="assunto")$("tr-resumo").innerHTML=e.target.value?resumoHTML(e.target.value,false):""});
 document.addEventListener("toggle",e=>{if(e.target.matches&&e.target.matches("details.txt"))txtOpen=e.target.open},true);
 home();
 }
