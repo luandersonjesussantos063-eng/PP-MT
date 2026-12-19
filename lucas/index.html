@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Questões Lucas 2027</title>
-<meta name="claude:search" content="App de estudo para o concurso da Prefeitura de Lucas do Rio Verde (Instituto Selecon), cargo Técnico Administrativo Educacional – Área Secretaria. Traz o estudo do dia ligado ao cronograma, resumos de teoria por assunto, questões inéditas com correção comentada, revisão espaçada dos erros, simulados de 40 questões com nota e links para provas anteriores da banca. Visual escuro, tipo app de estudo para celular.">
+<meta name="claude:search" content="App de estudo para o concurso da Prefeitura de Lucas do Rio Verde (Instituto Selecon), cargo Técnico Administrativo Educacional – Área Secretaria. Traz o estudo do dia ligado ao cronograma, resumos de teoria por assunto, questões inéditas com correção comentada, revisão espaçada dos erros, simulados de 40 questões com nota e uma aba de provas reais da Selecon com folha de respostas corrigida pelo gabarito oficial. Visual escuro, tipo app de estudo para celular.">
 <link rel="canonical" href="https://ppmt.novabytesolucoes.com.br/lucas/">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -138,14 +138,19 @@ details.txt p{margin:10px 0;font-size:15px}
 <section id="v-quiz" hidden></section>
 <section id="v-res" hidden></section>
 <section id="v-provas" hidden>
-<h2 style="font-size:34px">Provas anteriores da banca</h2>
-<p class="mute">A Selecon já aplicou prova para este cargo em Lucas do Rio Verde. Abra, resolva no papel e confira o gabarito no site da banca. As questões deste app são inéditas e seguem o estilo dessas provas.</p>
+<h2 style="font-size:34px">Provas reais</h2>
+<p class="mute">Questões que já caíram, aplicadas pela Selecon em Lucas do Rio Verde. Abra a prova original, marque suas respostas na folha abaixo e o app corrige pelo gabarito oficial e mostra em que assunto você errou.</p>
+<div id="reais"></div>
+<details class="res-card" style="margin-top:14px"><summary>Como fazer (e por que a prova abre em PDF)</summary><ul>
+<li>Toque em “Abrir prova” e deixe o PDF aberto em outra aba. Volte aqui para marcar.</li>
+<li>Faça no tempo: 2022 em até 2h30, seletivos em até 1h15.</li>
+<li>O app não copia o texto das provas, que é da banca. Ele guarda só o gabarito oficial e o assunto de cada questão.</li>
+<li>Cada assunto que você errar vira um treino com questões inéditas do app.</li>
+</ul></details>
+<div class="sec">Mais material da banca</div>
 <div class="links">
-<a href="https://selecon.org.br/pdfs/PMLRV/M%20-%20T%C3%A9cnico%20Administrativo%20Educacional%20-%20%C3%81rea%20Secretaria.pdf"><b>2022 · Concurso · Téc. Adm. Educacional – Secretaria</b><span>Mesmo cargo, mesma banca. A mais importante de todas · selecon.org.br</span></a>
-<a href="https://arquivos.qconcursos.com/prova/arquivo_prova/124244/selecon-2024-prefeitura-de-lucas-do-rio-verde-mt-tecnico-administrativo-educacional-secretaria-monitoria-prova.pdf"><b>2024 · Seletivo · Téc. Adm. Educacional – Secretaria/Monitoria</b><span>Português e Matemática · qconcursos.com</span></a>
-<a href="https://arquivos.qconcursos.com/prova/arquivo_prova/143967/selecon-2025-prefeitura-de-lucas-do-rio-verde-mt-tecnico-administrativo-educacional-area-monitoria-prova.pdf"><b>2025 · Seletivo · Téc. Adm. Educacional – Monitoria</b><span>Português no estilo atual da banca · qconcursos.com</span></a>
-<a href="https://questoes.grancursosonline.com.br/questoes-de-concursos/legislacao-estadual-distrital-e-municipal-municipio-de-lucas-do-rio-verde-legislacao-aplicada-432699"><b>Questões Selecon de legislação de Lucas</b><span>Estatuto (LC 223/2022), LC 224/2022 e Lei Orgânica · Gran Questões</span></a>
-<a href="https://selecon.org.br/"><b>Site do Instituto Selecon</b><span>Edital, gabaritos e cartão de convocação</span></a>
+<a href="https://questoes.grancursosonline.com.br/questoes-de-concursos/legislacao-estadual-distrital-e-municipal-municipio-de-lucas-do-rio-verde-legislacao-aplicada-432699" target="_blank" rel="noopener"><b>Questões Selecon de legislação de Lucas</b><span>Estatuto (LC 223/2022), LC 224/2022 e Lei Orgânica · Gran Questões</span></a>
+<a href="https://selecon.org.br/" target="_blank" rel="noopener"><b>Site do Instituto Selecon</b><span>Edital, gabaritos e cartão de convocação</span></a>
 </div>
 <div class="sec">O que a Selecon costuma cobrar</div>
 <ul class="mute" style="font-size:15px;padding-left:20px">
@@ -154,6 +159,34 @@ details.txt p{margin:10px 0;font-size:15px}
 <li>Específicos com lei seca (LAI, ECA art. 56), Manual de Redação Oficial e conceitos de arquivo.</li>
 <li>Em Lucas, a banca já cobrou o Estatuto do servidor: estabilidade, licença para concorrer a cargo eletivo, vencimento.</li>
 </ul>
+</section>
+<style>
+.rc{background:var(--card);border-radius:16px;padding:16px;margin-bottom:12px}
+.rc h3{font-size:19px;font-weight:600;margin-bottom:4px}
+.rc p{margin:0 0 12px;font-size:14px;color:var(--mute)}
+.rc .row{display:flex;gap:8px;flex-wrap:wrap}
+.rc .row a,.rc .row button{flex:1 1 140px;min-height:46px;border-radius:12px;border:0;display:grid;place-items:center;text-align:center;font-weight:600;text-decoration:none;font-size:15px;padding:8px}
+.rc .row a{background:var(--line);color:var(--ink)}
+.rc .row button{background:var(--rose);color:#1a0f1f}
+.rc .last{font-size:14px;margin:-4px 0 12px;color:var(--ink)}
+.fh{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2;display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);margin-bottom:6px}
+.fh a{color:var(--rose);font-weight:600;min-height:44px;display:flex;align-items:center}
+.fgrp{font-size:13px;color:var(--dusk);font-weight:600;margin:18px 0 4px}
+.fgrp small{display:block;font-weight:400;color:var(--mute)}
+.fr{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.fr .n{flex:none;width:26px;font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px}
+.fr .tp{flex:1;font-size:14px;line-height:1.3}
+.fr .tp small{display:block;color:var(--dusk);font-size:12px}
+.fr .ab{flex:none;display:flex;gap:4px}
+.fr .ab button{width:40px;height:44px;border-radius:10px;border:1px solid var(--line);background:none;font-weight:600;font-size:15px}
+.fr .ab button[aria-pressed=true]{background:var(--dusk);border-color:var(--dusk);color:#fff}
+.fr .ab button.ok{background:var(--ok);border-color:var(--ok);color:#1a0f1f}
+.fr .ab button.no{background:var(--bad);border-color:var(--bad);color:#1a0f1f}
+.fr .ab button.gb{border:2px solid var(--ok);color:var(--ok)}
+.fr.fora .tp{opacity:.6}
+.fr .ab button[disabled]{cursor:default}
+</style>
+<section id="v-real" hidden></section>
 </section></main>
 
 <style>
@@ -173,15 +206,16 @@ details.txt p{margin:10px 0;font-size:15px}
 <script src="./banco.js"></script>
 <script>
 {
-const TEXTOS=window.LRV_TEXTOS,Q=window.LRV_Q,AS=window.LRV_ASSUNTOS,PLANO=window.LRV_PLANO;
+const TEXTOS=window.LRV_TEXTOS,Q=window.LRV_Q,AS=window.LRV_ASSUNTOS,PLANO=window.LRV_PLANO,REAIS=window.LRV_REAIS||[];
 const MAT={P:"Português",L:"Legislação",E:"Específicos"};
 const PESO={P:1,L:1,E:1.5};
 const KEY="lrv-tae-v1",SIMKEY=KEY+"-sim";
 const INTERVALOS=[3,7,14,30,60];
 const AMAP={};for(const[k,v]of Object.entries(AS))for(const t of v.ts){const key=v.m+"|"+t;if(!AMAP[key])AMAP[key]=k}
 const asOf=q=>AMAP[q.m+"|"+q.t]||"";
-let S={ans:{},sims:[]};
+let S={ans:{},sims:[],reais:{}};
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+if(!S.reais||typeof S.reais!=="object")S.reais={};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -201,15 +235,15 @@ function grade(q,ok){
   S.ans[q.id]={ok,n:(a.n||0)+1,st,due:ok?addDays(TODAY,INTERVALOS[Math.min(st-1,INTERVALOS.length-1)]):addDays(TODAY,1),last:TODAY};
 }
 const nextTxt=a=>!a?"":a.ok?`Volta para revisão em ${br(a.due)}.`:"Volta para revisão amanhã.";
-let filt="T",run=null,tick=null,txtOpen=false,dayIdx=null,resFrom="sim";
+let filt="T",run=null,tick=null,txtOpen=false,dayIdx=null,resFrom="sim",realId=null;
 
 const saveSim=()=>{try{if(run&&run.sim)localStorage.setItem(SIMKEY,JSON.stringify({ids:run.list.map(x=>x.q.id),o:run.list.map(x=>x.o),p:run.list.map(x=>x.pick),i:run.i,end:run.end}));else localStorage.removeItem(SIMKEY)}catch(e){}};
 const loadSim=()=>{try{const s=JSON.parse(localStorage.getItem(SIMKEY)||"null");if(!s)return null;const list=s.ids.map((id,n)=>({q:Q.find(q=>q.id===id),o:s.o[n],pick:s.p[n]}));if(list.some(x=>!x.q))return null;return {sim:true,list,i:s.i||0,end:s.end}}catch(e){return null}};
 const clearSim=()=>{try{localStorage.removeItem(SIMKEY)}catch(e){}};
 
 function show(v){
-  for(const s of["home","day","train","quiz","res","provas"])$("v-"+s).hidden=s!==v;
-  const nv=v==="quiz"?(run&&run.sim?"sim":run&&run.from||"train"):v==="res"?resFrom:v;
+  for(const s of["home","day","train","quiz","res","provas","real"])$("v-"+s).hidden=s!==v;
+  const nv=v==="quiz"?(run&&run.sim?"sim":run&&run.from||"train"):v==="res"?resFrom:v==="real"?"provas":v;
   document.querySelectorAll(".bnav button").forEach(b=>b.setAttribute("aria-current",b.dataset.v===nv));
   scrollTo(0,0);
 }
@@ -388,7 +422,13 @@ document.addEventListener("click",e=>{
   else if(v==="day"||a==="day"){if(!(run&&run.sim))run=null;dayIdx=todayIndex();day()}
   else if(v==="train"){if(!(run&&run.sim))run=null;trainView()}
   else if(v==="sim"||a==="sim"){if(run&&run.sim)quiz();else startSim()}
-  else if(v==="provas"){show("provas")}
+  else if(v==="provas"||a==="rback"){if(!(run&&run.sim))run=null;provas()}
+  else if(a==="real"){realId=b.dataset.r;realView()}
+  else if(b.dataset.rq){realMark(+b.dataset.rq,b.dataset.l)}
+  else if(a==="rcorr")realCorr();
+  else if(a==="rredo"){if(!b.dataset.ok){b.dataset.ok="1";b.textContent="Toque de novo para apagar as marcações (as notas antigas ficam no histórico)";return}const st=rState(realId);st.p={};st.fim=null;save();realView()}
+  else if(a==="rtrain")realTrain([b.dataset.k]);
+  else if(a==="rtrainall"){const r=rOf(realId);realTrain(Object.keys(rScore(r,rState(realId)).err))}
   else if(a==="dprev"){dayIdx--;day()}
   else if(a==="dnext"){dayIdx++;day()}
   else if(a==="daystart"){const p=PLANO[dayIdx],as=dayAssuntos(p);startList(pickForDay(Q.filter(q=>as.includes(asOf(q))),+b.dataset.n),"day")}
@@ -402,6 +442,61 @@ document.addEventListener("click",e=>{
   else if(b.id==="go-train")startTrain();
   else if(b.id==="go-sim")startSim();
 });
+
+/* ---------- Provas reais ---------- */
+const rOf=id=>REAIS.find(r=>r.id===id);
+const rState=id=>{if(!S.reais[id])S.reais[id]={p:{},fim:null,h:[]};const st=S.reais[id];st.p=st.p||{};st.h=st.h||[];return st};
+function rScore(r,st){
+  const by={P:[0,0],L:[0,0],E:[0,0]},err={};let k=0,t=0,fk=0,ft=0;
+  r.q.forEach(([as],i)=>{const g=r.gab[i],m=st.p[i+1],ok=m===g;
+    if(!as){ft++;if(ok)fk++;return}
+    const mm=AS[as].m;by[mm][1]++;t++;if(ok){by[mm][0]++;k++}else err[as]=(err[as]||0)+1});
+  return{k,t,by,err,fk,ft};
+}
+function provas(){
+  $("reais").innerHTML=REAIS.map(r=>{const st=S.reais[r.id],marc=st?Object.keys(st.p).length:0;
+    let last="";
+    if(st&&st.fim){const sc=rScore(r,st);last=`<div class="last">Última correção (${esc(st.fim)}): <b style="color:${sc.k/sc.t>=.7?"var(--ok)":"var(--rose)"}">${sc.k}/${sc.t}</b> no que cai em 2027${st.h.length>1?` · ${st.h.length} tentativas`:""}</div>`}
+    else if(marc)last=`<div class="last">Em andamento: ${marc}/${r.q.length} marcadas</div>`;
+    return `<div class="rc"><h3>${esc(r.nome)}</h3><p>${esc(r.sub)}</p>${last}<div class="row"><a href="${r.pdf}" target="_blank" rel="noopener">Abrir prova (PDF)</a><button data-act="real" data-r="${r.id}">${st&&st.fim?"Ver correção":marc?"Continuar folha":"Folha de respostas"}</button></div></div>`}).join("");
+  show("provas");
+}
+function realView(){
+  const r=rOf(realId),st=rState(realId),fim=!!st.fim;
+  const bl=r.blocos||[[1,"Questões"]];
+  const rows=r.q.map(([as,tp],i)=>{
+    const n=i+1,m=st.p[n],g=r.gab[i],h=bl.find(x=>x[0]===n);
+    const head=h?`<div class="fgrp">${esc(h[1])}${as?"":` · fora do edital de 2026<small>${esc(r.fora)}</small>`}</div>`:"";
+    const bt=[..."ABCD"].map(L=>{let c="",pr=m===L;
+      if(fim){if(L===g&&m===g)c="ok";else if(L===m)c="no";else if(L===g)c="gb"}
+      return `<button data-rq="${n}" data-l="${L}" class="${c}" aria-pressed="${!fim&&pr}" ${fim?"disabled":""} aria-label="Questão ${n}, letra ${L}">${L}</button>`}).join("");
+    return head+`<div class="fr ${as?"":"fora"}"><span class="n">${String(n).padStart(2,"0")}</span><span class="tp">${esc(tp)}${as?`<small>Treino: ${esc(AS[as].nome)}</small>`:""}</span><div class="ab">${bt}</div></div>`}).join("");
+  const marc=Object.keys(st.p).length;
+  let topo="",fimHTML="";
+  if(fim){
+    const sc=rScore(r,st),pct=Math.round(sc.k/sc.t*100);
+    const ers=Object.entries(sc.err).sort((a,b)=>b[1]-a[1]);
+    topo=`<div class="res" style="margin:8px 0 6px"><p class="mute" style="margin:0">Corrigida pelo gabarito oficial · ${esc(st.fim)}</p><h1><b style="color:${pct>=70?"var(--ok)":"var(--rose)"}">${sc.k}</b> / ${sc.t}</h1><p class="mute" style="margin:0">${pct}% nas questões que caem em 2027${sc.ft?` · fora do edital: ${sc.fk}/${sc.ft}`:""}</p></div>
+    <div class="rl">${Object.keys(MAT).filter(m=>sc.by[m][1]).map(m=>`<div><span>${MAT[m]}</span><span>${sc.by[m][0]}/${sc.by[m][1]}</span></div>`).join("")}</div>
+    ${ers.length?`<div class="sec">Onde você errou · treine com questões inéditas</div>${ers.map(([k,n])=>`<button class="big ghost" style="text-align:left" data-act="rtrain" data-k="${k}">${esc(AS[k].nome)} · ${n} erro${n>1?"s":""} →</button>`).join("")}<button class="big" data-act="rtrainall">Treinar todos esses assuntos (até 15 questões)</button>`:`<p>Gabaritou o que cai em 2027. Faça a próxima prova.</p>`}
+    <p class="mute" style="font-size:14px">Na folha abaixo: verde é acerto, rosa é a sua marcação errada e o contorno verde mostra a letra certa. Abra o PDF e releia cada questão errada.</p>`;
+    fimHTML=`<button class="big ghost" data-act="rredo" style="margin-top:18px">Refazer esta prova do zero</button>`;
+  }else{
+    fimHTML=`<button class="big" data-act="rcorr" style="margin-top:18px" ${marc?"":"disabled"}>Corrigir (${marc}/${r.q.length} marcadas)</button><p class="mute" style="font-size:14px">As marcações ficam salvas neste aparelho. Pode fechar e continuar depois.</p>`;
+  }
+  $("v-real").innerHTML=`<div class="fh"><button class="chip" data-act="rback">‹ Provas</button><a href="${r.pdf}" target="_blank" rel="noopener">Abrir prova (PDF)</a></div>
+  <h2 style="font-size:26px;margin:10px 0 4px">${esc(r.nome)}</h2><p class="mute" style="margin:0 0 6px;font-size:14px">${esc(r.gabTipo)} · <a href="${r.gabUrl}" target="_blank" rel="noopener" style="color:var(--rose)">conferir gabarito</a>${r.pdf2?` · <a href="${r.pdf2}" target="_blank" rel="noopener" style="color:var(--rose)">PDF alternativo</a>`:""}</p>
+  ${topo}${rows}${fimHTML}`;
+  show("real");
+}
+function realMark(n,L){const st=rState(realId);if(st.fim)return;if(st.p[n]===L)delete st.p[n];else st.p[n]=L;save();
+  const row=document.querySelectorAll(`[data-rq="${n}"]`);row.forEach(b=>b.setAttribute("aria-pressed",st.p[n]===b.dataset.l));
+  const c=document.querySelector('[data-act="rcorr"]');if(c){const m=Object.keys(st.p).length;c.textContent=`Corrigir (${m}/${rOf(realId).q.length} marcadas)`;c.disabled=!m;delete c.dataset.ok}}
+function realCorr(){const r=rOf(realId),st=rState(realId),m=Object.keys(st.p).length;
+  const b=document.querySelector('[data-act="rcorr"]');
+  if(m<r.q.length&&b&&!b.dataset.ok){b.dataset.ok="1";b.textContent=`Faltam ${r.q.length-m}: em branco conta como erro. Toque de novo para corrigir`;return}
+  st.fim=new Date().toLocaleDateString("pt-BR");const sc=rScore(r,st);st.h.push({d:st.fim,k:sc.k,t:sc.t});save();realView()}
+function realTrain(ks){const qs=Q.filter(q=>ks.includes(asOf(q)));startList(pickForDay(qs,ks.length>1?15:10),"provas")}
 function exportText(){
   const ids=Object.keys(S.ans).filter(id=>Q.some(q=>q.id===id)),ok=ids.filter(i=>S.ans[i].ok).length;
   const linhas=Object.keys(AS).map(k=>{const qs=Q.filter(q=>asOf(q)===k),s=statsOf(qs);return s.n?`- ${AS[k].nome}: ${s.k}/${s.n} (${s.p}%), banco ${qs.length}`:null}).filter(Boolean);
@@ -410,6 +505,7 @@ function exportText(){
    `Respondidas: ${ids.length} de ${Q.length} · acerto geral: ${ids.length?Math.round(ok/ids.length*100)+"%":"—"} · revisões pendentes: ${dueList().length}`,
    "Por assunto:",...(linhas.length?linhas:["- nenhum ainda"]),
    nunca.length?"Ainda sem respostas: "+nunca.join("; "):"",
+   "Provas reais: "+(REAIS.filter(r=>S.reais[r.id]&&S.reais[r.id].fim).map(r=>{const sc=rScore(r,S.reais[r.id]);return r.ano+" = "+sc.k+"/"+sc.t+(Object.keys(sc.err).length?" (erros: "+Object.entries(sc.err).map(([k,n])=>AS[k].nome+" "+n).join(", ")+")":"")}).join("; ")||"nenhuma"),
    "Simulados: "+(S.sims.length?S.sims.map(s=>s.d+" = "+s.n.toFixed(1).replace(".",",")+"/50").join("; "):"nenhum"),
    "Erradas (ids): "+ids.filter(i=>!S.ans[i].ok).join(", ")].filter(Boolean).join("\n");
 }

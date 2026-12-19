@@ -585,3 +585,39 @@ window.LRV_Q.push(
 {id:"e133",m:"E",t:"Patrimônio",q:"A plaqueta com número afixada em um computador da escola serve para:",a:["identificar o bem no controle patrimonial","indicar a garantia do fabricante","mostrar o preço pago","autorizar o empréstimo do bem a terceiros"],e:"É a marca do tombamento, usada no inventário e na conferência.",b:"Controle patrimonial"},
 {id:"e134",m:"E",t:"Escrituração escolar",q:"O documento que registra, ao final do ano, a situação de cada aluno (aprovado, reprovado, transferido) em uma turma, assinado pela direção e pela secretaria, é a:",a:["ata de resultados finais","ficha de matrícula","declaração de frequência","guia de transferência"],e:"Base para a emissão de históricos e certificados.",b:"Escrituração escolar"}
 );
+
+/* Provas reais da Selecon para o cargo em Lucas do Rio Verde.
+   Só o gabarito oficial (fato público) e um rótulo de assunto escrito por nós.
+   Os enunciados ficam no PDF da banca: o app não copia o texto das provas. */
+window.LRV_REAIS=[
+{id:"r2022",ano:2022,nome:"Concurso 2022 · Téc. Adm. Educacional – Secretaria",sub:"Edital 001/2022 · mesmo cargo do seu concurso · 40 questões",
+ pdf:"https://selecon.org.br/pdfs/PMLRV/M%20-%20T%C3%A9cnico%20Administrativo%20Educacional%20-%20%C3%81rea%20Secretaria.pdf",
+ pdf2:"https://arquivos.qconcursos.com/prova/arquivo_prova/135194/selecon-2022-prefeitura-de-lucas-do-rio-verde-mt-tecnico-administrativo-educacional-area-secretaria-prova.pdf",
+ gabUrl:"https://selecon.org.br/pdfs/PMLRV/GAB%20-%20OFICIAL%20-%20N%C3%8DVEL%20M%C3%89DIO%20-%20T%C3%89CNICO%20ADMINISTRATIVO%20EDUCACIONAL%20%E2%80%93%20%C3%81REA%20SECRETARIA.pdf",
+ gabTipo:"Gabarito oficial (final) de 14/11/2022",min:150,
+ gab:"DCCADBDBABACBCDCBDACCBCACDADDABDBBADACBC",
+ q:[["p-interp","Atuação dos recenseadores"],["p-interp","Função de um trecho citado"],["p-pont","Uso das vírgulas"],["p-coesao","Conectivo de acréscimo"],["p-interp","Sentido de um número no texto"],["p-coesao","Referência de pronome"],["p-orto","Acentuação de proparoxítonas"],["p-classes","Advérbio de causa"],["p-orto","Acentuação de “veem”"],["p-classes","Sentido do futuro do pretérito"],
+ [null,"Negação de condicional"],[null,"Contagem de combinações"],[null,"Conjuntos de inscritos"],[null,"Quando a condicional é falsa"],[null,"Equação com divisão de alunos"],
+ ["e-net","Protocolos da internet"],["e-info-so","Atalho do Word: aumentar fonte"],["e-info-so","Permissões de arquivo no Linux"],["e-planilha","Atalho do Excel: inserir data"],["e-net","Dispositivo de segurança de rede"],
+ ["e-atend","Participação do usuário no serviço público"],["l-lai","Requisitos do pedido de acesso à informação"],["e-redacao","Clareza na redação oficial"],["e-redacao","Impessoalidade na redação oficial"],["e-atend","Princípios do bom atendimento"],["e-redacao","Nível de linguagem dos atos oficiais"],["e-arquivo","Arquivamento por assunto"],["e-arquivo","Classificação de documentos"],["e-arquivo","Acesso a arquivos permanentes"],["e-mat","Conceito de material permanente"],["e-mat","Armazenagem de materiais"],["e-atend","Motivação e recompensas"],["e-atend","Escolha de líder de equipe"],["e-atend","Satisfação no trabalho"],["e-atend","Cultura organizacional"],["l-etica","Missão do administrador público"],["l-art37","Princípio da moralidade"],["l-art37","Publicidade e controle social"],["l-etica","Ética do servidor público"],["e-eca","Maus-tratos e Conselho Tutelar"]],
+ blocos:[[1,"Língua Portuguesa"],[11,"Raciocínio lógico"],[16,"Noções de informática"],[21,"Conhecimentos específicos"]],
+ fora:"Raciocínio lógico (11 a 15) não está no edital de 2026: faça se quiser, mas não entra na sua nota."},
+{id:"r2024",ano:2024,nome:"Seletivo 2024 · Téc. Adm. Educacional – Secretaria",sub:"Processo Seletivo 008/2024 · gabarito do código 301 · 20 questões",
+ pdf:"https://arquivos.qconcursos.com/prova/arquivo_prova/124244/selecon-2024-prefeitura-de-lucas-do-rio-verde-mt-tecnico-administrativo-educacional-secretaria-monitoria-prova.pdf",
+ gabUrl:"https://arquivos.qconcursos.com/prova/arquivo_gabarito/124244/selecon-2024-prefeitura-de-lucas-do-rio-verde-mt-tecnico-administrativo-educacional-secretaria-monitoria-gabarito.pdf",
+ gabTipo:"Gabarito oficial da Selecon, código 301",min:75,
+ gab:"BBDCAACADBBACDBBDCBA",
+ q:[["p-interp","Objetivo do texto jornalístico"],["p-interp","Inferência sobre o papel da Unesco"],["p-interp","Tipo textual predominante"],["p-classes","Tempo e modo do verbo no título"],["p-sintaxe","Oração subordinada"],["p-coesao","Sentido dos conectivos"],["p-sintaxe","Função sintática de termo"],["p-pont","Motivo das vírgulas"],["p-classes","Classe de palavras"],["p-orto","Motivo da acentuação"],
+ [null,"Mediana em gráfico"],[null,"Equação com poupança"],[null,"Progressão aritmética"],[null,"Probabilidade"],[null,"Volume de cilindro"],[null,"Combinações de cores"],[null,"Aumento percentual"],[null,"Lógica de senha"],[null,"Minutos trabalhados"],[null,"Área medida em passos"]],
+ blocos:[[1,"Língua Portuguesa"],[11,"Matemática"]],
+ fora:"Matemática (11 a 20) não está no edital de 2026. O que vale aqui é o Português, idêntico ao estilo da sua prova."},
+{id:"r2025",ano:2025,nome:"Seletivo 2025 · Téc. Adm. Educacional – Monitoria",sub:"Processo Seletivo 003/2025 · gabarito do código 301 · 20 questões",
+ pdf:"https://arquivos.qconcursos.com/prova/arquivo_prova/143967/selecon-2025-prefeitura-de-lucas-do-rio-verde-mt-tecnico-administrativo-educacional-area-monitoria-prova.pdf",
+ gabUrl:"https://arquivos.qconcursos.com/prova/arquivo_gabarito/143967/selecon-2025-prefeitura-de-lucas-do-rio-verde-mt-tecnico-administrativo-educacional-area-monitoria-gabarito.pdf",
+ gabTipo:"Gabarito oficial da Selecon, código 301",min:75,
+ gab:"DBDCBBCADACABDBCAACD",
+ q:[["p-interp","Objetivo do projeto de lei"],["p-interp","Motivação do projeto"],["p-sem","Sentido de uma expressão"],["p-interp","Preocupação expressa no texto"],["p-coesao","Relação do conector"],["p-coesao","Termo retomado"],["p-sintaxe","Função sintática de expressão de tempo"],["p-classes","Classe gramatical de palavras"],["p-pont","Função das aspas"],["p-interp","Função da linguagem"],
+ [null,"Unidades sem defeito"],[null,"Tempo de produção"],[null,"Custo de uma obra"],[null,"Variação de temperatura"],[null,"Massa de ingredientes"],[null,"Média de farinha"],[null,"Soma de primos"],[null,"Média corrigida"],[null,"Valor posicional"],[null,"Desconto e lucro"]],
+ blocos:[[1,"Língua Portuguesa"],[11,"Matemática"]],
+ fora:"Matemática (11 a 20) não está no edital de 2026. Foque no Português: é a prova mais recente da banca no município."}
+];

@@ -51,3 +51,26 @@ test('módulo Lucas: script válido, publicado no deploy e acessível pela escol
  assert.match(picker,/href="\.\.\/lucas\/" target="_top"/);
  assert.equal((picker.match(/data-profile="/g)||[]).length,2,'perfis PMMG e PCMG preservados');
 });
+
+test('módulo Lucas: provas reais com gabarito completo e assuntos válidos, sem enunciado copiado',()=>{
+ const R=W.LRV_REAIS;
+ assert.ok(Array.isArray(R)&&R.length>=3);
+ const ids=new Set();
+ for(const r of R){
+  assert.ok(!ids.has(r.id));ids.add(r.id);
+  assert.match(r.gab,/^[ABCD]+$/,r.id);
+  assert.equal(r.gab.length,r.q.length,'gabarito incompleto '+r.id);
+  assert.match(r.pdf,/^https:\/\//);assert.match(r.gabUrl,/^https:\/\//);
+  for(const [as,tp] of r.q){
+   assert.ok(as===null||AS[as],'assunto inexistente '+as);
+   assert.ok(tp.length<=60,'rótulo longo demais (não copiar enunciado): '+tp);
+  }
+  assert.ok(r.q.filter(x=>x[0]).length>=10,'prova sem questões do edital '+r.id);
+ }
+ assert.equal(R.find(r=>r.id==='r2022').gab,'DCCADBDBABACBCDCBDACCBCACDADDABDBBADACBC');
+ assert.match(html,/id="v-real"/);
+});
+
+test('módulo Lucas: blocos das provas reais começam na questão 1 e em ordem',()=>{
+ for(const r of W.LRV_REAIS){assert.equal(r.blocos[0][0],1);for(let i=1;i<r.blocos.length;i++)assert.ok(r.blocos[i][0]>r.blocos[i-1][0]&&r.blocos[i][0]<=r.q.length)}
+});
