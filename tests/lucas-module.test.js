@@ -74,3 +74,9 @@ test('módulo Lucas: provas reais com gabarito completo e assuntos válidos, sem
 test('módulo Lucas: blocos das provas reais começam na questão 1 e em ordem',()=>{
  for(const r of W.LRV_REAIS){assert.equal(r.blocos[0][0],1);for(let i=1;i<r.blocos.length;i++)assert.ok(r.blocos[i][0]>r.blocos[i-1][0]&&r.blocos[i][0]<=r.q.length)}
 });
+
+test('módulo Lucas: aba Evolução e registro diário',()=>{
+ assert.match(html,/data-v="evo"/);assert.match(html,/id="v-evo"/);
+ assert.match(html,/S\.log\[TODAY\]/,'grade registra o dia');
+ assert.match(html,/Meta de hoje cumprida/);
+});
