@@ -470,7 +470,7 @@ function realView(){
     const bt=[..."ABCD"].map(L=>{let c="",pr=m===L;
       if(fim){if(L===g&&m===g)c="ok";else if(L===m)c="no";else if(L===g)c="gb"}
       return `<button data-rq="${n}" data-l="${L}" class="${c}" aria-pressed="${!fim&&pr}" ${fim?"disabled":""} aria-label="Questão ${n}, letra ${L}">${L}</button>`}).join("");
-    return head+`<div class="fr ${as?"":"fora"}"><span class="n">${String(n).padStart(2,"0")}</span><span class="tp">${esc(tp)}${as?`<small>Treino: ${esc(AS[as].nome)}</small>`:""}</span><div class="ab">${bt}</div></div>`}).join("");
+    return head+`<div class="fr ${as?"":"fora"}"><span class="n">${String(n).padStart(2,"0")}</span><span class="tp">${esc(tp)}${as?`<small>Treino: ${esc(AS[as].nome)}</small>`:`<small>Fora do edital de 2026</small>`}</span><div class="ab">${bt}</div></div>`}).join("");
   const marc=Object.keys(st.p).length;
   let topo="",fimHTML="";
   if(fim){
