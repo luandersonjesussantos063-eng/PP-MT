@@ -345,7 +345,9 @@ function day(){
   show("day");
 }
 function pickForDay(qs,n){
-  const d=shuf(qs.filter(q=>due(S.ans[q.id]))),nw=shuf(qs.filter(q=>!S.ans[q.id])),old=qs.filter(q=>S.ans[q.id]&&!due(S.ans[q.id])).sort((a,b)=>(S.ans[a.id].last||"").localeCompare(S.ans[b.id].last||""));
+  /* Quem já acerta 85% ou mais nestes assuntos recebe primeiro as questões difíceis (d:3). */
+  const sx=statsOf(qs),forte=sx.n>=8&&sx.p>=85;
+  const d=shuf(qs.filter(q=>due(S.ans[q.id]))),nw=shuf(qs.filter(q=>!S.ans[q.id])).sort((a,b)=>forte?(b.d||1)-(a.d||1):0),old=qs.filter(q=>S.ans[q.id]&&!due(S.ans[q.id])).sort((a,b)=>(S.ans[a.id].last||"").localeCompare(S.ans[b.id].last||""));
   return [...d,...nw,...old].slice(0,n);
 }
 
@@ -395,7 +397,7 @@ function quiz(){
     else if(it.pick===j)c="sel";
     return `<button class="alt ${c}" data-k="${j}" ${rev?"disabled":""}><b>${L4[n]}</b><span>${esc(q.a[j])}</span></button>`}).join("");
   const exp=rev?`<div class="exp"><h3 style="color:${it.pick===0?"var(--ok)":"var(--rose)"}">${it.pick===0?"Acertou.":"Errou. A correta é a "+L4[it.o.indexOf(0)]+"."}</h3>${esc(q.e)}<div class="src">Base: ${esc(q.b)}</div>${run.review?"":`<div class="next">${nextTxt(S.ans[q.id])}</div>`}</div>${it.pick!==0?resumoHTML(k,false):""}`:"";
-  const head=`<div class="qhead"><span>${run.sim?"Simulado · ":""}Questão ${run.i+1} de ${run.list.length}</span><span class="tag">${MAT[q.m]} · ${esc(AS[k]?AS[k].nome:q.t)}</span>${run.sim?`<span class="timer" id="tm">${fmt(Math.max(0,Math.round((run.end-Date.now())/1000)))}</span>`:""}</div>`;
+  const head=`<div class="qhead"><span>${run.sim?"Simulado · ":""}Questão ${run.i+1} de ${run.list.length}</span><span class="tag">${MAT[q.m]} · ${esc(AS[k]?AS[k].nome:q.t)}${q.d===3?" · nível difícil":""}</span>${run.sim?`<span class="timer" id="tm">${fmt(Math.max(0,Math.round((run.end-Date.now())/1000)))}</span>`:""}</div>`;
   const last=run.i===run.list.length-1;
   const nav=run.sim
     ?`<div class="nav2"><button data-act="prev" ${run.i?"":"disabled"}>Anterior</button>${last?`<button class="pri" data-act="finish">Entregar simulado</button>`:`<button class="pri" data-act="next">Próxima</button>`}</div>
