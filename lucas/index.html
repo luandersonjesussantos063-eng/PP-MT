@@ -255,7 +255,7 @@ function grade(q,ok){
   S.ans[q.id]={ok,n:(a.n||0)+1,st,due:ok?addDays(TODAY,INTERVALOS[Math.min(st-1,INTERVALOS.length-1)]):addDays(TODAY,1),last:TODAY};
 }
 const nextTxt=a=>!a?"":a.ok?`Volta para revisão em ${br(a.due)}.`:"Volta para revisão amanhã.";
-let filt="T",run=null,tick=null,txtOpen=false,dayIdx=null,resFrom="sim",realId=null;
+let filt="T",run=null,tick=null,txtOpen=false,dayIdx=null,resFrom="sim",realId=null,realAll=false;
 
 const saveSim=()=>{try{if(run&&run.sim)localStorage.setItem(SIMKEY,JSON.stringify({ids:run.list.map(x=>x.q.id),o:run.list.map(x=>x.o),p:run.list.map(x=>x.pick),i:run.i,end:run.end}));else localStorage.removeItem(SIMKEY)}catch(e){}};
 const loadSim=()=>{try{const s=JSON.parse(localStorage.getItem(SIMKEY)||"null");if(!s)return null;const list=s.ids.map((id,n)=>({q:Q.find(q=>q.id===id),o:s.o[n],pick:s.p[n]}));if(list.some(x=>!x.q))return null;return {sim:true,list,i:s.i||0,end:s.end}}catch(e){return null}};
@@ -438,7 +438,7 @@ function finish(){
   <p>${nota>=25?"Acima do mínimo de 25 pontos (50%). Como é cadastro de reserva, quem é chamado depende da classificação: busque o máximo.":"Abaixo do mínimo de 25 pontos (50%). Revise os erros e repita."}</p></div>
   <div class="rl">${Object.keys(MAT).map(m=>`<div><span>${MAT[m]}</span><span>${by[m][0]}/${by[m][1]} · ${(by[m][0]*PESO[m]).toFixed(1).replace(".",",")} pts</span></div>`).join("")}</div>
   <p class="mute">Os erros entraram na fila de revisão de amanhã.</p>
-  <button class="big" data-act="review">Ver correção questão por questão</button><button class="big ghost" data-act="home">Voltar ao início</button>`;
+  ${(()=>{const ne=run.list.filter(x=>x.pick!==0).length;return ne?`<button class="big" data-act="review" data-only="1">Revisar só as erradas e em branco (${ne})</button><button class="big ghost" data-act="review">Ver todas as ${run.list.length} questões</button>`:`<button class="big ghost" data-act="review">Ver todas as ${run.list.length} questões</button>`})()}<button class="big ghost" data-act="home">Voltar ao início</button>`;
   show("res");
 }
 
@@ -454,7 +454,8 @@ document.addEventListener("click",e=>{
   else if(v==="sim"||a==="sim"){if(run&&run.sim)quiz();else startSim()}
   else if(v==="evo"){if(!(run&&run.sim))run=null;evo()}
   else if(v==="provas"||a==="rback"){if(!(run&&run.sim))run=null;provas()}
-  else if(a==="real"){realId=b.dataset.r;realView()}
+  else if(a==="real"){realId=b.dataset.r;realAll=false;realView()}
+  else if(a==="rall"){realAll=!realAll;realView()}
   else if(b.dataset.rq){realMark(+b.dataset.rq,b.dataset.l)}
   else if(a==="rcorr")realCorr();
   else if(a==="rredo"){if(!b.dataset.ok){b.dataset.ok="1";b.textContent="Toque de novo para apagar as marcações (as notas antigas ficam no histórico)";return}const st=rState(realId);st.p={};st.fim=null;save();realView()}
@@ -469,7 +470,7 @@ document.addEventListener("click",e=>{
   else if(a==="exit"){const r=run.list.some(x=>x.pick!==null);if(r)summary();else{run=null;home();show("home")}}
   else if(a==="prev"){run.i--;quiz()}
   else if(a==="finish")finish();
-  else if(a==="review"){run.i=0;quiz()}
+  else if(a==="review"){if(!run.all)run.all=run.list;run.list=b.dataset.only?run.all.filter(x=>x.pick!==0):run.all;run.i=0;quiz()}
   else if(b.id==="go-train")startTrain();
   else if(b.id==="go-sim")startSim();
 });
@@ -545,8 +546,10 @@ function provas(){
 function realView(){
   const r=rOf(realId),st=rState(realId),fim=!!st.fim;
   const bl=r.blocos||[[1,"Questões"]];
+  const soErr=fim&&!realAll;
   const rows=r.q.map(([as,tp],i)=>{
-    const n=i+1,m=st.p[n],g=r.gab[i],h=bl.find(x=>x[0]===n);
+    const n=i+1,m=st.p[n],g=r.gab[i],h=soErr?null:bl.find(x=>x[0]===n);
+    if(soErr&&m===g)return "";
     const head=h?`<div class="fgrp">${esc(h[1])}${as?"":` · fora do edital de 2026<small>${esc(r.fora)}</small>`}</div>`:"";
     const bt=[..."ABCD"].map(L=>{let c="",pr=m===L;
       if(fim){if(L===g&&m===g)c="ok";else if(L===m)c="no";else if(L===g)c="gb"}
@@ -560,7 +563,9 @@ function realView(){
     topo=`<div class="res" style="margin:8px 0 6px"><p class="mute" style="margin:0">Corrigida pelo gabarito oficial · ${esc(st.fim)}</p><h1><b style="color:${pct>=70?"var(--ok)":"var(--rose)"}">${sc.k}</b> / ${sc.t}</h1><p class="mute" style="margin:0">${pct}% nas questões que caem em 2027${sc.ft?` · fora do edital: ${sc.fk}/${sc.ft}`:""}</p></div>
     <div class="rl">${Object.keys(MAT).filter(m=>sc.by[m][1]).map(m=>`<div><span>${MAT[m]}</span><span>${sc.by[m][0]}/${sc.by[m][1]}</span></div>`).join("")}</div>
     ${ers.length?`<div class="sec">Onde você errou · treine com questões inéditas</div>${ers.map(([k,n])=>`<button class="big ghost" style="text-align:left" data-act="rtrain" data-k="${k}">${esc(AS[k].nome)} · ${n} erro${n>1?"s":""} →</button>`).join("")}<button class="big" data-act="rtrainall">Treinar todos esses assuntos (até 15 questões)</button>`:`<p>Gabaritou o que cai em 2027. Faça a próxima prova.</p>`}
-    <p class="mute" style="font-size:14px">Na folha abaixo: verde é acerto, rosa é a sua marcação errada e o contorno verde mostra a letra certa. Abra o PDF e releia cada questão errada.</p>`;
+    <div class="sec">${realAll?"Folha completa":"Só as questões que você errou"}</div>
+    <p class="mute" style="font-size:14px">Rosa é a sua marcação errada e o contorno verde mostra a letra certa${realAll?"; verde cheio é acerto":""}. Abra o PDF e releia cada uma.</p>
+    <button class="chip" data-act="rall" style="margin-bottom:6px">${realAll?"Mostrar só as erradas":"Mostrar a folha completa"}</button>`;
     fimHTML=`<button class="big ghost" data-act="rredo" style="margin-top:18px">Refazer esta prova do zero</button>`;
   }else{
     fimHTML=`<button class="big" data-act="rcorr" style="margin-top:18px" ${marc?"":"disabled"}>Corrigir (${marc}/${r.q.length} marcadas)</button><p class="mute" style="font-size:14px">As marcações ficam salvas neste aparelho. Pode fechar e continuar depois.</p>`;
