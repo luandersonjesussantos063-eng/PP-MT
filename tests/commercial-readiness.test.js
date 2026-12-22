@@ -10,38 +10,29 @@ test('Retorno do checkout reconcilia com servidor sem confiar no redirect',()=>{
  assert.match(code,/não pague (de novo|novamente)/i);
  assert.doesNotMatch(code,/resultado==='aprovado'\)\s*.*premium\s*=\s*true/i);
 });
-test('Marketing descreve exatamente o acervo e as condições atuais',()=>{
+test('Apresentação anuncia o app gratuito e não vende mais o Premium',()=>{
  const page=read('planos/index.html');
- assert.match(page,/ACESSO EXCLUSIVO/);
- assert.match(page,/20 questões por dia · 1 simulado por semana/);
- assert.doesNotMatch(page,/PREMIUM · EM BREVE/);
+ assert.match(page,/100% GRATUITO/);
+ assert.match(page,/sem limite diário/);
+ assert.doesNotMatch(page,/R\$ ?19,99|Assinar Premium|20 questões por dia|assinar\.html/);
  const legal=read('planos/termos.html');
- assert.match(legal,/64 questões exclusivas/);
- assert.match(legal,/7 dias/);
- assert.match(legal,/wa\.me\/5531983771576/);
+ assert.match(legal,/Premium foi encerrado/);
  const privacy=read('planos/privacidade.html');
  assert.match(privacy,/não captura os dados do cartão/);
 });
 
-test('Identificação pessoa física, endereço e contatos constam na apresentação e políticas',()=>{
+test('Responsável e contatos constam na apresentação e nas políticas',()=>{
  const landing=read('planos/index.html');
- const terms=read('planos/termos.html');
- const privacy=read('planos/privacidade.html');
- for (const page of [landing,terms,privacy]){
+ for (const page of [landing,read('planos/termos.html'),read('planos/privacidade.html')]){
   assert.match(page,/Luanderson Jesus dos Santos/);
   assert.match(page,/NovaByte Soluções/);
-  assert.match(page,/Avenida das Emas/);
-  assert.match(page,/2958/);
   assert.match(page,/Lucas do Rio Verde/);
   assert.match(page,/luandersonjesussantos063@gmail\.com/);
  }
- assert.match(terms,/pessoa física/);
- assert.match(landing,/Identificação do fornecedor/);
+ assert.doesNotMatch(landing,/CPF do fornecedor/);
 });
 
-test('CPF do fornecedor informado está visível nas páginas de venda',()=>{
- const offer=read('planos/index.html');
- const terms=read('planos/termos.html');
- assert.match(offer,/CPF do fornecedor:\s*<strong>\d{3}\.\d{3}\.\d{3}-\d{2}<\/strong>/);
- assert.match(terms,/CPF do fornecedor:<\/strong>\s*\d{3}\.\d{3}\.\d{3}-\d{2}/);
+test('Páginas de cobrança antigas mostram que o app é gratuito',()=>{
+ for(const f of ['premium.html','assinar.html','pix.html','piloto-centavo.html','teste.html','reteste-webhook.html','diagnostico.html'])
+  assert.match(read('planos/'+f),/O app agora é gratuito/,f);
 });

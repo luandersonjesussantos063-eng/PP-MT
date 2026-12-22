@@ -26,7 +26,8 @@ test('checkout mostra somente preço, planos e mensagens essenciais',()=>{
  assert.match(html,/id="manage-panel"/);
  assert.doesNotMatch(html,/name="pay-method"/);
  assert.match(html,/id="paid-panel"/);
- assert.ok(html.length<8000,'página mantém estrutura compacta e estados separados');
+ assert.ok(html.length<9500,'página mantém estrutura compacta e estados separados');
+ assert.match(html,/class="app-gratis-aviso"/,'checkout encerrado mostra aviso de app gratuito');
 });
 test('termos preservam informações de cobrança mensal e cancelamento',()=>{
  const html=read('assinar.html'),terms=read('termos.html');

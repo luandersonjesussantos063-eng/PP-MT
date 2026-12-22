@@ -113,7 +113,7 @@ test('engrenagem conserva ferramentas anteriores e a preferência de som',async(
   const d=a.w.document;d.querySelector('[data-profile=luanderson]').click();d.querySelector('#account-settings').click();
   assert.equal(d.querySelector('#legacy-settings').hidden,false);assert.match(d.querySelector('#legacy-settings-summary').textContent,/12×36/);
   assert.equal(d.querySelector('#legacy-sound').textContent,'Som desligado');d.querySelector('#legacy-sound').click();assert.equal(d.querySelector('#legacy-sound').textContent,'Som ligado');
-  for(const route of ['rotina','simulados','desempenho','estudar','erros','dados','mais','plano','ofertas']){const b=d.querySelector(`[data-legacy-tool="${route}"]`);assert.ok(b,route);b.click()}
+  for(const route of ['rotina','simulados','desempenho','estudar','erros','dados','mais','ofertas']){const b=d.querySelector(`[data-legacy-tool="${route}"]`);assert.ok(b,route);b.click()}
   assert.ok(a.actions.tools.includes('rotina'));
   d.querySelector('#daily-start').click();await pause();d.querySelector('.legacy-question-tools button').click();assert.equal(a.saved.at(-1).state.settings.favorites.length,1);
   d.querySelector('.legacy-question-tools button:nth-child(2)').click();assert.equal(a.actions.help[0][1],'base');
@@ -161,7 +161,7 @@ test('início oferece uma ação e continuar preserva a sessão e o consumo de a
 test('menu agrupa preferências, ferramentas e conta e explica sincronização das anotações',()=>{
  const a=open();try{
   const d=a.w.document;d.querySelector('[data-profile=luanderson]').click();
-  assert.deepEqual([...d.querySelectorAll('#legacy-settings > details > summary')].map(n=>n.textContent),['Preferências','Ferramentas','Conta e backup']);
+  assert.deepEqual([...d.querySelectorAll('#legacy-settings > details > summary')].map(n=>n.textContent),['Preferências','Ferramentas','Backup e dados']);
   assert.ok(d.querySelector('#legacy-settings #account-signout'));
   assert.ok(d.querySelector('#legacy-settings .sync-settings'));
   d.querySelector('#account-settings').click();assert.equal(d.querySelector('#account-settings').getAttribute('aria-expanded'),'true');
