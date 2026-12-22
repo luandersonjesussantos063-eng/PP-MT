@@ -1,0 +1,27 @@
+name: Vozes da Coruja (amostras)
+on:
+  push:
+    branches: [vozes-amostras]
+    paths: ['tools/vozes/**', '.github/workflows/vozes-amostras.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  amostras:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Gerar amostras
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node tools/vozes/gemini_tts.mjs tools/vozes/amostras.json voz/amostras
+      - name: Salvar no branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add voz/amostras
+          git diff --cached --quiet || (git commit -m "vozes: amostras [skip ci]" && git push)
