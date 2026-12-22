@@ -354,6 +354,8 @@ function renderQuestion(){
 });
  opts.appendChild(b);
  });
+ const coachPerfil=info.contest==='PCMG'?'pcmg':'pmmg';
+ if(window.NBCoach&&!graded){const box=add(area,'div','coach-box');window.NBCoach.question(box,{perfil:coachPerfil,chave:q.id+':q',texto:q.text||'',alternativas:Object.keys(q.options).map(l=>[l,q.options[l]])});}
  $("feedback").hidden=true;
  if(graded){
  const f=$("feedback");f.replaceChildren();f.hidden=false;
@@ -362,6 +364,7 @@ function renderQuestion(){
  else if(!q.key){add(f,"strong","","Resposta registrada");add(f,"p","","Ainda não há gabarito definitivo conferido nesta versão. Sua escolha não será contada como erro nem acerto.");}
  else {
  add(f,"strong","",chosen===q.key?"✓ Você acertou!":"Gabarito oficial: alternativa "+q.key);
+ if(window.NBCoach&&chosen){const g=window.MFAccount.correction?.(q.id)||{};window.NBCoach.correction(add(f,'div','coach-box'),{perfil:coachPerfil,chave:q.id+':c'+chosen,acertou:chosen===q.key,letra:q.key,resposta:q.options[q.key],explicacao:g.reasoning||''});}
  add(f,'p','correct-answer','Resposta do gabarito: '+q.key+'. '+q.options[q.key]);
  if(info.complementary)add(f,'p','fine','Gabarito publicado em '+info.answerPublishedAt.split('-').reverse().join('/')+'. Não foi confirmada versão posterior aos recursos.');
  if(chosen&&chosen!==q.key)add(f,'p','chosen-answer','Você marcou: '+chosen+'. '+q.options[chosen]);

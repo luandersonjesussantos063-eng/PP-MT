@@ -220,6 +220,7 @@ details.txt p{margin:10px 0;font-size:15px}
 <button data-v="provas">Provas</button>
 </div></nav>
 
+<script src="../voz/coach.js?v=1"></script>
 <script src="./banco.js"></script>
 <script>
 {
@@ -405,8 +406,13 @@ function quiz(){
       ${last?"":`<button class="big ghost" style="margin-top:16px" data-act="finish">Entregar simulado agora</button>`}`
     :`<div class="nav2"><button data-act="${run.review?"home":"exit"}">Sair</button>${done?`<button class="pri" data-act="next">${last?"Finalizar":"Próxima"}</button>`:""}</div>`;
   if(run.sim)saveSim();
-  $("v-quiz").innerHTML=head+tx+`<p class="enun">${esc(q.q)}</p><div class="alts">${alts}</div>`+exp+nav;
+  $("v-quiz").innerHTML=head+tx+`<p class="enun">${esc(q.q)}</p><div class="alts">${alts}</div><div id="coach"></div>`+exp+nav;
   show("quiz");
+  if(window.NBCoach){
+    const L=it.o.map((j,n)=>[L4[n],q.a[j]]);
+    if(rev)NBCoach.correction($("coach"),{perfil:"adm",chave:q.id+":c"+it.pick,acertou:it.pick===0,letra:L4[it.o.indexOf(0)],resposta:q.a[0],explicacao:q.e});
+    else NBCoach.question($("coach"),{perfil:"adm",chave:q.id+":q"+run.i,texto:q.q,alternativas:L});
+  }
 }
 
 function pick(j){
