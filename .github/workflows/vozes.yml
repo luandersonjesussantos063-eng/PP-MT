@@ -2,7 +2,7 @@ name: Vozes da Coruja (Gemini)
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 11 * * *'
+    - cron: '17 */2 * * *'
   push:
     branches: [main]
     paths: ['tools/vozes/**', 'lucas/banco.js', 'voz/coach.js', '.github/workflows/vozes.yml']
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,7 +28,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TTS_VOZ: Charon
-          TTS_MINUTOS: '300'
+          TTS_MINUTOS: '45'
         run: node tools/vozes/gemini_tts.mjs /tmp/lista.json voz/audio
       - name: Salvar e publicar
         env:
