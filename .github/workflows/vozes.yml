@@ -1,0 +1,43 @@
+name: Vozes da Coruja (Gemini)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 11 * * *'
+  push:
+    branches: [main]
+    paths: ['tools/vozes/**', 'lucas/banco.js', 'voz/coach.js', '.github/workflows/vozes.yml']
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: vozes
+  cancel-in-progress: false
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Lista de falas
+        run: node tools/vozes/manifest.mjs /tmp/lista.json
+      - name: Gravar com o Gemini (continua de onde parou)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TTS_VOZ: Charon
+          TTS_MINUTOS: '300'
+        run: node tools/vozes/gemini_tts.mjs /tmp/lista.json voz/audio
+      - name: Salvar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A voz/audio
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git commit -q -m "vozes: áudios da Coruja ($(node -e 'const i=require("./voz/audio/index.json");console.log(i.prontos+"/"+i.total)'))"
+          for t in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          gh workflow run deploy.yml --ref main

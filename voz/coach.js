@@ -1,5 +1,6 @@
 /* NovaByte · Coruja (coach por voz) — leitura da questão e correção falada.
-   Usa a síntese de voz do próprio aparelho (Web Speech API): grátis e sem internet.
+   Toca os áudios gravados com a voz do Gemini (voz/audio/index.json) quando existem;
+   sem eles, usa a síntese de voz do próprio aparelho (Web Speech API).
    Uso:
      NBCoach.question(el,{perfil,texto,alternativas:[["A","..."],...]})
      NBCoach.correction(el,{perfil,acertou,letra,resposta,explicacao})
@@ -12,21 +13,27 @@ var cfg=(function(){try{return Object.assign({},DEF,JSON.parse(localStorage.getI
 function saveCfg(){try{localStorage.setItem(KEY,JSON.stringify(cfg))}catch(e){}}
 var synth=window.speechSynthesis||null;
 var hasVoice=!!(synth&&window.SpeechSynthesisUtterance);
+var hasAudio=typeof window.Audio==="function";
+var BASE=(function(){try{var cs=document.currentScript;return cs&&cs.src?new URL("./audio/",cs.src).href:null}catch(e){return null}})();
+var IDX=null;
+if(BASE&&typeof fetch==="function"){fetch(BASE+"index.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.files)IDX=j}).catch(function(){})}
+function clip(key){var f=IDX&&IDX.files[key];return f?{url:BASE+f.f,d:f.d||0,t:f.t}:null}
 
 /* ---------- personagens (uma coruja, três fardas) ---------- */
 var P={
  pmmg:{nome:"Sargento Coruja",cor:"#1f5a3a",
   erro:["Alto lá, recruta! Não é essa não.","Recruta, isso aí não passa nem na guarita!","Errou com convicção, hein? Gostei da coragem, não do resultado.","Se isso fosse ocorrência, o boletim ia sair todo errado.","Calma, soldado. Errar aqui é treino; errar na prova é vaga perdida.","Mira torta, recruta! Ajusta e presta atenção na correção.","Essa alternativa te emboscou. Bora entender por quê.","Negativo, recruta. Volta pra fila e escuta."],
   acerto:["Isso, recruta! Na mosca.","Mandou bem. Continua nesse ritmo que a farda vem.","Correto! Até a Coruja ficou orgulhosa.","Acertou. Mas não se acha, próxima!","Positivo e operante, soldado!","Boa! Assim que se faz no quartel."]},
- pcmg:{nome:"Delegada Coruja",cor:"#2b3a67",
+ pcmg:{nome:"Delegado Coruja",cor:"#2b3a67",
   erro:["Investigação furada, hein? A pista estava na sua frente.","Essa alternativa não para em pé nem no inquérito.","Errou! Nenhum delegado assina um relatório desses.","Faltou atenção aos detalhes, investigador.","Caso mal resolvido. Vamos reabrir o inquérito.","O suspeito era outro! Presta atenção na correção."],
   acerto:["Caso solucionado!","Boa, investigador. Faro afiado.","Certo! Pode arquivar esse inquérito.","Acertou. Prova colhida, autoria confirmada.","É isso! Investigação de primeira."]},
- adm:{nome:"Dona Coruja",cor:"#7a3150",
+ adm:{nome:"Secretário Coruja",cor:"#7a3150",
   erro:["Na minha secretaria isso volta com carimbo de INDEFERIDO!","Errou! E sem rasura, que documento escolar não aceita rasura.","Protocolo recusado. Vamos corrigir isso aí.","Ai, ai... isso não passa no meu balcão.","Processo devolvido para correção, servidor!","Arquivou na pasta errada, hein? Escuta a correção."],
   acerto:["DEFERIDO! Acertou.","Carimbo de aprovado nessa!","Isso! Arquivado na pasta certa.","Muito bem. Documento sem rasura nenhuma.","Acertou! Pode protocolar a próxima."]}
 };
 function per(p){return P[p]||P.adm}
 function pickOne(a){return a[Math.floor(Math.random()*a.length)]}
+function PK(p){return P[p]?p:"adm"}
 
 function owl(p){
  var c=per(p).cor,acc="";
@@ -84,27 +91,42 @@ function spoken(t){ /* deixa a leitura mais natural */
 var current=null,lastKey=null;
 function stop(){if(current){current.stop();current=null}}
 
-function Player(card,text,color){
- var list=chunks(spoken(text)),total=list.join(" ").length,i=0,done=0,on=false,start=0,timer=null,self=this;
- var est=function(){return total/(14.5*cfg.rate)};
+/* Player de segmentos: {key,tts} toca o áudio gravado se existir; senão fala o texto com a voz do aparelho. */
+function Player(card,build,color){
+ var segs=null,i=0,acc=0,on=false,timer=null,self=this,aud=null,list=null,ci=0,start=0;
  var bt=card.querySelector(".nbc-bt"),bar=card.querySelector(".nbc-bar i"),tm=card.querySelector(".nbc-t");
  bt.style.background=color;bar.style.background=color;
- function paint(frac){bar.style.width=Math.min(100,frac*100)+"%";tm.textContent=fmt(est()*frac)+" / "+fmt(est())}
+ function prep(){if(segs)return;segs=build().map(function(s){var c=s.key&&hasAudio?clip(s.key):null;if(c&&s.match&&c.t!==s.match)c=null;var txt=spoken(s.tts||"");return{c:c,txt:txt,est:c&&c.d?c.d:txt.length/14.5}})}
+ function total(){return segs?segs.reduce(function(a,s){return a+s.est},0)/cfg.rate:0}
+ function paint(sec){var T=total()||1;bar.style.width=Math.min(100,sec/T*100)+"%";tm.textContent=fmt(sec)+" / "+fmt(T)}
  function ui(){card.classList.toggle("on",on);bt.textContent=on?"❚❚":"▶";bt.setAttribute("aria-label",on?"Pausar áudio":"Ouvir áudio")}
- function speakNext(){
-  if(!on)return;if(i>=list.length){on=false;i=0;done=0;ui();paint(1);if(current===self)current=null;return}
-  var u=new SpeechSynthesisUtterance(list[i]);u.lang="pt-BR";try{if(voice)u.voice=voice}catch(e){}u.rate=cfg.rate;u.pitch=1;
-  var base=done;start=Date.now();
-  u.onboundary=function(e){if(e.charIndex!=null)paint((base+e.charIndex)/total)};
-  u.onend=function(){if(!on)return;done+=list[i].length+1;i++;paint(done/total);speakNext()};
-  u.onerror=function(e){if(e&&(e.error==="interrupted"||e.error==="canceled"))return;on=false;ui()};
+ function end(){on=false;i=0;acc=0;ci=0;aud=null;list=null;ui();paint(total());if(current===self)current=null}
+ function next(){if(!on)return;acc+=segs[i].est/cfg.rate;i++;aud=null;list=null;ci=0;run()}
+ function run(){
+  if(!on)return;if(i>=segs.length){end();return}
+  var sg=segs[i];clearInterval(timer);
+  if(sg.c&&!sg.bad){
+   if(!aud){aud=new Audio(sg.c.url);aud.preload="auto"}
+   aud.playbackRate=cfg.rate;
+   aud.onended=next;aud.onerror=function(){sg.bad=true;aud=null;run()};
+   aud.ontimeupdate=function(){paint(acc+aud.currentTime/cfg.rate)};
+   var pr=aud.play();if(pr&&pr.catch)pr.catch(function(){if(on){sg.bad=true;aud=null;run()}});
+   return;
+  }
+  if(!hasVoice||!sg.txt){next();return}
+  if(!list)list=chunks(sg.txt);
+  if(ci>=list.length){next();return}
+  var u=new SpeechSynthesisUtterance(list[ci]);u.lang="pt-BR";try{if(voice)u.voice=voice}catch(e){}u.rate=cfg.rate;u.pitch=1;
+  var before=list.slice(0,ci).join(" ").length;start=Date.now();
+  u.onend=function(){if(!on)return;ci++;run()};
+  u.onerror=function(e){if(e&&(e.error==="interrupted"||e.error==="canceled"))return;ci++;run()};
   synth.speak(u);
-  clearInterval(timer);timer=setInterval(function(){if(!on){clearInterval(timer);return}var f=(base+(Date.now()-start)/1000*14.5*cfg.rate)/total;var cap=(base+list[i>=list.length?list.length-1:i].length)/total;paint(Math.min(f,cap))},250);
+  timer=setInterval(function(){if(!on){clearInterval(timer);return}var sec=(before+(Date.now()-start)/1000*14.5*cfg.rate)/14.5/cfg.rate;paint(acc+Math.min(sec,sg.est/cfg.rate))},250);
  }
- this.play=function(){if(!hasVoice)return;if(current&&current!==self)current.stop();current=self;synth.cancel();on=true;ui();speakNext()};
- this.stop=function(){on=false;clearInterval(timer);if(hasVoice)synth.cancel();ui()};
+ this.play=function(){prep();if(current&&current!==self)current.stop();current=self;if(hasVoice)synth.cancel();on=true;ui();run()};
+ this.stop=function(){on=false;clearInterval(timer);if(aud)aud.pause();if(hasVoice)synth.cancel();ui()};
  paint(0);ui();
- bt.addEventListener("click",function(){if(on){self.stop()}else self.play()});
+ bt.addEventListener("click",function(){if(on)self.stop();else self.play()});
 }
 
 function settingsPanel(card,onChange){
@@ -125,7 +147,7 @@ function card(perfil,sub,extra){
  injectCss();var p=per(perfil),el=document.createElement("section");el.className="nbc";
  el.innerHTML='<div class="nbc-top">'+owl(perfil)+'<div class="nbc-id"><b>'+p.nome+'</b><small>'+sub+'</small></div><button type="button" class="nbc-g" aria-label="Ajustes da voz">⚙</button></div>'+
   (extra||"")+
-  (hasVoice?'<div class="nbc-pl"><button type="button" class="nbc-bt"></button><div class="nbc-wave">'+Array(28).fill(0).map(function(_,k){return '<i style="animation-delay:'+(k%7)*0.11+'s"></i>'}).join("")+'</div><span class="nbc-t"></span></div><div class="nbc-bar"><i></i></div>'
+  ((hasVoice||hasAudio)?'<div class="nbc-pl"><button type="button" class="nbc-bt"></button><div class="nbc-wave">'+Array(28).fill(0).map(function(_,k){return '<i style="animation-delay:'+(k%7)*0.11+'s"></i>'}).join("")+'</div><span class="nbc-t"></span></div><div class="nbc-bar"><i></i></div>'
    :'<p class="nbc-warn">Este navegador não tem leitura em voz alta. Use o Chrome no celular.</p>');
  return el;
 }
@@ -133,14 +155,15 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return
 
 window.NBCoach={
  config:function(){return Object.assign({},cfg)},
+ personagens:P,falado:function(t){return spoken(t)},
  stop:stop,
  question:function(target,o){
   if(!target)return null;stop();
   var el=card(o.perfil,"Leitura da questão");target.replaceChildren(el);
   settingsPanel(el);
-  if(!hasVoice)return el;
+  if(!hasVoice&&!hasAudio)return el;
   var txt=(o.texto||"")+" "+(o.alternativas||[]).map(function(a){return "Alternativa "+a[0]+": "+a[1]}).join(" ");
-  var pl=new Player(el,txt,per(o.perfil).cor);
+  var pl=new Player(el,function(){return[{key:o.audio,tts:txt}]},per(o.perfil).cor);
   var novo=o.chave==null||o.chave!==lastKey;lastKey=o.chave==null?null:o.chave;
   if(cfg.auto&&novo)pl.play();
   return el;
@@ -149,13 +172,16 @@ window.NBCoach={
   if(!target)return null;stop();
   var p=per(o.perfil);
   var falas=window.NBCoach._falas||(window.NBCoach._falas={});var fk=o.chave||"";
-  var fala=cfg.zoeira?(falas[fk]||(falas[fk]=pickOne(o.acertou?p.acerto:p.erro))):(o.acertou?"Resposta certa.":"Resposta errada.");
+  var lista=o.acertou?p.acerto:p.erro,tipo=o.acertou?"acerto":"erro";
+  var fi=falas[fk]!=null?falas[fk]:(falas[fk]=Math.floor(Math.random()*lista.length));
+  var fala=cfg.zoeira?lista[fi]:(o.acertou?"Resposta certa.":"Resposta errada.");
   var res=(o.acertou?"✓ ":"")+"Letra "+o.letra+" — "+o.resposta;
   var el=card(o.perfil,"Correção em áudio",'<p class="nbc-fala">'+esc(fala)+'</p><p class="nbc-res">'+esc(res)+'</p>');
   target.replaceChildren(el);settingsPanel(el);
-  if(!hasVoice)return el;
-  var txt=fala+" "+(o.acertou?"A resposta é mesmo a letra ":"A correta é a letra ")+o.letra+": "+String(o.resposta||"").replace(/[.;:!?\s]+$/,"")+". "+(o.explicacao||"");
-  var pl=new Player(el,txt,p.cor);
+  if(!hasVoice&&!hasAudio)return el;
+  var resto="A resposta certa é a letra "+o.letra+": "+String(o.resposta||"").replace(/[.;:!?\s]+$/,"")+". "+(o.explicacao||"");
+  var perfilKey=PK(o.perfil);
+  var pl=new Player(el,function(){return[cfg.zoeira?{key:"falas/"+perfilKey+"/"+tipo+"/"+fi,match:fala,tts:fala}:{tts:fala},{key:o.audio,tts:resto}]},p.cor);
   var novo=o.chave==null||o.chave!==lastKey;lastKey=o.chave==null?null:o.chave;
   if(cfg.fala&&novo)pl.play();
   return el;

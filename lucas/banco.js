@@ -702,3 +702,10 @@ A["e-arquivo"].r.push("Filho, Júnior, Neto e Sobrinho ficam junto do sobrenome:
 A["p-pont"].r.push("Oração adjetiva sem vírgula é restritiva (só uma parte); com vírgulas é explicativa (todos).","Ponto e vírgula separa orações que já têm vírgulas internas; vírgula também pode marcar verbo omitido (Uns preferem chá; outros, café).");
 A["e-escrit"].r.push("Censo em duas etapas: Matrícula Inicial (data de referência: última quarta-feira de maio) e Situação do Aluno (rendimento e movimento no fim do ano: aprovado, reprovado, transferido, deixou de frequentar).","Frequência mínima para aprovação: 75% do total de horas letivas (LDB, art. 24, VI). Documento escolar não pode ter rasura: erro se corrige com reemissão ou retificação formal.");
 })(window.LRV_ASSUNTOS);
+/* Ordem fixa das alternativas por questão (sorteada uma vez a partir do id).
+   Assim a letra certa é sempre a mesma e o áudio gravado pode dizer as letras. */
+window.LRV_ORDEM=function(id){
+  var h=2166136261;for(var i=0;i<id.length;i++){h^=id.charCodeAt(i);h=Math.imul(h,16777619)>>>0}
+  var pos=h%4,resto=[[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]][Math.floor(h/4)%6].slice();
+  resto.splice(pos,0,0);return resto;
+};

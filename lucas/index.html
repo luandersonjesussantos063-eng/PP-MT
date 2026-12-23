@@ -365,7 +365,7 @@ function trainView(){
 
 function startList(qs,from){
   if(!qs.length){$("v-quiz").innerHTML=`<h2 style="font-size:28px">Nada para resolver aqui</h2><p class="mute">Você já respondeu tudo neste filtro, ou não há erros e revisões pendentes.</p><button class="big" data-act="home">Voltar</button>`;run=null;show("quiz");return}
-  run={sim:false,from,list:qs.map(q=>({q,o:shuf([0,1,2,3]),pick:null})),i:0};quiz();
+  run={sim:false,from,list:qs.map(q=>({q,o:window.LRV_ORDEM(q.id),pick:null})),i:0};quiz();
 }
 function startTrain(){
   let qs=Q;const a=$("assunto").value;
@@ -381,7 +381,7 @@ function startSim(){
   const txs=[...new Set(Q.filter(q=>q.x).map(q=>q.x))];
   const tx=txs[Math.random()*txs.length|0],pt=Q.filter(q=>q.m==="P"&&q.x===tx),pa=shuf(Q.filter(q=>q.m==="P"&&!q.x));
   const sel=[...pt.slice(0,10),...pa.slice(0,Math.max(0,10-pt.length)),...shuf(Q.filter(q=>q.m==="L")).slice(0,10),...shuf(Q.filter(q=>q.m==="E")).slice(0,20)];
-  run={sim:true,list:sel.map(q=>({q,o:shuf([0,1,2,3]),pick:null})),i:0,end:Date.now()+3*3600e3};
+  run={sim:true,list:sel.map(q=>({q,o:window.LRV_ORDEM(q.id),pick:null})),i:0,end:Date.now()+3*3600e3};
   saveSim();startClock();quiz();
 }
 function startClock(){
@@ -410,8 +410,8 @@ function quiz(){
   show("quiz");
   if(window.NBCoach){
     const L=it.o.map((j,n)=>[L4[n],q.a[j]]);
-    if(rev)NBCoach.correction($("coach"),{perfil:"adm",chave:q.id+":c"+it.pick,acertou:it.pick===0,letra:L4[it.o.indexOf(0)],resposta:q.a[0],explicacao:q.e});
-    else NBCoach.question($("coach"),{perfil:"adm",chave:q.id+":q"+run.i,texto:q.q,alternativas:L});
+    if(rev)NBCoach.correction($("coach"),{perfil:"adm",audio:"lucas/c/"+q.id,chave:q.id+":c"+it.pick,acertou:it.pick===0,letra:L4[it.o.indexOf(0)],resposta:q.a[0],explicacao:q.e});
+    else NBCoach.question($("coach"),{perfil:"adm",audio:"lucas/q/"+q.id,chave:q.id+":q"+run.i,texto:q.q,alternativas:L});
   }
 }
 
