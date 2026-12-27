@@ -1,0 +1,340 @@
+[
+ {
+  "s": "Português",
+  "t": "Inferência",
+  "q": "Em todas as frases abaixo foi indicada, após a barra, uma inferência. Assinale a opção em que a inferência é ADEQUADA.",
+  "a": [
+   "O suspeito trocou de roupa antes de sair do prédio. / O suspeito tentou dificultar sua identificação.",
+   "O delegado chegou cedo à delegacia naquela segunda-feira. / O delegado não dormiu durante a noite anterior.",
+   "A testemunha ficou nervosa no depoimento. / A testemunha mentiu.",
+   "O carro estava com o vidro quebrado. / O carro foi furtado.",
+   "Choveu durante a madrugada. / A perícia no local será impossível."
+  ],
+  "e": "Inferir é tirar uma conclusão autorizada pelos dados. Trocar de roupa antes de sair é um indício razoável de quem quer evitar ser reconhecido.\nNas outras, a conclusão vai além do fato: chegar cedo não prova que não dormiu, nervosismo não prova mentira, vidro quebrado não prova furto e chuva não torna a perícia impossível. A FGV cobra muito essa distinção entre fato e conclusão apressada."
+ },
+ {
+  "s": "Português",
+  "t": "Coesão – referência",
+  "q": "\"O investigador analisou as imagens das câmeras e os depoimentos. Estes confirmaram o horário do crime; aquelas, a rota de fuga.\" Os pronomes \"estes\" e \"aquelas\" retomam, respectivamente:",
+  "a": [
+   "os depoimentos e as imagens.",
+   "as imagens e os depoimentos.",
+   "as câmeras e os depoimentos.",
+   "o investigador e as câmeras.",
+   "os depoimentos e as câmeras."
+  ],
+  "e": "Na retomada de dois termos, ESTE se refere ao mais PRÓXIMO (o último citado) e AQUELE ao mais DISTANTE (o primeiro).\nO último citado é \"os depoimentos\" (estes, masculino plural), e o primeiro é \"as imagens\" (aquelas, feminino plural). A concordância em gênero confirma a leitura."
+ },
+ {
+  "s": "Português",
+  "t": "Pontuação",
+  "q": "Assinale a frase em que a retirada da vírgula ALTERA o sentido original.",
+  "a": [
+   "Os policiais, que estavam de plantão, atenderam a ocorrência.",
+   "Ontem, no fim do expediente, a equipe de investigação concluiu o relatório.",
+   "No fim da tarde, o delegado ouviu a vítima.",
+   "O inquérito foi concluído, e o relatório, enviado.",
+   "Depois da perícia, o local foi liberado."
+  ],
+  "e": "Com vírgulas, \"que estavam de plantão\" é oração adjetiva EXPLICATIVA: todos os policiais estavam de plantão. Sem vírgulas, vira RESTRITIVA: só os que estavam de plantão atenderam.\nNas demais, a vírgula marca adjunto adverbial deslocado ou a elipse do verbo (\"o relatório, enviado\"). Tirá-la pode até prejudicar a correção, mas não muda o sentido."
+ },
+ {
+  "s": "Português",
+  "t": "Tipologia textual",
+  "q": "Assinale a opção que apresenta um segmento de tipo NARRATIVO.",
+  "a": [
+   "A equipe chegou ao local às 22h, isolou a área e acionou a perícia.",
+   "Toda investigação deve respeitar os direitos fundamentais do investigado.",
+   "Preencha o formulário com letra legível e assine ao final.",
+   "A sala era estreita, mal iluminada e cheirava a mofo.",
+   "A prisão preventiva é medida excepcional, conforme a lei."
+  ],
+  "e": "Narrar é contar AÇÕES em sequência, no tempo: chegou, isolou, acionou.\nAs demais são dissertativas (defendem ou expõem uma ideia), injuntiva (dá instrução) ou descritiva (caracteriza a sala com adjetivos)."
+ },
+ {
+  "s": "Português",
+  "t": "Linguagem figurada",
+  "q": "Assinale a frase em que há emprego de linguagem FIGURADA.",
+  "a": [
+   "A notícia da prisão caiu como uma bomba na cidade.",
+   "A prisão do suspeito foi realizada na madrugada de domingo, no centro da cidade.",
+   "O preso foi encaminhado ao presídio regional.",
+   "A cidade tem cerca de quarenta mil habitantes.",
+   "A investigação durou aproximadamente três meses."
+  ],
+  "e": "\"Caiu como uma bomba\" é uma COMPARAÇÃO (símile): a notícia não explodiu, mas teve impacto forte e repentino. É sentido figurado.\nAs demais frases usam as palavras no sentido literal (denotativo)."
+ },
+ {
+  "s": "Português",
+  "t": "Concordância",
+  "q": "Assinale a frase que respeita a norma-padrão quanto à concordância.",
+  "a": [
+   "Faltam ainda dois laudos para concluir o inquérito.",
+   "Falta ainda dois laudos para concluir o inquérito.",
+   "Houveram muitas denúncias anônimas neste mês.",
+   "Devem haver outras testemunhas do fato.",
+   "Fazem três meses que o caso foi registrado."
+  ],
+  "e": "\"Faltar\" concorda com o sujeito, \"dois laudos\": FALTAM.\n\"Haver\" (existir) e \"fazer\" (tempo) são impessoais e ficam no singular: \"Houve muitas denúncias\", \"Faz três meses\". Em locução, o auxiliar também fica no singular: \"Deve haver outras testemunhas\"."
+ },
+ {
+  "s": "Português",
+  "t": "Redação oficial",
+  "q": "Segundo o Manual de Redação da Presidência da República, o pronome de tratamento e o vocativo adequados para um ofício dirigido a um Delegado de Polícia são, respectivamente:",
+  "a": [
+   "Vossa Senhoria e \"Senhor Delegado,\".",
+   "Vossa Excelência e \"Excelentíssimo Senhor Delegado,\".",
+   "Vossa Magnificência e \"Magnífico Delegado,\".",
+   "Vossa Eminência e \"Eminentíssimo Senhor,\".",
+   "Vossa Excelência e \"Digníssimo Delegado,\"."
+  ],
+  "e": "O Manual reserva \"Vossa Excelência\" para altas autoridades dos Poderes, como presidentes, ministros, parlamentares e magistrados. Para as demais autoridades, usa-se \"Vossa Senhoria\" e o vocativo \"Senhor + cargo,\".\nNa 3ª edição, o Manual aboliu \"Digníssimo\" e restringiu o \"Excelentíssimo\" aos chefes de Poder."
+ },
+ {
+  "s": "Português",
+  "t": "Paráfrase",
+  "q": "A frase \"Apesar das provas, o juiz absolveu o réu\" mantém seu sentido original em:",
+  "a": [
+   "O juiz absolveu o réu, embora houvesse provas.",
+   "O juiz absolveu o réu porque havia provas.",
+   "Como havia muitas provas contra ele, o juiz decidiu absolver o réu.",
+   "O juiz absolveu o réu, já que havia provas.",
+   "Havia provas; por isso, o juiz absolveu o réu."
+  ],
+  "e": "\"Apesar de\" tem valor CONCESSIVO: há provas e, mesmo assim, ocorre a absolvição. \"Embora\" mantém esse sentido.\nAs demais transformam a relação em CAUSA (porque, como, já que, por isso) e invertem o sentido: as provas passariam a ser o motivo da absolvição."
+ },
+ {
+  "s": "Português",
+  "t": "Semântica – adjetivos",
+  "q": "Assinale a opção em que o adjetivo indica uma RELAÇÃO, e não uma qualidade.",
+  "a": [
+   "Inquérito policial.",
+   "Investigador dedicado.",
+   "Depoimento confuso.",
+   "Local perigoso.",
+   "Laudo detalhado."
+  ],
+  "e": "Adjetivos de relação ligam o substantivo a uma área ou domínio e não admitem grau: \"inquérito policial\" é o inquérito DA polícia. Não se diz \"inquérito muito policial\".\nDedicado, confuso, perigoso e detalhado são adjetivos de QUALIDADE: admitem intensificação (\"muito perigoso\")."
+ },
+ {
+  "s": "Português",
+  "t": "Regência",
+  "q": "Assinale a frase que está de acordo com a norma-padrão quanto à regência.",
+  "a": [
+   "O investigador visou ao esclarecimento completo do crime.",
+   "O investigador visou o esclarecimento completo do crime.",
+   "A vítima esqueceu-se o nome do agressor.",
+   "O delegado implicou com uma nova investigação, no sentido de acarretar.",
+   "Os agentes procederam o interrogatório às 14h."
+  ],
+  "e": "\"Visar\" no sentido de ter como objetivo é transitivo INDIRETO: \"visar AO esclarecimento\".\n\"Esquecer-se\" pronominal pede \"de\" (esqueceu-se DO nome). \"Implicar\" no sentido de acarretar é direto (implicou uma investigação). \"Proceder\" no sentido de realizar pede \"a\" (procederam AO interrogatório)."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Porcentagem",
+  "q": "Em uma delegacia, 40% dos inquéritos instaurados em um ano referiam-se a crimes patrimoniais. Desses, 25% foram concluídos com indiciamento. Se foram instaurados 800 inquéritos, o número de inquéritos patrimoniais concluídos com indiciamento foi:",
+  "a": [
+   "80",
+   "100",
+   "200",
+   "320",
+   "60"
+  ],
+  "e": "Patrimoniais: 40% de 800 = 320. Com indiciamento: 25% de 320 = 80.\nAtalho: 0,40 × 0,25 = 0,10, e 10% de 800 = 80."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Lógica – equivalência",
+  "q": "Considere a afirmação: \"Se a perícia confirmou o disparo, então o suspeito estava armado.\" Uma afirmação logicamente equivalente é:",
+  "a": [
+   "Se o suspeito não estava armado, então a perícia não confirmou o disparo.",
+   "Se o suspeito estava armado, então a perícia confirmou o disparo.",
+   "A perícia confirmou o disparo e o suspeito não estava armado.",
+   "Se a perícia não confirmou o disparo, então certamente o suspeito não estava armado.",
+   "A perícia confirmou o disparo ou o suspeito estava armado."
+  ],
+  "e": "\"Se P, então Q\" tem duas equivalências clássicas:\n• a contrapositiva, \"Se não Q, então não P\";\n• \"Não P ou Q\".\nInverter (Q → P) ou negar os dois termos não é equivalente. \"P e não Q\" é a NEGAÇÃO do condicional."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Probabilidade",
+  "q": "Uma equipe tem 4 investigadores e 6 escrivães. Sorteando-se 2 pessoas ao acaso, a probabilidade de ambas serem investigadores é:",
+  "a": [
+   "2/15",
+   "4/25",
+   "1/5",
+   "2/5",
+   "1/3"
+  ],
+  "e": "Sem reposição: P = (4/10) × (3/9) = 12/90 = 2/15.\nPor combinação: C(4,2) ÷ C(10,2) = 6 ÷ 45 = 2/15. Cuidado: 4/25 seria o resultado COM reposição."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Sequências",
+  "q": "Em uma investigação, os valores desviados em cada mês seguiram o padrão: R$ 2.000, R$ 3.000, R$ 4.500, R$ 6.750... Mantido o padrão, o valor desviado no 5º mês foi:",
+  "a": [
+   "R$ 10.125",
+   "R$ 9.000",
+   "R$ 9.750",
+   "R$ 11.250",
+   "R$ 13.500"
+  ],
+  "e": "Cada valor é 1,5 vez o anterior: é uma PG de razão 1,5.\n6.750 × 1,5 = 10.125."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Média ponderada",
+  "q": "No curso de formação, a nota final é a média ponderada de três avaliações com pesos 2, 3 e 5. Um aluno tirou 6, 8 e 7, respectivamente. Sua nota final foi:",
+  "a": [
+   "7,1",
+   "7,0",
+   "6,9",
+   "7,3",
+   "7,5"
+  ],
+  "e": "Média ponderada = (6×2 + 8×3 + 7×5) ÷ (2 + 3 + 5) = (12 + 24 + 35) ÷ 10 = 71 ÷ 10 = 7,1."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Verdades e mentiras",
+  "q": "Três suspeitos prestaram depoimento. André disse: \"Bruno é culpado.\" Bruno disse: \"Carlos é culpado.\" Carlos disse: \"Bruno está mentindo.\" Sabendo que apenas um deles é culpado e que somente o culpado diz a verdade, o culpado é:",
+  "a": [
+   "Carlos",
+   "André",
+   "Bruno",
+   "André ou Bruno, indistintamente",
+   "Não é possível determinar"
+  ],
+  "e": "Teste cada hipótese (só o culpado fala a verdade):\n• André culpado: ele diria a verdade (\"Bruno é culpado\"), mas então Bruno seria culpado também. Contradição.\n• Bruno culpado: ele diria a verdade (\"Carlos é culpado\"), o que é falso. Contradição.\n• Carlos culpado: Carlos diz a verdade (Bruno mente, e de fato mente); André e Bruno mentem, o que é coerente.\nO culpado é Carlos."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Proporcionalidade inversa",
+  "q": "Cinco agentes analisam um lote de documentos em 12 dias. Com o mesmo ritmo individual, 6 agentes analisariam o mesmo lote em:",
+  "a": [
+   "10 dias",
+   "14,4 dias",
+   "11 dias",
+   "9 dias",
+   "8 dias"
+  ],
+  "e": "Mais agentes, menos dias: grandezas inversamente proporcionais. O trabalho total é 5 × 12 = 60 agente-dias.\nCom 6 agentes: 60 ÷ 6 = 10 dias."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Conjuntos",
+  "q": "Em um levantamento com 120 boletins de ocorrência, 70 envolviam uso de arma, 50 envolviam mais de um autor e 20 não envolviam nem arma nem mais de um autor. O número de boletins com arma E mais de um autor é:",
+  "a": [
+   "20",
+   "30",
+   "10",
+   "40",
+   "50"
+  ],
+  "e": "Com pelo menos uma característica: 120 − 20 = 100.\n100 = 70 + 50 − x, então x = 20."
+ },
+ {
+  "s": "Informática",
+  "t": "Segurança da informação",
+  "q": "O princípio da segurança da informação que garante que a informação não foi alterada de forma indevida durante o armazenamento ou a transmissão é a:",
+  "a": [
+   "Integridade.",
+   "Confidencialidade.",
+   "Disponibilidade.",
+   "Autenticidade.",
+   "Irretratabilidade."
+  ],
+  "e": "Os pilares principais da segurança da informação:\n• INTEGRIDADE: o dado não foi alterado indevidamente.\n• Confidencialidade: só quem pode, acessa.\n• Disponibilidade: o dado está acessível quando precisa.\n• Autenticidade: garante a autoria e a origem.\n• Irretratabilidade (não repúdio): o autor não pode negar o que fez."
+ },
+ {
+  "s": "Informática",
+  "t": "Backup",
+  "q": "Um tipo de backup copia apenas os arquivos criados ou alterados desde o último backup de qualquer tipo, e marca esses arquivos como copiados. Trata-se do backup:",
+  "a": [
+   "Incremental.",
+   "Completo.",
+   "Diferencial.",
+   "Espelhado.",
+   "De cópia simples."
+  ],
+  "e": "• INCREMENTAL: copia o que mudou desde o último backup (de qualquer tipo) e marca os arquivos. É rápido, mas a restauração exige o completo mais todos os incrementais.\n• DIFERENCIAL: copia o que mudou desde o último backup COMPLETO e não marca os arquivos. Ele vai crescendo a cada dia.\n• Completo: copia tudo."
+ },
+ {
+  "s": "Informática",
+  "t": "Excel / Calc – fórmulas",
+  "q": "Em uma planilha do Microsoft Excel, as células A1, A2 e A3 contêm, respectivamente, os valores 10, 20 e 30. O resultado da fórmula =MÉDIA(A1:A3)+MÁXIMO(A1:A3) é:",
+  "a": [
+   "50",
+   "60",
+   "40",
+   "80",
+   "30"
+  ],
+  "e": "MÉDIA(10; 20; 30) = 20 e MÁXIMO(10; 20; 30) = 30. Soma: 20 + 30 = 50.\nNo LibreOffice Calc as funções têm os mesmos nomes e o resultado é igual."
+ },
+ {
+  "s": "Informática",
+  "t": "Redes – protocolos",
+  "q": "O protocolo utilizado para o ENVIO de mensagens de correio eletrônico entre servidores é o:",
+  "a": [
+   "SMTP.",
+   "POP3.",
+   "IMAP.",
+   "HTTP.",
+   "FTP."
+  ],
+  "e": "SMTP envia e-mails. POP3 e IMAP RECEBEM, ou seja, baixam ou sincronizam a caixa de entrada.\nMacete: SMTP = \"Sua Mensagem Tá Partindo\". O POP3 costuma baixar e apagar do servidor; o IMAP mantém sincronizado em vários aparelhos."
+ },
+ {
+  "s": "Informática",
+  "t": "Navegadores",
+  "q": "Nos navegadores modernos, a navegação anônima (ou privativa) tem como característica:",
+  "a": [
+   "Não salvar histórico, cookies e dados de formulários no próprio computador após o fechamento da janela.",
+   "Ocultar a identidade do usuário perante o provedor de internet e os sites visitados.",
+   "Impedir que o empregador, o provedor ou a própria rede monitorem quais sites foram acessados pelo usuário.",
+   "Criptografar automaticamente todos os arquivos baixados.",
+   "Bloquear todos os vírus e malwares durante a navegação."
+  ],
+  "e": "A navegação privativa só evita que o PRÓPRIO NAVEGADOR guarde histórico, cookies e dados depois que a janela é fechada.\nO provedor, a rede da empresa e os sites continuam vendo o acesso. Ela não protege contra vírus nem criptografa arquivos. Essa pegadinha é frequente."
+ },
+ {
+  "s": "Informática",
+  "t": "Ataques",
+  "q": "O ataque em que um criminoso se passa por funcionário do banco em uma ligação telefônica para convencer a vítima a informar seus dados é um exemplo de:",
+  "a": [
+   "Engenharia social.",
+   "Força bruta.",
+   "Negação de serviço (DoS).",
+   "Injeção de SQL.",
+   "Keylogger."
+  ],
+  "e": "ENGENHARIA SOCIAL é manipular a PESSOA, explorando confiança, medo ou urgência, para obter informações. Phishing e vishing (por voz) são formas dela.\nForça bruta testa senhas em massa, DoS derruba serviços, injeção de SQL ataca bancos de dados e keylogger é um programa que registra o que é digitado."
+ },
+ {
+  "s": "Informática",
+  "t": "Windows – atalhos",
+  "q": "No Windows 10 ou 11, em português, o atalho de teclado que bloqueia rapidamente o computador é:",
+  "a": [
+   "Tecla Windows + L",
+   "Ctrl + L",
+   "Alt + F4",
+   "Tecla Windows + D",
+   "Ctrl + Shift + Esc"
+  ],
+  "e": "Win + L (de Lock) bloqueia a sessão. Ctrl + L, no navegador, seleciona a barra de endereço. Alt + F4 fecha a janela. Win + D mostra a área de trabalho. Ctrl + Shift + Esc abre o Gerenciador de Tarefas.\nNo serviço policial, bloquear a tela ao se afastar é regra básica de segurança."
+ },
+ {
+  "s": "Informática",
+  "t": "Nuvem",
+  "q": "No modelo de computação em nuvem em que o usuário utiliza diretamente um aplicativo pronto, acessado pela internet, sem administrar servidores ou sistema operacional (como um webmail), o serviço é classificado como:",
+  "a": [
+   "SaaS (Software as a Service).",
+   "IaaS (Infrastructure as a Service).",
+   "PaaS (Platform as a Service).",
+   "DaaS (Desktop as a Service).",
+   "On-premises."
+  ],
+  "e": "• SaaS: o software pronto para usar (webmail, Google Docs, Office 365).\n• PaaS: uma plataforma para desenvolver aplicações.\n• IaaS: a infraestrutura (máquinas virtuais, armazenamento) que o cliente administra.\n• On-premises: tudo fica na estrutura da própria empresa, não na nuvem."
+ }
+]

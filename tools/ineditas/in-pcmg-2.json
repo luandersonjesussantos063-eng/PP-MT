@@ -1,0 +1,535 @@
+[
+ {
+  "s": "Direito Constitucional",
+  "t": "Direitos fundamentais – prova ilícita",
+  "q": "Durante investigação, policiais obtiveram conversas telefônicas do suspeito sem autorização judicial, por meio de escuta clandestina. À luz da Constituição Federal, é correto afirmar que essa prova:",
+  "a": [
+   "É inadmissível no processo, por ter sido obtida por meio ilícito.",
+   "É admissível, pois o interesse público prevalece sobre a intimidade.",
+   "É admissível se o delegado ratificar sua colheita posteriormente.",
+   "É admissível apenas para a decretação da prisão preventiva.",
+   "É admissível se o crime investigado for hediondo."
+  ],
+  "e": "O art. 5º, XII, exige ORDEM JUDICIAL para a interceptação telefônica, na forma da Lei 9.296/96. O inciso LVI declara inadmissíveis as provas obtidas por meios ilícitos.\nNão há convalidação posterior pelo delegado, nem exceção por gravidade do crime."
+ },
+ {
+  "s": "Direito Constitucional",
+  "t": "Segurança pública (art. 144)",
+  "q": "Nos termos do art. 144, §4º, da Constituição Federal, às polícias civis, dirigidas por delegados de polícia de carreira, incumbem:",
+  "a": [
+   "ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.",
+   "as funções de polícia ostensiva e a preservação da ordem pública.",
+   "as funções de polícia judiciária da União, com exclusividade.",
+   "a apuração de todas as infrações penais, inclusive as militares.",
+   "a segurança dos estabelecimentos penais, a custódia de presos provisórios e a apuração das infrações penais militares."
+  ],
+  "e": "Repare nas três partes do §4º: \"RESSALVADA a competência da União\" (Polícia Federal), \"polícia judiciária e apuração de infrações penais\" e \"EXCETO as militares\".\nPolícia ostensiva é das PM (§5º). Estabelecimentos penais são das polícias penais (§5º-A). A polícia judiciária da União é exclusiva da PF (§1º, IV)."
+ },
+ {
+  "s": "Direito Constitucional",
+  "t": "Remédios constitucionais",
+  "q": "Um cidadão requereu, em órgão público, acesso a informações sobre si constantes de banco de dados governamental, e o pedido foi negado. O remédio constitucional adequado é o:",
+  "a": [
+   "habeas data.",
+   "habeas corpus.",
+   "mandado de injunção.",
+   "mandado de segurança coletivo.",
+   "ação popular."
+  ],
+  "e": "O habeas data (art. 5º, LXXII) assegura o conhecimento de informações relativas à PESSOA DO IMPETRANTE em registros ou bancos de dados públicos, e também permite retificá-las.\nO STJ (Súmula 2) exige prova da recusa administrativa, o que a questão menciona."
+ },
+ {
+  "s": "Direito Constitucional",
+  "t": "Organização do Estado",
+  "q": "Sobre a competência legislativa, assinale a afirmativa correta.",
+  "a": [
+   "Compete privativamente à União legislar sobre direito penal e processual.",
+   "Compete aos Estados legislar sobre direito penal, observadas as normas gerais da União.",
+   "Compete concorrentemente à União e aos Municípios legislar sobre direito processual penal.",
+   "Os Municípios podem criar tipos penais de interesse local.",
+   "Compete privativamente aos Estados legislar sobre direito civil."
+  ],
+  "e": "O art. 22, I, dá à UNIÃO a competência PRIVATIVA para legislar sobre direito civil, comercial, PENAL, PROCESSUAL, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho (macete CAPACETE PM).\nEstados e Municípios não criam crimes. Lei complementar pode autorizar os Estados a legislar sobre questões específicas (parágrafo único)."
+ },
+ {
+  "s": "Direito Constitucional",
+  "t": "Princípios da Administração",
+  "q": "Ao nomear servidores, o gestor público violou a Súmula Vinculante 13 do STF, que trata do nepotismo. Essa vedação decorre, principalmente, dos princípios da:",
+  "a": [
+   "impessoalidade e moralidade.",
+   "publicidade e eficiência.",
+   "legalidade e eficiência.",
+   "publicidade e legalidade.",
+   "eficiência e razoabilidade."
+  ],
+  "e": "O STF fundamentou a vedação ao nepotismo nos princípios da IMPESSOALIDADE (escolha sem favorecimento pessoal) e da MORALIDADE (ética administrativa), do art. 37 da CF. Por isso a vedação vale mesmo sem lei específica."
+ },
+ {
+  "s": "Direito Constitucional",
+  "t": "Nacionalidade",
+  "q": "Pedro nasceu na Itália, filho de mãe brasileira que estava no país a turismo e de pai italiano. Aos 20 anos, passou a residir no Brasil e optou pela nacionalidade brasileira. Segundo a Constituição, Pedro é:",
+  "a": [
+   "brasileiro nato.",
+   "brasileiro naturalizado.",
+   "estrangeiro, com direitos equiparados aos de brasileiro.",
+   "português equiparado, por reciprocidade.",
+   "apátrida até completar 15 anos de residência."
+  ],
+  "e": "É o art. 12, I, \"c\": é NATO quem nasce no estrangeiro, de pai OU mãe brasileiros, que venha a residir no Brasil e opte, a qualquer tempo depois de atingida a maioridade, pela nacionalidade brasileira (nacionalidade potestativa).\nA mãe não precisava estar a serviço do Brasil: essa é outra hipótese, a da alínea \"b\"."
+ },
+ {
+  "s": "Direito Administrativo",
+  "t": "Organização administrativa",
+  "q": "Determinado Estado criou, por lei, uma entidade com personalidade jurídica de direito público para executar atividades típicas de fiscalização ambiental. Essa entidade é:",
+  "a": [
+   "uma autarquia, integrante da Administração Indireta, criada por descentralização.",
+   "um órgão público despersonalizado, integrante da Administração Direta, criado por desconcentração administrativa.",
+   "uma empresa pública, integrante da Administração Indireta.",
+   "uma sociedade de economia mista, sujeita ao regime privado.",
+   "um órgão autônomo, sem personalidade jurídica."
+  ],
+  "e": "Uma pessoa jurídica de DIREITO PÚBLICO, criada por LEI, para atividade típica de Estado é uma AUTARQUIA. Ela faz parte da Administração INDIRETA e nasce da DESCENTRALIZAÇÃO (a atividade passa para outra pessoa).\nÓrgãos não têm personalidade e vêm da desconcentração. Empresas estatais têm personalidade de direito privado."
+ },
+ {
+  "s": "Direito Administrativo",
+  "t": "Atos administrativos – atributos",
+  "q": "A Administração interditou um estabelecimento sem precisar de prévia autorização judicial para executar a medida. Esse atributo do ato administrativo denomina-se:",
+  "a": [
+   "autoexecutoriedade.",
+   "presunção de legitimidade.",
+   "tipicidade.",
+   "imperatividade.",
+   "motivação."
+  ],
+  "e": "AUTOEXECUTORIEDADE é a possibilidade de a Administração executar seus próprios atos sem precisar do Judiciário. É comum no poder de polícia: interdição, apreensão, demolição de obra irregular.\nImperatividade é impor obrigações a terceiros independentemente de concordância. Presunção de legitimidade é a validade presumida do ato até prova em contrário."
+ },
+ {
+  "s": "Direito Administrativo",
+  "t": "Poderes administrativos",
+  "q": "Um servidor que, valendo-se do cargo, aplica sanção a desafeto por motivo de vingança pessoal, embora a lei preveja a sanção para a conduta praticada, comete:",
+  "a": [
+   "desvio de finalidade, espécie de abuso de poder.",
+   "excesso de poder, por atuar fora da competência.",
+   "ato vinculado válido, pois a sanção estava prevista em lei.",
+   "ato perfeito e eficaz, insuscetível de anulação.",
+   "mera irregularidade formal, sanável pela autoridade."
+  ],
+  "e": "O abuso de poder tem duas espécies:\n• EXCESSO de poder: o agente vai além da sua competência.\n• DESVIO de finalidade (ou de poder): o agente age dentro da competência, mas para um fim diferente do interesse público, como a vingança.\nO ato com desvio de finalidade é NULO, mesmo que a sanção exista na lei."
+ },
+ {
+  "s": "Direito Administrativo",
+  "t": "Responsabilidade civil do Estado",
+  "q": "Um preso foi morto por outro detento dentro de uma unidade prisional estadual. Segundo o entendimento do STF, a responsabilidade do Estado é:",
+  "a": [
+   "objetiva, pelo dever específico de proteção à integridade do custodiado.",
+   "subjetiva, exigindo prova de culpa ou dolo do agente penitenciário responsável pela vigilância da unidade.",
+   "inexistente, por se tratar de fato de terceiro.",
+   "subsidiária, apenas se o autor do homicídio não puder indenizar.",
+   "objetiva, mas somente se houver condenação criminal do agente público."
+  ],
+  "e": "Quem está sob custódia do Estado tem sua integridade sob a responsabilidade dele (art. 5º, XLIX). O STF fixou que, na morte de detento, o Estado responde OBJETIVAMENTE (art. 37, §6º), por descumprir o dever específico de proteção.\nSó se exclui a responsabilidade se o Estado provar que não podia evitar a morte."
+ },
+ {
+  "s": "Direito Administrativo",
+  "t": "Improbidade administrativa",
+  "q": "Após a Lei nº 14.230/2021, que alterou a Lei de Improbidade Administrativa (Lei nº 8.429/1992), é correto afirmar que:",
+  "a": [
+   "somente as condutas dolosas configuram ato de improbidade administrativa.",
+   "as condutas culposas que causem lesão ao erário continuam configurando improbidade.",
+   "a mera ilegalidade, sem dolo, configura improbidade que atenta contra princípios.",
+   "o prazo prescricional passou a ser imprescritível para todos os atos.",
+   "a ação de improbidade pode ser proposta por qualquer cidadão."
+  ],
+  "e": "A reforma de 2021 tornou expresso que só o DOLO configura improbidade, nos arts. 9º, 10 e 11. A modalidade culposa foi extinta, e a mera ilegalidade não basta.\nA ação passou a ser proposta pelo Ministério Público (o STF admite também a pessoa jurídica interessada). O prazo prescricional ficou em 8 anos, com regras próprias."
+ },
+ {
+  "s": "Direito Administrativo",
+  "t": "Agentes públicos",
+  "q": "Sobre a estabilidade do servidor público prevista no art. 41 da Constituição Federal, é correto afirmar que:",
+  "a": [
+   "é adquirida após três anos de efetivo exercício, exigida avaliação especial de desempenho.",
+   "é adquirida após dois anos de efetivo exercício, dispensada qualquer avaliação.",
+   "alcança também os ocupantes de cargo em comissão.",
+   "impede a perda do cargo em qualquer hipótese, inclusive em caso de sentença judicial transitada em julgado.",
+   "é adquirida na posse, para os aprovados em concurso público."
+  ],
+  "e": "Pelo art. 41 (EC 19/98), a estabilidade vem após 3 ANOS de efetivo exercício em cargo efetivo, com AVALIAÇÃO ESPECIAL de desempenho por comissão.\nO estável pode perder o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica insuficiente. Cargo em comissão não gera estabilidade."
+ },
+ {
+  "s": "Direito Penal",
+  "t": "Crimes contra o patrimônio",
+  "q": "Durante a madrugada, Caio entrou em uma residência vazia pela janela, que estava aberta, e de lá subtraiu um notebook, sem qualquer violência ou ameaça a pessoa. Caio responderá por:",
+  "a": [
+   "furto com aumento de pena pelo repouso noturno.",
+   "roubo, por ter ingressado em domicílio alheio durante a madrugada.",
+   "extorsão, por ter se apropriado de bem alheio sem consentimento.",
+   "apropriação indébita, pois o bem estava acessível.",
+   "receptação, por ter adquirido coisa alheia."
+  ],
+  "e": "Subtrair coisa alheia móvel sem violência ou grave ameaça é FURTO (art. 155 do CP), e não roubo. Praticado durante o REPOUSO NOTURNO, tem a pena aumentada de 1/3 (§1º). O STJ entende que esse aumento vale mesmo com a casa vazia.\nComo a janela estava aberta, não houve rompimento de obstáculo (qualificadora do §4º, I). Atenção: se o furto fosse qualificado, o aumento do repouso noturno NÃO incidiria (STJ, Tema 1.087)."
+ },
+ {
+  "s": "Direito Penal",
+  "t": "Concurso de pessoas",
+  "q": "Ana emprestou sua arma a Bruno, sabendo que ele pretendia matar um desafeto. Bruno usou a arma e consumou o homicídio. Segundo o Código Penal, Ana:",
+  "a": [
+   "responde pelo homicídio, na medida de sua culpabilidade, como partícipe.",
+   "não responde por crime algum, pois não executou nenhum ato do núcleo do tipo penal.",
+   "responde apenas por empréstimo ilegal de arma de fogo.",
+   "responde por homicídio culposo.",
+   "responde por favorecimento pessoal."
+  ],
+  "e": "O art. 29 do CP adota a teoria monista: quem, de qualquer modo, concorre para o crime incide nas penas a ele cominadas, na medida de sua culpabilidade.\nAo emprestar a arma sabendo do fim, Ana prestou AUXÍLIO MATERIAL e é PARTÍCIPE do homicídio. O empréstimo da arma também pode configurar crime do Estatuto do Desarmamento, em concurso."
+ },
+ {
+  "s": "Direito Penal",
+  "t": "Crimes contra a Administração Pública",
+  "q": "Um policial civil exigiu de um comerciante a quantia de R$ 5.000,00 para não instaurar inquérito contra ele. A conduta do policial configura o crime de:",
+  "a": [
+   "concussão.",
+   "corrupção passiva.",
+   "prevaricação.",
+   "peculato.",
+   "advocacia administrativa."
+  ],
+  "e": "O verbo é a chave:\n• EXIGIR vantagem indevida em razão da função é CONCUSSÃO (art. 316).\n• SOLICITAR, receber ou aceitar promessa é CORRUPÇÃO PASSIVA (art. 317).\n• Prevaricação é retardar ou deixar de praticar ato por interesse ou sentimento PESSOAL, sem vantagem pedida ao particular."
+ },
+ {
+  "s": "Direito Penal",
+  "t": "Excludentes de ilicitude",
+  "q": "Durante um incêndio, para salvar a própria vida, Joana arrombou a porta do vizinho e pulou para a varanda dele, causando danos. Joana agiu amparada por:",
+  "a": [
+   "estado de necessidade.",
+   "legítima defesa.",
+   "estrito cumprimento do dever legal.",
+   "exercício regular de direito.",
+   "inexigibilidade de conduta diversa, que exclui a tipicidade."
+  ],
+  "e": "ESTADO DE NECESSIDADE (art. 24 do CP): Joana sacrificou um bem (a porta do vizinho) para salvar outro de valor maior (a vida), diante de perigo atual que não provocou.\nNa legítima defesa há uma AGRESSÃO humana injusta, e aqui o perigo é um incêndio. A inexigibilidade de conduta diversa afasta a culpabilidade, não a tipicidade."
+ },
+ {
+  "s": "Direito Penal",
+  "t": "Tentativa e desistência",
+  "q": "Mário colocou veneno na bebida da vítima. Arrependido, antes que ela bebesse, derrubou o copo, impedindo o resultado. Segundo o Código Penal, Mário:",
+  "a": [
+   "não responde por tentativa de homicídio, respondendo apenas pelos atos já praticados.",
+   "responde por tentativa de homicídio com pena reduzida de 1/3 a 2/3, pois o resultado não ocorreu.",
+   "responde por homicídio consumado, pois iniciou a execução.",
+   "não responde por crime algum, em nenhuma hipótese.",
+   "responde por tentativa de homicídio, sem redução de pena."
+  ],
+  "e": "Mário iniciou a execução e, por vontade própria, impediu o resultado: é DESISTÊNCIA VOLUNTÁRIA (art. 15 do CP). Ele responde só pelos atos já praticados, se forem crime; aqui, não houve lesão.\nO arrependimento eficaz seria agir depois de a vítima ingerir o veneno, salvando-a. A tentativa exige que o resultado não ocorra por circunstâncias ALHEIAS à vontade do agente."
+ },
+ {
+  "s": "Direito Penal",
+  "t": "Lei penal no tempo",
+  "q": "Uma lei nova passa a considerar crime uma conduta que antes era atípica. Quanto aos fatos praticados ANTES da vigência dessa lei, é correto afirmar que:",
+  "a": [
+   "não podem ser punidos, pois a lei penal não retroage para prejudicar o réu.",
+   "podem ser punidos normalmente, desde que ainda não estejam prescritos na data da nova lei.",
+   "podem ser punidos com redução de pena.",
+   "serão punidos se o agente for reincidente.",
+   "podem ser punidos se a lei nova for de natureza processual."
+  ],
+  "e": "Pelo princípio da ANTERIORIDADE (art. 5º, XXXIX, da CF e art. 1º do CP), não há crime sem lei ANTERIOR que o defina. A lei penal só retroage para BENEFICIAR o réu (art. 5º, XL).\nUma lei que cria um crime novo (novatio legis incriminadora) só alcança os fatos posteriores à sua vigência."
+ },
+ {
+  "s": "Direito Processual Penal",
+  "t": "Inquérito policial",
+  "q": "Sobre o inquérito policial, de acordo com o Código de Processo Penal, assinale a afirmativa correta.",
+  "a": [
+   "A autoridade policial não poderá mandar arquivar os autos de inquérito.",
+   "O inquérito é indispensável para o oferecimento da denúncia.",
+   "O inquérito deve terminar em 30 dias, se o indiciado estiver preso.",
+   "O indiciado pode exigir que sejam realizadas todas as diligências que requerer.",
+   "O sigilo do inquérito alcança o advogado do investigado em relação às provas já documentadas."
+  ],
+  "e": "O art. 17 do CPP proíbe o delegado de arquivar o inquérito.\nO inquérito é DISPENSÁVEL se houver outros elementos (art. 39, §5º). Com o indiciado preso, o prazo é de 10 DIAS (art. 10). As diligências requeridas podem ser indeferidas (art. 14). A Súmula Vinculante 14 garante ao advogado acesso às provas JÁ DOCUMENTADAS."
+ },
+ {
+  "s": "Direito Processual Penal",
+  "t": "Prisão em flagrante",
+  "q": "Considera-se em flagrante delito, nos termos do art. 302 do CPP, quem:",
+  "a": [
+   "é perseguido, logo após, em situação que faça presumir ser autor da infração.",
+   "é encontrado dois dias depois do crime, em casa, com objetos relacionados à infração penal.",
+   "é apontado por testemunha como autor de crime ocorrido na semana anterior.",
+   "se apresenta espontaneamente à autoridade após o crime.",
+   "é identificado por imagens de câmera após o encerramento da perseguição."
+  ],
+  "e": "O art. 302 lista quatro situações:\n• está cometendo a infração;\n• acaba de cometê-la;\n• é PERSEGUIDO LOGO APÓS em situação que faça presumir a autoria (flagrante impróprio);\n• é ENCONTRADO LOGO DEPOIS com instrumentos, armas ou objetos que façam presumir a autoria (flagrante presumido).\nDois dias depois não é \"logo depois\". A apresentação espontânea não gera flagrante."
+ },
+ {
+  "s": "Direito Processual Penal",
+  "t": "Ação penal",
+  "q": "Nos crimes de ação penal pública condicionada à representação, de acordo com o CPP, a representação:",
+  "a": [
+   "é irretratável depois de oferecida a denúncia.",
+   "pode ser retratada a qualquer tempo, inclusive após a sentença.",
+   "deve ser feita no prazo de 30 dias, contado do fato.",
+   "só pode ser oferecida perante o juiz.",
+   "dispensa qualquer formalidade, inclusive a identificação do ofendido."
+  ],
+  "e": "O art. 25 do CPP diz que a representação é irretratável DEPOIS DE OFERECIDA A DENÚNCIA.\nO prazo decadencial é de 6 MESES, contado do dia em que o ofendido soube quem é o autor (art. 38). A representação pode ser feita ao juiz, ao MP ou à autoridade policial (art. 39). Na Lei Maria da Penha, a renúncia só vale em audiência perante o juiz (art. 16)."
+ },
+ {
+  "s": "Direito Processual Penal",
+  "t": "Provas – exame de corpo de delito",
+  "q": "Quando a infração deixar vestígios, o exame de corpo de delito, segundo o CPP:",
+  "a": [
+   "será indispensável, não podendo supri-lo a confissão do acusado.",
+   "poderá ser substituído pela confissão, se feita perante o juiz.",
+   "será dispensável se houver testemunhas presenciais, em qualquer caso.",
+   "só poderá ser realizado na fase judicial.",
+   "dependerá sempre de requerimento do Ministério Público."
+  ],
+  "e": "O art. 158 do CPP exige o exame de corpo de delito, direto ou indireto, quando a infração deixa vestígios. A CONFISSÃO NÃO O SUPRE.\nSó quando os vestígios DESAPARECEM a prova testemunhal pode suprir a falta (art. 167). O exame pode ser determinado já na fase do inquérito (art. 6º, VII)."
+ },
+ {
+  "s": "Direito Processual Penal",
+  "t": "Prisão preventiva",
+  "q": "Sobre a prisão preventiva, de acordo com o CPP após a Lei nº 13.964/2019, é correto afirmar que:",
+  "a": [
+   "não pode ser decretada de ofício pelo juiz.",
+   "pode ser decretada de ofício pelo juiz em qualquer fase.",
+   "pode ser decretada pelo delegado de polícia em caso de urgência.",
+   "tem prazo máximo fixo de 81 dias.",
+   "dispensa fundamentação quando o crime for hediondo."
+  ],
+  "e": "Depois do Pacote Anticrime, o art. 311 do CPP prevê a preventiva a requerimento do MP, do querelante ou do assistente, ou por representação da autoridade policial. Ela NÃO pode ser decretada de ofício.\nToda decisão de prisão deve ser fundamentada (art. 315). A cada 90 dias, o juiz deve revisar a necessidade da prisão (art. 316, parágrafo único)."
+ },
+ {
+  "s": "Legislação Extravagante",
+  "t": "Lei Maria da Penha",
+  "q": "De acordo com a Lei nº 11.340/2006 (Lei Maria da Penha), é correto afirmar:",
+  "a": [
+   "Aos crimes praticados com violência doméstica e familiar contra a mulher não se aplica a Lei nº 9.099/1995.",
+   "É cabível a aplicação isolada de pena de cesta básica ou de pagamento de multa nos casos de violência doméstica.",
+   "A lei protege apenas mulheres casadas com o agressor.",
+   "As medidas protetivas dependem da existência de inquérito policial instaurado.",
+   "A violência patrimonial não é forma de violência doméstica prevista na lei."
+  ],
+  "e": "O art. 41 afasta a Lei 9.099/95, sem transação penal nem suspensão condicional do processo (Súmula 536 do STJ). O art. 17 veda pena de cesta básica ou de pagamento isolado de multa.\nA lei protege a mulher em qualquer relação íntima de afeto, independentemente de coabitação. As medidas protetivas independem de inquérito (art. 19, §5º). A violência patrimonial está no art. 7º, IV."
+ },
+ {
+  "s": "Legislação Extravagante",
+  "t": "Abuso de autoridade",
+  "q": "De acordo com a Lei nº 13.869/2019 (Lei de Abuso de Autoridade), as condutas descritas na lei só constituem crime quando praticadas pelo agente com finalidade específica. Assinale a opção que NÃO é uma dessas finalidades.",
+  "a": [
+   "Cumprir estritamente a determinação legal.",
+   "Prejudicar outrem.",
+   "Beneficiar a si mesmo ou a terceiro.",
+   "Agir por mero capricho.",
+   "Agir por satisfação pessoal."
+  ],
+  "e": "O art. 1º, §1º, exige dolo específico: prejudicar outrem, beneficiar a si ou a terceiro, ou agir por mero capricho ou satisfação pessoal.\nO §2º diz que a divergência na interpretação da lei ou na avaliação de fatos e provas NÃO configura, por si só, abuso. Cumprir a lei, obviamente, também não."
+ },
+ {
+  "s": "Legislação Extravagante",
+  "t": "Estatuto do Desarmamento",
+  "q": "Segundo a Lei nº 10.826/2003, portar arma de fogo de uso permitido sem autorização e em desacordo com determinação legal configura o crime de:",
+  "a": [
+   "porte ilegal de arma de fogo de uso permitido (art. 14).",
+   "posse irregular de arma de fogo de uso permitido (art. 12).",
+   "omissão de cautela (art. 13).",
+   "disparo de arma de fogo (art. 15).",
+   "comércio ilegal de arma de fogo (art. 17)."
+  ],
+  "e": "POSSE é ter a arma DENTRO da residência ou do local de trabalho, como titular ou responsável (art. 12). PORTE é levá-la FORA desses lugares (art. 14).\nOmissão de cautela é deixar menor de 18 ou pessoa com deficiência mental se apoderar da arma. Disparo é atirar em lugar habitado ou via pública."
+ },
+ {
+  "s": "Legislação Extravagante",
+  "t": "Organização criminosa",
+  "q": "Segundo a Lei nº 12.850/2013, considera-se organização criminosa a associação de:",
+  "a": [
+   "4 ou mais pessoas, estruturalmente ordenada, com divisão de tarefas, visando vantagem por infrações com pena máxima superior a 4 anos ou transnacionais.",
+   "3 ou mais pessoas, associadas de forma estável e permanente para o fim específico de cometer crimes, independentemente da pena cominada.",
+   "2 ou mais pessoas, para a prática reiterada de tráfico de drogas.",
+   "3 ou mais pessoas armadas, para cometer crimes hediondos.",
+   "4 ou mais pessoas, sem estrutura definida, para cometer contravenções penais."
+  ],
+  "e": "Organização criminosa (art. 1º, §1º): 4 OU MAIS pessoas, estruturalmente ordenadas, com divisão de tarefas, mesmo informal, buscando vantagem por infrações com pena máxima SUPERIOR A 4 ANOS ou de caráter transnacional.\nNão confunda: a associação criminosa do CP (art. 288) exige 3 ou mais pessoas, e a associação para o tráfico (art. 35 da Lei 11.343) exige 2 ou mais."
+ },
+ {
+  "s": "Direitos Humanos",
+  "t": "Sistema interamericano",
+  "q": "No Sistema Interamericano de Direitos Humanos, a Corte Interamericana de Direitos Humanos:",
+  "a": [
+   "só pode ser acionada pelos Estados-partes e pela Comissão Interamericana.",
+   "pode receber petições diretamente de qualquer pessoa, grupo de pessoas ou organização não governamental.",
+   "tem sede em Genebra e integra a estrutura da ONU.",
+   "emite apenas recomendações, sem caráter vinculante.",
+   "é composta por quinze juízes eleitos pela Assembleia Geral da ONU."
+  ],
+  "e": "Pela Convenção Americana (art. 61), só os Estados-partes e a COMISSÃO podem submeter casos à Corte. Indivíduos e ONGs peticionam à Comissão (art. 44).\nA Corte fica em San José, na Costa Rica, tem 7 juízes e suas sentenças são obrigatórias para os Estados que reconheceram sua jurisdição, como o Brasil."
+ },
+ {
+  "s": "Direitos Humanos",
+  "t": "Características dos direitos humanos",
+  "q": "A característica dos direitos humanos segundo a qual eles não se perdem pelo decurso do tempo, ainda que não exercidos, é a:",
+  "a": [
+   "imprescritibilidade.",
+   "inalienabilidade.",
+   "irrenunciabilidade.",
+   "universalidade.",
+   "historicidade."
+  ],
+  "e": "• IMPRESCRITIBILIDADE: os direitos não se perdem com o tempo.\n• Inalienabilidade: não podem ser vendidos ou transferidos.\n• Irrenunciabilidade: o titular não pode abrir mão deles.\n• Universalidade: valem para todas as pessoas.\n• Historicidade: foram conquistados ao longo da história."
+ },
+ {
+  "s": "Direitos Humanos",
+  "t": "Tratados de direitos humanos",
+  "q": "Segundo a Constituição Federal e o entendimento do STF, um tratado internacional de direitos humanos aprovado pelo Congresso Nacional pelo rito ordinário, sem observar o procedimento do art. 5º, §3º, possui status:",
+  "a": [
+   "supralegal.",
+   "de emenda constitucional.",
+   "de lei complementar.",
+   "de lei ordinária, como qualquer tratado.",
+   "de norma constitucional originária."
+  ],
+  "e": "Para o STF (RE 466.343), tratados de direitos humanos aprovados FORA do rito especial têm status SUPRALEGAL: ficam acima das leis e abaixo da Constituição. Foi assim que o Pacto de São José afastou a prisão do depositário infiel.\nSó os aprovados em 2 turnos, por 3/5 em cada Casa, equivalem a emendas constitucionais (§3º)."
+ },
+ {
+  "s": "Direitos Humanos",
+  "t": "Uso da força",
+  "q": "Os Princípios Básicos sobre o Uso da Força e de Armas de Fogo pelos Funcionários Responsáveis pela Aplicação da Lei (ONU, 1990) estabelecem que o uso de arma de fogo:",
+  "a": [
+   "é medida extrema, para proteger a vida diante de ameaça iminente de morte ou ferimento grave, quando meios menos lesivos forem insuficientes.",
+   "é permitido sempre que o suspeito tentar fugir da abordagem, independentemente do perigo concreto que ele represente para os policiais ou terceiros.",
+   "deve ser a primeira opção em abordagens a suspeitos de crimes graves.",
+   "dispensa qualquer advertência prévia, em todas as situações.",
+   "é autorizado para dispersar qualquer reunião ilegal, mesmo pacífica."
+  ],
+  "e": "O uso letal intencional de arma de fogo só é aceito quando estritamente inevitável para proteger a VIDA (própria ou de terceiros), diante de ameaça iminente de morte ou ferimento grave, e quando meios menos extremos forem insuficientes. Valem os princípios da legalidade, necessidade e proporcionalidade.\nSempre que possível, deve haver advertência clara. Fuga, por si só, não justifica o disparo."
+ },
+ {
+  "s": "Medicina Legal",
+  "t": "Traumatologia",
+  "q": "As lesões produzidas por instrumentos como faca, que possuem ponta e gume e atuam por perfuração e corte, são classificadas como:",
+  "a": [
+   "perfuroincisas.",
+   "perfurocontusas.",
+   "cortocontusas.",
+   "incisas.",
+   "contusas."
+  ],
+  "e": "Os instrumentos são classificados pelo modo de ação:\n• ponta: perfurante (agulha);\n• gume: cortante (bisturi, que produz lesão incisa);\n• ponta e gume: PERFUROCORTANTE (faca, punhal), que produz lesão PERFUROINCISA;\n• superfície: contundente;\n• ponta + contusão: perfurocontundente (projétil);\n• gume + peso: cortocontundente (facão, machado)."
+ },
+ {
+  "s": "Medicina Legal",
+  "t": "Tanatologia",
+  "q": "A rigidez cadavérica, fenômeno cadavérico consecutivo, costuma iniciar-se:",
+  "a": [
+   "pela musculatura da face e mandíbula, progredindo em sentido craniocaudal.",
+   "pelos membros inferiores, progredindo lentamente em direção ao tronco e, por último, à cabeça.",
+   "imediatamente no momento da morte, em todo o corpo ao mesmo tempo.",
+   "somente após a instalação completa da putrefação.",
+   "pelos músculos do abdome, sem padrão de progressão."
+  ],
+  "e": "Pela lei de Nysten, a rigidez começa na face e na mandíbula (em torno de 1 a 2 horas). Desce para o pescoço, o tronco e os membros superiores e, por fim, chega aos inferiores (sentido CRANIOCAUDAL).\nGeneraliza-se entre 6 e 8 horas e se desfaz, na mesma ordem, a partir de cerca de 24 a 36 horas, com o início da putrefação."
+ },
+ {
+  "s": "Medicina Legal",
+  "t": "Asfixiologia",
+  "q": "Na esganadura, a constrição do pescoço é produzida:",
+  "a": [
+   "pelas mãos do agressor.",
+   "por um laço acionado pelo peso do próprio corpo da vítima.",
+   "por um laço acionado por força de terceiro.",
+   "pela obstrução dos orifícios respiratórios.",
+   "pela compressão do tórax."
+  ],
+  "e": "Constrição do pescoço:\n• ESGANADURA: com as MÃOS (sempre homicida);\n• ENFORCAMENTO: laço + peso do próprio corpo;\n• ESTRANGULAMENTO: laço + força ativa externa.\nA obstrução de boca e nariz é sufocação DIRETA, e a compressão do tórax é sufocação INDIRETA."
+ },
+ {
+  "s": "Medicina Legal",
+  "t": "Sexologia forense",
+  "q": "Em perícias de crimes sexuais, a ausência de vestígios físicos no exame:",
+  "a": [
+   "não exclui a ocorrência do crime, que pode ser provado por outros meios.",
+   "comprova que o crime não ocorreu, devendo o inquérito ser arquivado de imediato pela autoridade.",
+   "impede a instauração do inquérito policial.",
+   "torna obrigatória a absolvição do investigado.",
+   "torna a palavra da vítima juridicamente irrelevante."
+  ],
+  "e": "Muitos crimes sexuais não deixam vestígios físicos, como atos libidinosos diversos, a demora no exame ou a ausência de lesão. A jurisprudência reconhece especial valor à palavra da vítima nesses crimes, quando coerente e apoiada em outros elementos.\nO laudo negativo é um dado a ser avaliado, não prova de inexistência do fato."
+ },
+ {
+  "s": "Medicina Legal",
+  "t": "Documentos médico-legais",
+  "q": "O documento médico-legal elaborado pelo próprio perito após o exame, contendo descrição, discussão e conclusões, é denominado:",
+  "a": [
+   "relatório médico-legal (laudo).",
+   "atestado médico.",
+   "notificação compulsória.",
+   "parecer médico-legal.",
+   "depoimento oral do perito."
+  ],
+  "e": "• Relatório médico-legal: quando o próprio perito o redige, chama-se LAUDO (se ditado a um escrivão, chama-se auto). Tem preâmbulo, quesitos, histórico, descrição, discussão, conclusão e respostas aos quesitos.\n• Atestado: afirmação simples de um fato médico.\n• Parecer: análise feita por especialista sobre um caso já periciado, sem novo exame."
+ },
+ {
+  "s": "Criminologia",
+  "t": "Objeto da criminologia",
+  "q": "Segundo a criminologia moderna, os objetos de estudo da ciência criminológica são:",
+  "a": [
+   "o delito, o delinquente, a vítima e o controle social.",
+   "apenas o criminoso, suas características físicas e as causas biológicas do comportamento.",
+   "apenas a norma penal e a dogmática jurídica.",
+   "o processo penal e as nulidades processuais.",
+   "a pena e sua execução, exclusivamente."
+  ],
+  "e": "A criminologia moderna, empírica e interdisciplinar, estuda quatro objetos: o DELITO, o DELINQUENTE, a VÍTIMA e o CONTROLE SOCIAL do comportamento desviado.\nEstudar só o criminoso e seus traços físicos era a visão positivista do século XIX (Lombroso). A norma penal é objeto da dogmática."
+ },
+ {
+  "s": "Criminologia",
+  "t": "Teorias sociológicas",
+  "q": "A teoria criminológica segundo a qual o comportamento criminoso é APRENDIDO na interação com outras pessoas, em grupos íntimos, foi desenvolvida por Edwin Sutherland e denomina-se:",
+  "a": [
+   "associação diferencial.",
+   "anomia.",
+   "labelling approach (etiquetamento).",
+   "subcultura delinquente.",
+   "janelas quebradas."
+  ],
+  "e": "Para Sutherland (associação diferencial), o crime se aprende como qualquer comportamento: técnicas, motivos e justificativas vêm do convívio com quem valoriza a violação da lei. Ele também cunhou a expressão \"crime de colarinho branco\".\nAnomia é de Durkheim e Merton, o etiquetamento é a reação social que rotula, a subcultura é de Albert Cohen, e as janelas quebradas são de Wilson e Kelling."
+ },
+ {
+  "s": "Criminologia",
+  "t": "Vitimologia",
+  "q": "Na vitimologia, a vitimização SECUNDÁRIA é aquela:",
+  "a": [
+   "causada pelas instâncias formais de controle, como o atendimento inadequado na delegacia ou no processo.",
+   "produzida diretamente pelo autor do crime no momento do delito, com dano físico, psicológico ou patrimonial.",
+   "decorrente do abandono da vítima pela família e pela comunidade.",
+   "provocada pela própria vítima, que contribuiu para o crime.",
+   "resultante da reincidência criminal do autor."
+  ],
+  "e": "• PRIMÁRIA: o dano causado pelo crime em si.\n• SECUNDÁRIA (sobrevitimização): o sofrimento causado pelo SISTEMA, como perguntas repetidas, descaso ou culpabilização da vítima na delegacia e no processo.\n• TERCIÁRIA: o abandono ou o estigma por parte da família e da comunidade.\nPor isso a Lei Maria da Penha exige evitar a revitimização na oitiva."
+ },
+ {
+  "s": "Criminologia",
+  "t": "Prevenção do delito",
+  "q": "Programas de policiamento intensificado em áreas com alta incidência de crimes, de acordo com a classificação dos modelos de prevenção, correspondem à prevenção:",
+  "a": [
+   "secundária.",
+   "primária.",
+   "terciária.",
+   "quaternária.",
+   "geral negativa."
+  ],
+  "e": "• PRIMÁRIA: atua nas causas, para toda a população (educação, saúde, emprego).\n• SECUNDÁRIA: atua em grupos ou LOCAIS de risco, onde o crime se manifesta. O policiamento é exemplo típico.\n• TERCIÁRIA: atua sobre o condenado, para evitar a reincidência."
+ },
+ {
+  "s": "Criminologia",
+  "t": "Cifras da criminalidade",
+  "q": "A expressão \"cifra negra\" da criminalidade designa:",
+  "a": [
+   "os crimes que não chegam ao conhecimento das instâncias formais de controle e ficam fora das estatísticas.",
+   "os crimes cometidos por pessoas de alto poder econômico e político, que raramente são investigados e punidos.",
+   "os crimes ambientais não punidos.",
+   "os crimes praticados por agentes públicos contra cidadãos.",
+   "os crimes registrados que foram solucionados pela polícia."
+  ],
+  "e": "A cifra NEGRA (ou oculta) é a diferença entre a criminalidade real e a registrada: são os crimes que nunca chegam à polícia.\nAs demais alternativas descrevem outras cifras: dourada (colarinho branco), verde (ambientais) e amarela (crimes de agentes públicos que a vítima não denuncia por medo)."
+ }
+]

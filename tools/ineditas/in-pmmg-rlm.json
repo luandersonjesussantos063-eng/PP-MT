@@ -1,0 +1,182 @@
+[
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Escala",
+  "q": "Em um mapa de escala 1:250.000, a distância entre dois postos policiais é de 8 cm. A distância real entre os postos, em quilômetros, é:",
+  "a": [
+   "20 km.",
+   "2 km.",
+   "200 km.",
+   "32 km."
+  ],
+  "e": "Cada 1 cm do mapa vale 250.000 cm reais = 2,5 km. Então 8 × 2,5 = 20 km.\nDica: para passar de centímetros para quilômetros, divida por 100.000."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Regra de três composta",
+  "q": "Seis viaturas, rodando 5 horas por dia, consomem 900 litros de combustível em 3 dias. Mantido o mesmo consumo por hora, quantos litros consumirão 4 viaturas rodando 6 horas por dia durante 5 dias?",
+  "a": [
+   "1.200 litros.",
+   "1.000 litros.",
+   "1.350 litros.",
+   "960 litros."
+  ],
+  "e": "Calcule o consumo por viatura-hora: 900 ÷ (6 × 5 × 3) = 900 ÷ 90 = 10 litros.\nNova situação: 4 × 6 × 5 = 120 viatura-horas, e 120 × 10 = 1.200 litros."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Porcentagem sucessiva",
+  "q": "O número de furtos em um bairro caiu 20% em um ano e, no ano seguinte, subiu 20%. Em relação ao valor inicial, o número final de furtos:",
+  "a": [
+   "Diminuiu 4%.",
+   "Voltou ao mesmo valor inicial.",
+   "Aumentou 4%.",
+   "Diminuiu 2%."
+  ],
+  "e": "Variações sucessivas se multiplicam: 0,80 × 1,20 = 0,96. O valor final é 96% do inicial, ou seja, caiu 4%.\nO erro comum é achar que −20% e +20% se anulam. O aumento de 20% incide sobre uma base já menor."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Lógica proposicional – negação",
+  "q": "A negação lógica da proposição \"Todo policial do pelotão fez o curso de tiro\" é:",
+  "a": [
+   "Algum policial do pelotão não fez o curso de tiro.",
+   "Nenhum policial do pelotão fez o curso de tiro oferecido pela companhia.",
+   "Todo policial do pelotão não fez o curso de tiro.",
+   "Algum policial do pelotão fez o curso de tiro."
+  ],
+  "e": "A negação de \"TODO A é B\" é \"ALGUM A NÃO é B\": basta um contraexemplo para a frase deixar de ser verdadeira.\n\"Nenhum\" é o contrário extremo, não a negação. Para negar \"todos fizeram\", basta que um não tenha feito."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Condicional – equivalência",
+  "q": "Considere verdadeira a proposição: \"Se o soldado está de serviço, então ele está fardado\". Uma proposição logicamente EQUIVALENTE a ela é:",
+  "a": [
+   "Se o soldado não está fardado, então ele não está de serviço.",
+   "Se o soldado está fardado, então ele está de serviço.",
+   "Se o soldado não está de serviço, então ele certamente não está fardado.",
+   "O soldado está de serviço e não está fardado."
+  ],
+  "e": "\"Se P, então Q\" equivale à CONTRAPOSITIVA \"Se não Q, então não P\".\nInverter (Q → P) ou só negar os dois termos (¬P → ¬Q) NÃO gera equivalência. \"P e não Q\" é justamente a NEGAÇÃO do condicional."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Conjuntos",
+  "q": "Em uma companhia com 60 policiais, 35 têm habilitação para motocicleta, 28 para viatura de quatro rodas e 10 não têm nenhuma das duas habilitações. Quantos policiais têm as duas habilitações?",
+  "a": [
+   "13",
+   "15",
+   "10",
+   "23"
+  ],
+  "e": "Têm pelo menos uma habilitação: 60 − 10 = 50.\nPela união: 50 = 35 + 28 − x, logo x = 63 − 50 = 13."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Média aritmética",
+  "q": "Um soldado obteve as notas 6, 8 e 7 nas três primeiras provas do curso. Para que a média aritmética das quatro provas seja 7,5, a nota na quarta prova deve ser:",
+  "a": [
+   "9",
+   "8",
+   "10",
+   "8,5"
+  ],
+  "e": "Média 7,5 em 4 provas exige soma 7,5 × 4 = 30.\nAs três primeiras somam 21, então falta 30 − 21 = 9."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Mediana e moda",
+  "q": "Os tempos de resposta (em minutos) de uma guarnição em sete ocorrências foram: 12, 8, 15, 8, 10, 20, 9. A mediana e a moda desse conjunto são, respectivamente:",
+  "a": [
+   "10 e 8.",
+   "12 e 8.",
+   "10 e 9.",
+   "11,7 e 8."
+  ],
+  "e": "Ordenando: 8, 8, 9, 10, 12, 15, 20.\n• Com 7 valores, a mediana é o 4º: 10.\n• A moda é o valor mais frequente: 8.\nA média seria 82 ÷ 7 ≈ 11,7, um distrator comum."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Análise combinatória",
+  "q": "De um pelotão com 8 soldados, o comandante precisa escolher 3 para compor uma patrulha, sem distinção de função entre eles. O número de patrulhas diferentes que podem ser formadas é:",
+  "a": [
+   "56",
+   "336",
+   "24",
+   "512"
+  ],
+  "e": "Como não há distinção de função, a ordem NÃO importa: é COMBINAÇÃO. C(8,3) = (8 × 7 × 6) ÷ (3 × 2 × 1) = 336 ÷ 6 = 56.\n336 seria o arranjo, válido se cada escolhido tivesse uma função diferente (motorista, comandante, patrulheiro)."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Probabilidade",
+  "q": "Uma urna contém 5 fichas azuis, 3 vermelhas e 2 brancas. Retirando-se uma ficha ao acaso, a probabilidade de ela NÃO ser vermelha é:",
+  "a": [
+   "70%",
+   "30%",
+   "50%",
+   "20%"
+  ],
+  "e": "Total de fichas: 10. Não vermelhas: 5 + 2 = 7. P = 7/10 = 70%.\nOutro caminho é pelo complemento: 1 − P(vermelha) = 1 − 3/10."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Progressão aritmética",
+  "q": "Um recruta faz 20 flexões no primeiro dia de treino e acrescenta 3 flexões a cada dia. No 15º dia, ele fará:",
+  "a": [
+   "62 flexões.",
+   "65 flexões.",
+   "59 flexões.",
+   "45 flexões."
+  ],
+  "e": "É uma PA com a₁ = 20 e razão 3. aₙ = a₁ + (n − 1) · r, então a₁₅ = 20 + 14 × 3 = 62.\nCuidado: do 1º ao 15º dia há 14 acréscimos, não 15."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Juros simples",
+  "q": "Um capital de R$ 2.000,00 foi aplicado a juros simples de 1,5% ao mês durante 10 meses. O montante ao final do período é:",
+  "a": [
+   "R$ 2.300,00",
+   "R$ 2.030,00",
+   "R$ 2.150,00",
+   "R$ 3.000,00"
+  ],
+  "e": "Juros simples: J = C · i · t = 2.000 × 0,015 × 10 = 300. Montante: M = C + J = 2.300.\nNos juros simples, os juros de cada mês incidem sempre sobre o capital inicial."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Área de figuras planas",
+  "q": "Um terreno retangular destinado a uma nova base comunitária mede 24 m por 15 m. Será construída uma sala quadrada de 9 m de lado, e o restante será gramado. A área gramada será de:",
+  "a": [
+   "279 m²",
+   "360 m²",
+   "81 m²",
+   "297 m²"
+  ],
+  "e": "Área do terreno: 24 × 15 = 360 m². Área da sala: 9 × 9 = 81 m². Área gramada: 360 − 81 = 279 m²."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Sequências lógicas",
+  "q": "Observe a sequência: 3, 7, 15, 31, 63, ... O próximo termo é:",
+  "a": [
+   "127",
+   "126",
+   "95",
+   "125"
+  ],
+  "e": "Cada termo é o dobro do anterior mais 1: 3 → 7 → 15 → 31 → 63 → 127.\nAtalho: os termos são 2ⁿ − 1 (4−1, 8−1, 16−1...), então o próximo é 128 − 1 = 127."
+ },
+ {
+  "s": "Raciocínio Lógico-Matemático",
+  "t": "Razão e proporção",
+  "q": "Em uma operação, a razão entre o número de policiais militares e o de policiais civis é de 5 para 3. Se há 40 policiais no total, o número de policiais militares é:",
+  "a": [
+   "25",
+   "15",
+   "24",
+   "30"
+  ],
+  "e": "A razão 5:3 divide o total em 5 + 3 = 8 partes. Cada parte vale 40 ÷ 8 = 5 policiais.\nPoliciais militares: 5 partes × 5 = 25. Civis: 15."
+ }
+]

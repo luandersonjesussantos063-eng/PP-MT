@@ -1,0 +1,62 @@
+[
+ {
+  "s": "Inglês",
+  "t": "Interpretação de texto",
+  "q": "Read the text.\n\"Community policing is a philosophy in which officers work closely with residents to identify and solve local problems. Instead of only responding to calls, officers attend neighborhood meetings, walk the streets and build trust. Studies suggest that when people trust the police, they are more likely to report crimes and share information.\"\nDe acordo com o texto, é CORRETO afirmar:",
+  "a": [
+   "A confiança da população aumenta a chance de que crimes sejam comunicados à polícia.",
+   "O policiamento comunitário consiste apenas em responder rapidamente às chamadas de emergência da população.",
+   "Os policiais devem evitar reuniões de bairro para manter a neutralidade.",
+   "Os estudos citados mostram que a confiança na polícia reduz o número de policiais."
+  ],
+  "e": "A última frase diz que, quando as pessoas confiam na polícia, elas \"are more likely to REPORT crimes and share information\": é mais provável que comuniquem crimes.\nO texto diz \"INSTEAD OF ONLY responding to calls\" (em vez de APENAS responder chamadas). Os policiais FREQUENTAM reuniões (\"attend neighborhood meetings\"), o contrário do que diz outra alternativa."
+ },
+ {
+  "s": "Inglês",
+  "t": "Vocabulário em contexto",
+  "q": "No trecho \"officers attend neighborhood meetings\", a palavra \"attend\" significa:",
+  "a": [
+   "Comparecer a, frequentar.",
+   "Atender ao telefone.",
+   "Esperar por alguém.",
+   "Prestar atenção a algo."
+  ],
+  "e": "\"Attend\" é falso cognato: significa COMPARECER a ou frequentar (to attend a meeting, a class). \"Atender\" uma ligação é \"to answer\", esperar é \"to wait\" e prestar atenção é \"to pay attention\".\nOutros falsos cognatos que caem: \"pretend\" (fingir), \"actually\" (na verdade), \"push\" (empurrar)."
+ },
+ {
+  "s": "Inglês",
+  "t": "Gramática – tempos verbais",
+  "q": "Na frase \"The suspect was arrested last night\", o verbo está:",
+  "a": [
+   "Na voz passiva, no passado simples.",
+   "Na voz ativa, no presente contínuo, indicando uma ação ainda em andamento.",
+   "Na voz passiva, no futuro simples.",
+   "Na voz ativa, no presente perfeito."
+  ],
+  "e": "\"Was arrested\" = verbo TO BE no passado (was) + particípio (arrested): é VOZ PASSIVA no passado simples (\"O suspeito FOI PRESO\").\n\"Last night\" (ontem à noite) confirma o passado."
+ },
+ {
+  "s": "Inglês",
+  "t": "Conectivos",
+  "q": "Na frase \"The patrol arrived quickly; however, the suspect had already escaped\", o conectivo \"however\" expressa ideia de:",
+  "a": [
+   "Contraste.",
+   "Adição.",
+   "Causa.",
+   "Conclusão."
+  ],
+  "e": "\"However\" = porém, no entanto. Ele introduz um CONTRASTE: a patrulha chegou rápido, mas o suspeito já tinha fugido.\nOutros conectivos: adição (moreover, also), causa (because, since), conclusão (therefore, thus)."
+ },
+ {
+  "s": "Inglês",
+  "t": "Modal verbs",
+  "q": "Na placa \"Visitors must show an ID at the gate\", o verbo modal \"must\" indica:",
+  "a": [
+   "Obrigação.",
+   "Possibilidade remota.",
+   "Permissão opcional.",
+   "Sugestão educada."
+  ],
+  "e": "\"Must\" indica OBRIGAÇÃO ou necessidade forte: os visitantes DEVEM apresentar documento.\n\"Might\" indica possibilidade remota, \"may\" ou \"can\" permissão, e \"should\" conselho ou sugestão."
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "s": "Português",
+  "t": "Interpretação de texto",
+  "q": "Leia o texto a seguir.\n\"A ronda escolar não começa no portão da escola. Começa na conversa com a merendeira que percebe o aluno faminto, no aceno do porteiro que conhece cada família, no pai que finalmente confia em contar o que viu na esquina. O policial que entende isso deixa de ser visita e passa a ser vizinho.\"\nDe acordo com o texto, é CORRETO afirmar que:",
+  "a": [
+   "A eficácia da ronda escolar depende da relação de confiança construída com a comunidade.",
+   "A ronda escolar deve restringir-se ao portão da escola, onde ocorre a maioria dos problemas.",
+   "O policial deve evitar conversas com funcionários da escola para manter a imparcialidade.",
+   "O texto critica os pais que não colaboram com a segurança das escolas."
+  ],
+  "e": "O texto mostra que a ronda começa nas relações: com a merendeira, o porteiro e o pai que \"finalmente confia\". O policial que entende isso \"passa a ser vizinho\", ou seja, ganha a confiança da comunidade.\nAs outras alternativas contrariam o texto (a ronda NÃO começa no portão) ou acrescentam ideias que ele não traz."
+ },
+ {
+  "s": "Português",
+  "t": "Interpretação – sentido de expressão",
+  "q": "No trecho \"O policial que entende isso deixa de ser visita e passa a ser vizinho\", a oposição entre \"visita\" e \"vizinho\" sugere a passagem de uma relação:",
+  "a": [
+   "Eventual e distante para uma relação permanente e próxima.",
+   "Hierárquica e formal para uma relação de subordinação.",
+   "Afetuosa e próxima para uma relação estritamente profissional.",
+   "Permanente e íntima para uma relação passageira."
+  ],
+  "e": "A visita aparece de vez em quando e não pertence ao lugar. O vizinho está sempre perto e faz parte da comunidade. A oposição é entre o EVENTUAL e DISTANTE e o PERMANENTE e PRÓXIMO.\nAs demais alternativas invertem a direção da mudança ou introduzem ideias que o texto não sugere."
+ },
+ {
+  "s": "Português",
+  "t": "Crase",
+  "q": "Assinale a alternativa em que o acento indicativo de crase está CORRETAMENTE empregado:",
+  "a": [
+   "O sargento referiu-se à ocorrência da madrugada.",
+   "O soldado começou à redigir o boletim de ocorrência.",
+   "A viatura ficou parada frente à frente com o caminhão.",
+   "Entregamos o relatório à Vossa Senhoria."
+  ],
+  "e": "\"Referir-se A algo\" (preposição) + \"A ocorrência\" (artigo) = À.\nNão há crase antes de VERBO (\"começou a redigir\"), entre palavras repetidas (\"frente a frente\") nem antes de pronomes de tratamento como Vossa Senhoria."
+ },
+ {
+  "s": "Português",
+  "t": "Concordância verbal",
+  "q": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão:",
+  "a": [
+   "Fazia dois anos que o soldado servia naquela companhia.",
+   "Haviam muitos candidatos aguardando o início do teste físico naquela manhã.",
+   "Faziam meses que não chovia na região.",
+   "Existe, no quartel, várias normas de conduta."
+  ],
+  "e": "Os verbos FAZER (tempo decorrido) e HAVER (existir) são impessoais e ficam no singular: \"Fazia dois anos\", \"Havia muitos candidatos\", \"Fazia meses\".\nJá EXISTIR é pessoal e concorda com o sujeito: \"Existem várias normas\"."
+ },
+ {
+  "s": "Português",
+  "t": "Regência verbal",
+  "q": "Assinale a alternativa em que a regência do verbo está de acordo com a norma-padrão:",
+  "a": [
+   "O policial assistiu ao julgamento do caso.",
+   "O comandante preferiu mais a disciplina do que a força.",
+   "Os moradores obedeceram as orientações da guarnição.",
+   "O soldado chegou no quartel antes do horário."
+  ],
+  "e": "\"Assistir\" no sentido de ver ou presenciar é transitivo INDIRETO: \"assistiu AO julgamento\".\n\"Preferir\" pede \"algo A algo\", sem \"mais\" e sem \"do que\". \"Obedecer\" pede a preposição \"a\" (obedeceram ÀS orientações). Verbos de movimento pedem \"a\": chegou AO quartel."
+ },
+ {
+  "s": "Português",
+  "t": "Colocação pronominal",
+  "q": "Assinale a alternativa em que a colocação pronominal está de acordo com a norma-padrão:",
+  "a": [
+   "Ninguém nos informou sobre a mudança de escala.",
+   "Me informaram sobre a mudança de escala.",
+   "Não informaram-nos sobre a mudança de escala da companhia neste mês.",
+   "Quando informaram-me, já era tarde."
+  ],
+  "e": "Palavras atrativas puxam o pronome para antes do verbo (próclise). São exemplos as negações (não, ninguém, nunca) e as conjunções subordinativas (quando, se, que). Por isso: \"Ninguém NOS informou\", \"Não NOS informaram\", \"Quando ME informaram\".\nPela norma-padrão, não se inicia frase com pronome oblíquo: o certo é \"Informaram-me\"."
+ },
+ {
+  "s": "Português",
+  "t": "Pontuação",
+  "q": "Assinale a alternativa CORRETAMENTE pontuada:",
+  "a": [
+   "Soldado, apresente-se ao comandante da companhia.",
+   "O comandante da companhia, determinou a apresentação dos soldados.",
+   "Os soldados que chegaram atrasados, foram advertidos.",
+   "O relatório foi entregue ao sargento e, o tenente, assinou."
+  ],
+  "e": "O VOCATIVO (\"Soldado\") sempre se separa por vírgula.\nNas demais há o erro de separar o sujeito do verbo com vírgula: \"O comandante da companhia, determinou\", \"Os soldados que chegaram atrasados, foram\", \"o tenente, assinou\"."
+ },
+ {
+  "s": "Português",
+  "t": "Ortografia – porquês",
+  "q": "Assinale a alternativa em que o emprego do \"porquê\" está CORRETO:",
+  "a": [
+   "Ninguém entendeu o porquê da mudança no horário.",
+   "Porque a viatura não chegou ainda?",
+   "O motivo por que ele faltou, ninguém sabe porquê.",
+   "Ele faltou por quê estava doente."
+  ],
+  "e": "• \"o PORQUÊ\" (substantivo, com artigo) = o motivo.\n• \"POR QUE\" em perguntas no início da frase: \"Por que a viatura não chegou?\".\n• \"POR QUÊ\" no fim da frase: \"ninguém sabe por quê\".\n• \"PORQUE\" em respostas e explicações: \"faltou porque estava doente\"."
+ },
+ {
+  "s": "Português",
+  "t": "Acentuação gráfica",
+  "q": "Assinale a alternativa em que todas as palavras estão CORRETAMENTE acentuadas segundo o Acordo Ortográfico vigente:",
+  "a": [
+   "ideia, heroico, voo, para (verbo).",
+   "idéia, heróico, vôo, pára (verbo).",
+   "ideia, heróico, voo, pára (verbo).",
+   "idéia, heroico, vôo, para (verbo)."
+  ],
+  "e": "O Acordo Ortográfico eliminou:\n• o acento dos ditongos abertos ÉI e ÓI em paroxítonas (ideia, heroico);\n• o acento de \"oo\" (voo, enjoo);\n• o acento diferencial de \"para\" (verbo).\nAtenção: oxítonas como papéis e herói continuam acentuadas."
+ },
+ {
+  "s": "Português",
+  "t": "Classes de palavras",
+  "q": "Na frase \"Os policiais agiram rapidamente e evitaram um grave acidente\", as palavras destacadas \"rapidamente\" e \"grave\" são, respectivamente:",
+  "a": [
+   "Advérbio e adjetivo.",
+   "Adjetivo e advérbio.",
+   "Advérbio e substantivo.",
+   "Adjetivo e substantivo."
+  ],
+  "e": "\"Rapidamente\" modifica o verbo \"agiram\" (agiram de que modo?), por isso é ADVÉRBIO de modo.\n\"Grave\" caracteriza o substantivo \"acidente\", por isso é ADJETIVO."
+ },
+ {
+  "s": "Português",
+  "t": "Orações coordenadas",
+  "q": "No período \"O soldado estava cansado, mas terminou o patrulhamento\", a oração destacada \"mas terminou o patrulhamento\" é classificada como coordenada sindética:",
+  "a": [
+   "Adversativa.",
+   "Aditiva.",
+   "Conclusiva.",
+   "Explicativa."
+  ],
+  "e": "\"Mas\" introduz uma ideia que contraria o que se esperava. Ele estava cansado e, mesmo assim, terminou. É uma oração coordenada ADVERSATIVA.\nOutras adversativas: porém, contudo, todavia, entretanto, no entanto."
+ },
+ {
+  "s": "Português",
+  "t": "Orações subordinadas adverbiais",
+  "q": "Em \"Embora chovesse muito, a operação foi mantida\", a oração \"Embora chovesse muito\" expressa ideia de:",
+  "a": [
+   "Concessão.",
+   "Causa.",
+   "Condição.",
+   "Consequência."
+  ],
+  "e": "\"Embora\" introduz uma oração CONCESSIVA: um fato que poderia impedir o outro, mas não impede. Choveu, e mesmo assim a operação aconteceu.\nOutras concessivas: ainda que, mesmo que, conquanto, se bem que."
+ },
+ {
+  "s": "Português",
+  "t": "Figuras de linguagem",
+  "q": "Na frase \"O quartel inteiro aplaudiu o novo comandante\", a figura de linguagem predominante é a:",
+  "a": [
+   "Metonímia.",
+   "Antítese.",
+   "Hipérbato.",
+   "Onomatopeia."
+  ],
+  "e": "\"O quartel\" não aplaude: quem aplaude são as PESSOAS que estão nele. Trocar o conteúdo pelo continente (o lugar pelas pessoas) é METONÍMIA.\nAntítese é a oposição de ideias, hipérbato é a inversão da ordem da frase e onomatopeia é a imitação de sons."
+ },
+ {
+  "s": "Português",
+  "t": "Concordância nominal",
+  "q": "Assinale a alternativa em que a concordância nominal está CORRETA:",
+  "a": [
+   "Seguem anexas as cópias dos documentos solicitados.",
+   "É proibido a entrada de pessoas estranhas no quartel.",
+   "Os soldados estavam meios cansados após a marcha.",
+   "Bastante policiais participaram da formatura."
+  ],
+  "e": "\"Anexo\" é adjetivo e concorda com o substantivo: \"anexas as cópias\".\n\"É proibido\" só varia com artigo: \"É proibidA A entrada\" ou \"É proibido entrada\". \"Meio\" (= um pouco) é advérbio e não varia: \"meio cansados\". \"Bastante\" antes de substantivo é adjetivo e varia: \"bastanteS policiais\"."
+ },
+ {
+  "s": "Português",
+  "t": "Sinônimos em contexto",
+  "q": "No trecho \"A guarnição agiu de forma célere e evitou o pior\", a palavra \"célere\" pode ser substituída, sem prejuízo do sentido, por:",
+  "a": [
+   "Rápida.",
+   "Cautelosa.",
+   "Agressiva.",
+   "Hesitante."
+  ],
+  "e": "\"Célere\" significa rápido, ligeiro (daí \"celeridade\").\nCautelosa (com cuidado), agressiva (violenta) e hesitante (que vacila) mudariam o sentido."
+ },
+ {
+  "s": "Português",
+  "t": "Pronome relativo",
+  "q": "Assinale a alternativa em que o pronome relativo está empregado de acordo com a norma-padrão:",
+  "a": [
+   "Este é o soldado cujo pai foi condecorado.",
+   "Este é o soldado cujo o pai foi condecorado.",
+   "Este é o soldado que o pai dele foi condecorado.",
+   "Este é o soldado onde o pai foi condecorado."
+  ],
+  "e": "\"Cujo\" indica posse e NÃO admite artigo depois dele: \"cujo pai\", nunca \"cujo o pai\".\n\"Que o pai dele\" é construção coloquial (o \"que\" vira mero conector). \"Onde\" só se usa para lugar."
+ },
+ {
+  "s": "Português",
+  "t": "Tipos textuais",
+  "q": "Leia: \"Ao abordar um veículo, posicione a viatura atrás dele, desembarque com atenção e mantenha distância segura da porta do motorista.\" O tipo textual predominante nesse trecho é o:",
+  "a": [
+   "Injuntivo.",
+   "Narrativo.",
+   "Descritivo.",
+   "Dissertativo-argumentativo."
+  ],
+  "e": "O trecho dá INSTRUÇÕES, com verbos no imperativo (posicione, desembarque, mantenha). Esse é o tipo INJUNTIVO, típico de manuais, receitas e procedimentos operacionais padrão.\nNão conta uma história (narrativo), não caracteriza algo (descritivo) e não defende uma tese (argumentativo)."
+ },
+ {
+  "s": "Português",
+  "t": "Uso do hífen",
+  "q": "Assinale a alternativa em que todas as palavras estão grafadas CORRETAMENTE quanto ao uso do hífen:",
+  "a": [
+   "micro-ônibus, autoescola, antissocial, pré-escola.",
+   "microônibus, auto-escola, anti-social, pré-escola.",
+   "micro-ônibus, auto-escola, antissocial, préescola.",
+   "microônibus, autoescola, anti-social, pré-escola."
+  ],
+  "e": "• Prefixo terminado na MESMA vogal da palavra seguinte leva hífen: micro-ônibus.\n• Vogais diferentes se juntam: autoescola.\n• Prefixo terminado em vogal antes de R ou S: a consoante dobra (antissocial).\n• Prefixos tônicos pré, pós e pró levam hífen: pré-escola."
+ },
+ {
+  "s": "Português",
+  "t": "Mal / mau",
+  "q": "Assinale a alternativa que completa CORRETAMENTE as lacunas: \"O suspeito agiu de ______ fé, e o procedimento foi ______ executado por causa do ______ tempo.\"",
+  "a": [
+   "má – mal – mau",
+   "mal – mau – mal",
+   "má – mau – mal",
+   "mal – mal – mau"
+  ],
+  "e": "• MÁ é o feminino de mau: \"má-fé\" (fé é feminino).\n• MAL é o oposto de bem: \"mal executado\" (bem executado).\n• MAU é o oposto de bom: \"mau tempo\" (bom tempo).\nTeste: troque por bem/bom para decidir."
+ },
+ {
+  "s": "Português",
+  "t": "Tempos verbais",
+  "q": "Na frase \"Se o comandante autorizasse, a tropa sairia mais cedo\", os verbos destacados estão, respectivamente, no:",
+  "a": [
+   "Pretérito imperfeito do subjuntivo e futuro do pretérito do indicativo.",
+   "Presente do subjuntivo e futuro do presente do indicativo, ambos indicando certeza.",
+   "Pretérito perfeito do indicativo e pretérito imperfeito do indicativo.",
+   "Futuro do subjuntivo e pretérito mais-que-perfeito do indicativo."
+  ],
+  "e": "\"Autorizasse\" é pretérito imperfeito do SUBJUNTIVO (terminação -sse) e indica uma hipótese. \"Sairia\" é futuro do pretérito do INDICATIVO (terminação -ria) e indica a consequência hipotética.\nEsse par (se + -sse … -ria) é a construção clássica da condição hipotética."
+ }
+]

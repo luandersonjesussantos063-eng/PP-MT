@@ -10,7 +10,7 @@ function dayDate(date){const d=date instanceof Date?date:new Date(date||Date.now
 function dayShift(iso,n){const [y,m,d]=String(iso).split("-").map(Number);const z=new Date(Date.UTC(y,m-1,d+Number(n||0)));return z.toISOString().slice(0,10);}
 function daysBetween(a,b){return Math.round((Date.parse(b+"T12:00:00Z")-Date.parse(a+"T12:00:00Z"))/86400000);}
 function subjectGroup(q){return typeof q==="string"?q:q?.subject||"";}
-function isReal(q){const limits={pmmg2015:40,pmmg2017:40,pmmg2018:40,pmmg2021:40,pmmg2023:50,pmmg2024:50,pcmg2021:60,pcmg2025:70};return !!q&&Object.hasOwn(limits,q.exam)&&Number.isInteger(q.number)&&q.number>=1&&q.number<=limits[q.exam];}
+function isReal(q){const limits={pmmg2015:40,pmmg2017:40,pmmg2018:40,pmmg2021:40,pmmg2023:50,pmmg2024:50,pcmg2021:60,pcmg2025:70};if(q&&q.original===true&&/^(pmmg|pcmg)-ineditas$/.test(q.exam))return Number.isInteger(q.number)&&q.number>=1;return !!q&&Object.hasOwn(limits,q.exam)&&Number.isInteger(q.number)&&q.number>=1&&q.number<=limits[q.exam];}
 function isValid(q){return isReal(q)&&!q.annulled&&/^[A-E]$/.test(q.key||'')&&!!q.options?.[q.key];}
 function cleanHistory(state,ids){const out={};Object.keys(state||{}).forEach(id=>{if(!ids.has(id))return;const p=state[id];if(p&&typeof p==="object")out[id]={...p};});return out;}
 function reviewDue(p,now){if(!p)return false;return p.due?String(p.due)<=now:p.correct===false;}
