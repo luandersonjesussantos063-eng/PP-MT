@@ -1,4 +1,4 @@
-import {signIn,verifiedUser,runPixPilot} from '../auth.js?v=3.3.0';
+import {signIn,verifiedUser,runPixPilot} from '../auth.js?v=3.4.0';
 const $=id=>document.getElementById(id);
 let working=false,ready=false;
 function info(message,error=false){

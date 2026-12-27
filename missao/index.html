@@ -6,17 +6,18 @@
 <meta name="robots" content="noindex,follow">
 <link rel="icon" type="image/svg+xml" href="./icon.svg">
 
-<link rel="stylesheet" href="./ui.css?v=3.3.0">
+<link rel="stylesheet" href="./ui.css?v=3.4.0">
 <title>Missão Farda | Do zero à prova da PMMG</title>
-<script src="./banco-transcrito.js?v=3.3.0" defer=""></script>
-<script src="./pcmg-bank.js?v=3.3.0" defer=""></script>
-<script src="./ineditas.js?v=3.3.0" defer=""></script>
-<script src="./comentarios.js?v=3.3.0" defer=""></script>
-<script src="./core.js?v=3.3.0" defer=""></script>
-<script src="./sync.js?v=3.3.0" defer=""></script>
-<script src="./account-bridge.js?v=3.3.0" defer=""></script>
-<script src="./strike.js?v=3.3.0" defer=""></script>
-<script src="./app.js?v=3.3.0" defer=""></script>
+<script src="./banco-transcrito.js?v=3.4.0" defer=""></script>
+<script src="./pcmg-bank.js?v=3.4.0" defer=""></script>
+<script src="./ineditas.js?v=3.4.0" defer=""></script>
+<script src="./comentarios.js?v=3.4.0" defer=""></script>
+<script src="./teoria.js?v=3.4.0" defer=""></script>
+<script src="./core.js?v=3.4.0" defer=""></script>
+<script src="./sync.js?v=3.4.0" defer=""></script>
+<script src="./account-bridge.js?v=3.4.0" defer=""></script>
+<script src="./strike.js?v=3.4.0" defer=""></script>
+<script src="./app.js?v=3.4.0" defer=""></script>
 </head>
 <body>
 <a class="skip" href="#main">Pular para o conteúdo</a>
@@ -59,7 +60,7 @@
 
 </div>
 
-</div><section class="panel home-review" aria-label="Revisão dos erros"><div><p class="dim small" id="home-review-text">Ainda não há revisões pendentes.</p><small id="review-schedule" class="dim"></small></div><button type="button" id="review-shortcut" class="text-button">Revisar erros</button></section>
+</div><section id="zero-home" class="panel zero-home" aria-label="Trilha do zero" hidden></section><section class="panel home-review" aria-label="Revisão dos erros"><div><p class="dim small" id="home-review-text">Ainda não há revisões pendentes.</p><small id="review-schedule" class="dim"></small></div><button type="button" id="review-shortcut" class="text-button">Revisar erros</button></section>
 
 
 <details class="panel section-card quiet-details" id="study-guide"><summary>Como funciona o estudo</summary><div class="two-cols">
@@ -99,7 +100,7 @@
 </div>
 </div>
 <details class="panel section-card"><summary>Favoritos e ferramentas de estudo</summary><div class="legacy-tool-links"><button id="train-favorites" type="button">Estudar minhas favoritas</button><button type="button" data-legacy-tool="rotina">Minha rotina</button><button type="button" data-legacy-tool="simulados">Simulado configurável</button><button type="button" data-legacy-tool="videoaulas">Videoaulas</button></div></details></section>
-<section id="view-path" class="view" hidden=""><section class="panel section-card path-next"><p class="eyebrow">UMA ETAPA DE CADA VEZ</p><h2 id="path-next-title">Seu próximo passo</h2><p id="path-next-copy" class="dim"></p><div class="source-links"><button id="path-study" class="outline" type="button">Estudar este conteúdo</button><button id="path-practice" class="primary" type="button">Praticar 2 questões</button></div></section><details class="panel section-card quiet-details" id="path-full-plan"><summary>Ver plano completo e assuntos</summary><div class="path-heading panel section-card">
+<section id="view-path" class="view" hidden=""><section id="zero-path" class="panel section-card zero-path" aria-label="Trilha do zero"></section><section class="panel section-card path-next"><p class="eyebrow">UMA ETAPA DE CADA VEZ</p><h2 id="path-next-title">Seu próximo passo</h2><p id="path-next-copy" class="dim"></p><div class="source-links"><button id="path-study" class="outline" type="button">Estudar este conteúdo</button><button id="path-practice" class="primary" type="button">Praticar 2 questões</button></div></section><details class="panel section-card quiet-details" id="path-full-plan"><summary>Ver plano completo e assuntos</summary><div class="path-heading panel section-card">
 <p class="eyebrow">DO PRIMEIRO DIA ATÉ A PROVA</p><h2 id="path-title">Trilha de preparação para Soldado</h2>
 <p class="dim">Um mapa flexível baseado nos cadernos da PMMG enviados para estudo. Marque apenas o que você realmente revisou: não há cobrança por dias perdidos.</p>
 <div class="path-meters"><div><strong id="topics-complete">0/0</strong><span>Tópicos revisados</span></div><div><strong id="path-days">—</strong><span>Próxima prova</span></div></div>

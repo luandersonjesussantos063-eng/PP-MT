@@ -1,0 +1,452 @@
+[
+ {
+  "id": "pm-port-1",
+  "materia": "Português",
+  "titulo": "Leitura e interpretação de texto",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "texto|trecho|fragmento|narrador|autor|infere|interpret|tipo textual|tipos textuais|gênero"
+  },
+  "resumo": "## Compreender x interpretar\n• COMPREENDER é achar o que está escrito: a resposta está no texto.\n• INTERPRETAR é tirar conclusões autorizadas pelo texto: a resposta é uma dedução segura, não uma opinião sua.\n## Método em 4 passos\n• Leia o COMANDO primeiro: a banca pede a correta, a incorreta ou a exceção?\n• Leia o texto inteiro uma vez, sem marcar nada.\n• Volte ao trecho citado e leia uma linha antes e uma depois.\n• Elimine alternativas que extrapolam (dizem mais do que o texto), reduzem (dizem menos) ou contradizem.\n## Tipos textuais\n• NARRATIVO: conta fatos em sequência, com personagens, tempo e lugar (verbos de ação no passado).\n• DESCRITIVO: caracteriza seres, lugares ou objetos (muitos adjetivos).\n• DISSERTATIVO-ARGUMENTATIVO: defende uma ideia com argumentos.\n• INJUNTIVO: dá ordens ou instruções (verbos no imperativo: faça, preencha).\n• EXPOSITIVO: explica um assunto sem defender opinião.\n## Narrador\n• 1ª pessoa: narrador-personagem (\"eu\").\n• 3ª pessoa: observador (só vê) ou ONISCIENTE (sabe o que os personagens pensam e sentem).",
+  "lei": "Regra de ouro: toda resposta certa precisa ter uma \"prova\" no texto. Se você não consegue apontar a frase que justifica a alternativa, ela provavelmente está errada.",
+  "pegadinhas": [
+   "Palavras absolutas (sempre, nunca, todos, apenas) costumam tornar a alternativa falsa.",
+   "Alternativa verdadeira no mundo real, mas que o texto não diz: está errada.",
+   "Trocar quem disse o quê (o narrador x um personagem)."
+  ],
+  "faceis": [
+   {
+    "q": "Leia: \"Preencha o boletim com letra legível, confira os dados da vítima e assine no campo indicado.\" O tipo textual predominante é o:",
+    "a": [
+     "Injuntivo.",
+     "Narrativo.",
+     "Descritivo.",
+     "Argumentativo."
+    ],
+    "e": "Verbos no imperativo (preencha, confira, assine) dando instruções caracterizam o tipo INJUNTIVO, comum em manuais e procedimentos."
+   },
+   {
+    "q": "Leia: \"A guarnição chegou às 22h, isolou a área e acionou a perícia.\" Esse trecho é predominantemente:",
+    "a": [
+     "Narrativo, pois apresenta ações em sequência.",
+     "Descritivo, pois caracteriza a guarnição.",
+     "Injuntivo, pois dá ordens à guarnição.",
+     "Argumentativo, pois defende uma tese."
+    ],
+    "e": "Verbos de ação em sequência no tempo (chegou, isolou, acionou) são a marca da NARRAÇÃO."
+   },
+   {
+    "q": "Leia: \"O soldado sempre chega cedo; hoje, porém, atrasou-se por causa da chuva.\" Pelo texto, é CORRETO afirmar que:",
+    "a": [
+     "O atraso de hoje foi uma exceção ao hábito do soldado.",
+     "O soldado costuma se atrasar em dias de chuva.",
+     "O soldado nunca se atrasou na vida.",
+     "A chuva sempre atrasa o soldado."
+    ],
+    "e": "\"Sempre chega cedo\" + \"porém atrasou-se\" mostra uma EXCEÇÃO. As outras extrapolam: o texto não diz que a chuva sempre o atrasa nem que ele nunca se atrasou na vida."
+   }
+  ]
+ },
+ {
+  "id": "pm-port-2",
+  "materia": "Português",
+  "titulo": "Classes de palavras",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "classe|classifica|substantivo|adjetivo|advérbio|pronome|conjunção|preposição|artigo|numeral|interjeição|vocábulo destacad|palavra destacad|termo destacad|em destaque|sublinhad"
+  },
+  "resumo": "## As 10 classes\n• SUBSTANTIVO: nomeia (policial, coragem). ARTIGO: o, a, um, uma.\n• ADJETIVO: caracteriza o substantivo (policial dedicado).\n• NUMERAL: quantidade ou ordem (dois, segundo).\n• PRONOME: substitui ou acompanha o nome (ele, seu, este, que, quem).\n• VERBO: ação, estado ou fenômeno (correr, estar, chover).\n• ADVÉRBIO: modifica verbo, adjetivo ou outro advérbio (agiu RAPIDAMENTE, MUITO cansado).\n• PREPOSIÇÃO: liga termos (de, em, para, com, a).\n• CONJUNÇÃO: liga orações (mas, porque, embora, quando).\n• INTERJEIÇÃO: emoção (Puxa! Ufa!).\n## Testes rápidos\n• Dá para pôr \"muito\" antes e varia em gênero? Provavelmente ADJETIVO.\n• Responde \"como? quando? onde?\" sobre o verbo? ADVÉRBIO.\n• O \"que\" pode ser trocado por \"o qual\"? PRONOME RELATIVO. Introduz oração completando o verbo (\"Espero que…\")? CONJUNÇÃO INTEGRANTE.\n## Palavra muda de classe conforme o uso\n• \"O jantar estava ótimo\" (jantar = substantivo) x \"Vamos jantar\" (verbo).\n• \"Comprei um livro caro\" (adjetivo) x \"Paguei caro\" (advérbio).",
+  "lei": "A classe de uma palavra depende da FUNÇÃO que ela exerce na frase, não só da palavra isolada.",
+  "pegadinhas": [
+   "\"Meio\" = um pouco é advérbio e não varia (meio cansada).",
+   "\"Bastante\" antes de substantivo é adjetivo e varia (bastantes provas).",
+   "\"Mesmo\" como pronome para retomar substantivo (\"o mesmo\") é condenado pela norma."
+  ],
+  "faceis": [
+   {
+    "q": "Na frase \"O policial agiu rapidamente\", a palavra \"rapidamente\" é:",
+    "a": [
+     "Advérbio.",
+     "Adjetivo.",
+     "Substantivo.",
+     "Preposição."
+    ],
+    "e": "Indica o MODO como ele agiu e modifica o verbo: é advérbio de modo (terminação -mente)."
+   },
+   {
+    "q": "Em \"Os soldados corajosos foram homenageados\", a palavra \"corajosos\" é:",
+    "a": [
+     "Adjetivo.",
+     "Advérbio.",
+     "Verbo.",
+     "Pronome."
+    ],
+    "e": "Caracteriza o substantivo \"soldados\" e concorda com ele em gênero e número: é ADJETIVO."
+   },
+   {
+    "q": "Em \"O relatório que entreguei foi aprovado\", a palavra \"que\" é:",
+    "a": [
+     "Pronome relativo.",
+     "Conjunção integrante.",
+     "Advérbio.",
+     "Preposição."
+    ],
+    "e": "Retoma \"relatório\" e pode ser trocada por \"o qual\" (o relatório o qual entreguei): é PRONOME RELATIVO."
+   }
+  ]
+ },
+ {
+  "id": "pm-port-3",
+  "materia": "Português",
+  "titulo": "Ortografia, acentuação e hífen",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "ortogr|acento|acentua|hífen|grafia|grafad|fonema|sílaba|porquê|por que|\\bmal\\b|\\bmau\\b|\\bonde\\b|\\baonde\\b"
+  },
+  "resumo": "## Acentuação (regras que mais caem)\n• OXÍTONAS acentuadas quando terminam em a(s), e(s), o(s), em, ens: sofá, café, avô, também, parabéns.\n• PAROXÍTONAS acentuadas quando terminam em l, n, r, x, ps, ã(s), ão(s), i(s), us, um, uns, ditongo: útil, hífen, caráter, tórax, órfã, táxi, vírus, polícia, história.\n• TODAS as proparoxítonas são acentuadas: lâmpada, médico.\n## O que o Acordo Ortográfico tirou\n• Ditongos abertos éi/ói em PAROXÍTONAS: ideia, heroico, assembleia (mas papéis, herói continuam).\n• Acento em \"oo\" e \"ee\": voo, enjoo, leem, creem.\n• Diferencial de para (verbo), pelo, polo. Mantêm-se pôde (passado) e pôr (verbo).\n• Trema: linguiça, frequente.\n## Hífen com prefixos\n• Antes de H: sempre hífen (super-homem, anti-higiênico).\n• Vogal igual: hífen (micro-ônibus, anti-inflamatório). Vogais diferentes: junta (autoescola, infraestrutura).\n• Prefixo em vogal + R ou S: dobra a letra (antissocial, contrarregra).\n• Pós-, pré-, pró-, ex-, vice-, recém-, além-, sem-: sempre hífen.\n## Usos que caem\n• POR QUE (pergunta, ou = pelo qual) / POR QUÊ (fim de frase) / PORQUE (resposta) / PORQUÊ (substantivo: o porquê).\n• MAL x BEM / MAU x BOM. ONDE = lugar fixo; AONDE = movimento (ir a).",
+  "lei": "Para decidir acento, primeiro ache a sílaba tônica; depois veja a terminação.",
+  "pegadinhas": [
+   "\"Ideia\" sem acento, mas \"papéis\" com acento (oxítona).",
+   "\"Pôde\" (passado) continua com acento.",
+   "\"Mal-entendido\" leva hífen; \"malcriado\" não."
+  ],
+  "faceis": [
+   {
+    "q": "Assinale a palavra grafada CORRETAMENTE de acordo com o Acordo Ortográfico vigente:",
+    "a": [
+     "Ideia.",
+     "Idéia.",
+     "Vôo.",
+     "Heróico."
+    ],
+    "e": "O Acordo tirou o acento dos ditongos abertos éi/ói em paroxítonas (ideia, heroico) e de \"oo\" (voo)."
+   },
+   {
+    "q": "Complete: \"Não sei ______ a viatura ainda não chegou.\"",
+    "a": [
+     "por que",
+     "porquê",
+     "por quê",
+     "porque de"
+    ],
+    "e": "No meio da frase, com sentido de \"por qual motivo\", usa-se POR QUE, separado e sem acento."
+   },
+   {
+    "q": "Assinale a alternativa em que o hífen está CORRETO:",
+    "a": [
+     "anti-inflamatório",
+     "antiinflamatório",
+     "auto-escola",
+     "anti-social"
+    ],
+    "e": "Prefixo terminado na MESMA vogal que inicia a palavra seguinte leva hífen: anti-inflamatório. Já autoescola e antissocial se juntam."
+   }
+  ]
+ },
+ {
+  "id": "pm-port-4",
+  "materia": "Português",
+  "titulo": "Concordância verbal e nominal",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "concordância|concorda|particípio"
+  },
+  "resumo": "## Concordância verbal: o verbo concorda com o SUJEITO\n• Ache o sujeito perguntando \"quem?\" ou \"o quê?\" ao verbo, mesmo se ele vier depois: \"Chegaram as viaturas\".\n• Sujeito composto antes do verbo: plural (O sargento e o cabo saíram).\n• \"A maioria de, grande parte de\" + plural: singular ou plural (A maioria dos soldados chegou/chegaram).\n## Verbos impessoais (sempre singular)\n• HAVER = existir ou tempo: Havia muitos candidatos. Há dois anos.\n• FAZER = tempo ou clima: Faz três meses. Fazia 40 graus.\n• Na locução, o auxiliar também fica no singular: Deve haver vagas.\n• Cuidado: EXISTIR concorda (Existem vagas).\n## Concordância nominal\n• Adjetivo concorda com o substantivo.\n• Adjetivo depois de dois substantivos: concorda com o mais próximo ou vai ao plural.\n• É PROIBIDO, É NECESSÁRIO, É BOM: sem artigo, masculino singular (É proibido entrada); com artigo, concorda (É proibida a entrada).\n• ANEXO, INCLUSO, OBRIGADO, MESMO concordam: seguem anexas as cópias; elas disseram obrigadas.\n• MEIO (= um pouco), MENOS, ALERTA: invariáveis.",
+  "lei": "Verbo concorda com o sujeito; adjetivo concorda com o substantivo. Haver (existir) e fazer (tempo) são impessoais.",
+  "pegadinhas": [
+   "\"Haviam muitos\" está ERRADO; o certo é \"havia muitos\".",
+   "\"Menas\" não existe.",
+   "\"Sobra-lhe motivos\": errado, o sujeito é motivos, então \"Sobram-lhe motivos\"."
+  ],
+  "faceis": [
+   {
+    "q": "Assinale a frase CORRETA quanto à concordância:",
+    "a": [
+     "Havia muitas pessoas na formatura.",
+     "Haviam muitas pessoas na formatura.",
+     "Houveram muitas pessoas na formatura.",
+     "Hão muitas pessoas na formatura."
+    ],
+    "e": "HAVER no sentido de existir é impessoal e fica no singular: \"Havia muitas pessoas\"."
+   },
+   {
+    "q": "Assinale a frase CORRETA:",
+    "a": [
+     "Faz dois anos que ele entrou na PM.",
+     "Fazem dois anos que ele entrou na PM.",
+     "Fizeram dois anos que ele entrou na PM.",
+     "Farão dois anos que ele entrou na PM, no plural."
+    ],
+    "e": "FAZER indicando tempo decorrido é impessoal: \"Faz dois anos\"."
+   },
+   {
+    "q": "Assinale a frase CORRETA quanto à concordância nominal:",
+    "a": [
+     "Seguem anexas as fotos da ocorrência.",
+     "Seguem anexo as fotos da ocorrência.",
+     "Segue anexas as fotos da ocorrência.",
+     "Seguem anexos as fotos da ocorrência."
+    ],
+    "e": "\"Anexo\" é adjetivo e concorda com o substantivo: as fotos (feminino plural) seguem ANEXAS. O verbo também vai ao plural: seguem."
+   }
+  ]
+ },
+ {
+  "id": "pm-port-5",
+  "materia": "Português",
+  "titulo": "Regência e crase",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "regência|crase|acento grave|preposição"
+  },
+  "resumo": "## Regência: a preposição que o verbo ou nome exige\n• ASSISTIR (ver) pede A: assistir AO jogo. Assistir (ajudar) é direto: assistir o paciente.\n• VISAR (objetivo) pede A: visar AO cargo. OBEDECER/DESOBEDECER pedem A: obedecer ÀS ordens.\n• PREFERIR algo A algo (sem \"mais\" e sem \"do que\").\n• IR, CHEGAR, VOLTAR pedem A: chegou AO quartel (\"chegou no\" é coloquial).\n• IMPLICAR (acarretar) é direto: implica punição.\n## Crase = preposição A + artigo A\n• Teste: troque por uma palavra masculina. Se virar \"ao\", tem crase: fui à escola (fui ao colégio).\n• Teste das cidades: \"Venho DA Bahia\" → vou À Bahia; \"Venho DE Curitiba\" → vou A Curitiba.\n## Nunca há crase antes de\n• Palavra masculina (a pé, a lápis), VERBO (começou a correr), pronomes pessoais e de tratamento (a ela, a Vossa Senhoria), palavras repetidas (frente a frente) e \"a\" no singular antes de plural (a pessoas).\n## Sempre há crase\n• Horas definidas: às 14h. Locuções femininas: à noite, às pressas, à medida que. \"À moda de\": bife à milanesa.\n• Casa (lar) e terra (chão firme) sem determinante: sem crase.",
+  "lei": "Crase só existe quando há a PREPOSIÇÃO \"a\" (exigida pela regência) + o ARTIGO \"a\". Se faltar um dos dois, não há crase.",
+  "pegadinhas": [
+   "\"Começou à redigir\" está errado (antes de verbo).",
+   "\"Entregou à Vossa Excelência\" está errado.",
+   "\"Aliar a teoria à prática\" está certo."
+  ],
+  "faceis": [
+   {
+    "q": "Assinale a frase em que a crase está CORRETA:",
+    "a": [
+     "Chegamos à delegacia às 8h.",
+     "Começamos à trabalhar cedo.",
+     "Fomos à pé até o quartel.",
+     "Entreguei o documento à ele."
+    ],
+    "e": "Chegar A + A delegacia = À; e horas definidas levam crase: às 8h. Não há crase antes de verbo, de palavra masculina nem de pronome pessoal."
+   },
+   {
+    "q": "Assinale a frase CORRETA quanto à regência:",
+    "a": [
+     "Os moradores assistiram ao desfile.",
+     "Os moradores assistiram o desfile.",
+     "Eu prefiro mais café do que chá.",
+     "Ele chegou no quartel atrasado."
+    ],
+    "e": "Assistir no sentido de ver pede a preposição A: assistiram AO desfile."
+   },
+   {
+    "q": "Assinale a alternativa sem erro de crase:",
+    "a": [
+     "Fiquei frente a frente com o suspeito.",
+     "Fiquei frente à frente com o suspeito.",
+     "Saí às pressa da sala.",
+     "Fui a Bahia de ônibus."
+    ],
+    "e": "Entre palavras repetidas não há crase (frente a frente). Em \"às pressas\" o plural é obrigatório, e \"vou À Bahia\" tem crase (venho DA Bahia)."
+   }
+  ]
+ },
+ {
+  "id": "pm-port-6",
+  "materia": "Português",
+  "titulo": "Pontuação",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "vírgula|pontuação|dois-pontos|ponto e vírgula|travessão|aspas|pontuad"
+  },
+  "resumo": "## A regra que mais cai\n• NÃO se separa com vírgula o SUJEITO do VERBO, nem o VERBO de seus COMPLEMENTOS. \"O comandante, determinou\" está errado.\n## Use vírgula para\n• VOCATIVO: \"Soldado, apresente-se\".\n• APOSTO explicativo: \"Brasília, capital do país, …\".\n• Adjunto adverbial deslocado (no início ou no meio): \"Ontem, a equipe…\". Se for curto, a vírgula é opcional.\n• Orações adverbiais antes da principal: \"Quando cheguei, todos saíram\".\n• Oração adjetiva EXPLICATIVA (com vírgulas = vale para todos): \"Os policiais, que estavam de plantão, …\". A RESTRITIVA não leva vírgula (só os que estavam de plantão).\n• Conjunções adversativas e conclusivas deslocadas: \"Ele estudou; não passou, porém\".\n• Elipse do verbo: \"Eu fui ao quartel; ele, à delegacia\".\n• Antes de \"e\" com sujeitos diferentes: \"O empregado trabalha, e o patrão lucra\".\n## Outros sinais\n• Dois-pontos: explicação, enumeração, citação ou fala.\n• Ponto e vírgula: separa partes longas ou com vírgulas internas, ou marca contraste.",
+  "lei": "Vírgula marca deslocamentos e intercalações; nunca separa os termos essenciais na ordem direta (sujeito-verbo-complemento).",
+  "pegadinhas": [
+   "Tirar as vírgulas de uma oração adjetiva muda o sentido (explicativa → restritiva).",
+   "Vírgula antes de \"e\" pode estar certa quando os sujeitos são diferentes.",
+   "Vocativo sempre tem vírgula, até no fim da frase."
+  ],
+  "faceis": [
+   {
+    "q": "Assinale a frase CORRETAMENTE pontuada:",
+    "a": [
+     "Sargento, a viatura está pronta.",
+     "Sargento a viatura, está pronta.",
+     "O sargento, verificou a viatura.",
+     "A viatura do sargento, estava pronta."
+    ],
+    "e": "\"Sargento\" é vocativo e deve ser separado por vírgula. Nas demais, separou-se o sujeito do verbo, o que é proibido."
+   },
+   {
+    "q": "Assinale a frase em que a vírgula foi usada CORRETAMENTE:",
+    "a": [
+     "Ontem à noite, a guarnição apreendeu duas armas.",
+     "Ontem à noite a guarnição, apreendeu duas armas.",
+     "A guarnição apreendeu, duas armas ontem.",
+     "A guarnição, apreendeu duas armas ontem."
+    ],
+    "e": "A vírgula separa o adjunto adverbial deslocado para o início (Ontem à noite). Não se separa sujeito de verbo nem verbo de complemento."
+   },
+   {
+    "q": "Em \"Os soldados, que estavam cansados, foram dispensados\", as vírgulas indicam que:",
+    "a": [
+     "Todos os soldados estavam cansados.",
+     "Só alguns soldados estavam cansados.",
+     "Nenhum soldado estava cansado.",
+     "Os soldados não foram dispensados."
+    ],
+    "e": "Com vírgulas, a oração adjetiva é EXPLICATIVA: a informação vale para TODOS os soldados. Sem vírgulas, seria restritiva."
+   }
+  ]
+ },
+ {
+  "id": "pm-port-7",
+  "materia": "Português",
+  "titulo": "Pronomes e colocação pronominal",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "pronom|próclise|ênclise|mesóclise|colocação"
+  },
+  "resumo": "## Pronomes\n• Pessoais retos (sujeito): eu, tu, ele… Oblíquos (complemento): me, te, se, o, a, lhe, nos, vos.\n• \"Eu\" não é complemento depois de preposição: \"para MIM\" fazer é coloquial; \"para EU fazer\" (eu é sujeito do verbo). \"Entre mim e você\".\n• O/A = objeto direto (eu o vi); LHE = objeto indireto (eu lhe dei).\n• Demonstrativos: ESTE (perto de quem fala / o que vou dizer), ESSE (perto de quem ouve / o que já disse), AQUELE (longe). Na retomada: este = o último citado; aquele = o primeiro.\n• Relativos: que, quem, o qual, cujo (posse, sem artigo depois: \"cujo pai\"), onde (só lugar).\n## Colocação pronominal\n• PRÓCLISE (antes do verbo) com palavras atrativas: negação (não, nunca, ninguém), advérbios sem vírgula, pronomes relativos e indefinidos, conjunções subordinativas (que, quando, se).\n• ÊNCLISE (depois do verbo): no início da frase e depois de vírgula (\"Informaram-me\").\n• MESÓCLISE: futuro do presente ou do pretérito sem palavra atrativa (\"Far-se-á\", \"Dir-lhe-ia\").\n• Não se inicia frase com pronome oblíquo na norma-padrão.",
+  "lei": "Palavra atrativa puxa o pronome para antes do verbo; sem atração, no início de frase, use ênclise.",
+  "pegadinhas": [
+   "\"Não informaram-me\" está errado: o certo é \"Não me informaram\".",
+   "\"Me dá\" no início é coloquial.",
+   "\"Cujo o\" nunca está certo."
+  ],
+  "faceis": [
+   {
+    "q": "Assinale a frase CORRETA quanto à colocação pronominal:",
+    "a": [
+     "Ninguém me avisou da mudança.",
+     "Ninguém avisou-me da mudança.",
+     "Me avisaram da mudança.",
+     "Não avisaram-me da mudança."
+    ],
+    "e": "\"Ninguém\" e \"não\" são palavras atrativas e pedem PRÓCLISE: \"Ninguém me avisou\". No início da frase não se usa pronome oblíquo."
+   },
+   {
+    "q": "Assinale a frase CORRETA:",
+    "a": [
+     "O comandante pediu para eu fazer o relatório.",
+     "O comandante pediu para mim fazer o relatório.",
+     "Isso é entre eu e você.",
+     "Ele deu o documento para eu."
+    ],
+    "e": "\"Eu\" é sujeito do verbo \"fazer\", então é \"para EU fazer\". Depois de preposição, sem verbo, usa-se \"mim\": entre mim e você, para mim."
+   },
+   {
+    "q": "Assinale a frase em que o pronome relativo está CORRETO:",
+    "a": [
+     "Este é o policial cujo irmão foi promovido.",
+     "Este é o policial cujo o irmão foi promovido.",
+     "Este é o policial que o irmão dele foi promovido.",
+     "Este é o policial onde o irmão foi promovido."
+    ],
+    "e": "\"Cujo\" indica posse e não aceita artigo depois: \"cujo irmão\". \"Onde\" só se usa para lugar."
+   }
+  ]
+ },
+ {
+  "id": "pm-port-8",
+  "materia": "Português",
+  "titulo": "Período composto: orações coordenadas e subordinadas",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "oração|orações|período|coordenad|subordinad|conjunção|reduzida|sindétic|valor semântico|ideia de|relação de sentido"
+  },
+  "resumo": "## Coordenadas (independentes)\n• ADITIVAS: e, nem, não só… mas também.\n• ADVERSATIVAS (oposição): mas, porém, contudo, todavia, entretanto, no entanto.\n• ALTERNATIVAS: ou… ou, ora… ora.\n• CONCLUSIVAS: logo, portanto, por isso, pois (depois do verbo).\n• EXPLICATIVAS: porque, pois (antes do verbo), que.\n## Subordinadas adverbiais (circunstância)\n• CAUSAL: porque, como (no início), já que, visto que.\n• CONCESSIVA: embora, ainda que, mesmo que, conquanto. O fato não impede o outro.\n• CONDICIONAL: se, caso, desde que.\n• CONSECUTIVA: tão… que, tanto… que (consequência).\n• FINAL: para que, a fim de que.\n• TEMPORAL: quando, enquanto, assim que.\n• CONFORMATIVA: conforme, segundo, como (= conforme). COMPARATIVA: como, mais… do que.\n## Substantivas e adjetivas\n• SUBSTANTIVA: equivale a um substantivo, geralmente iniciada por \"que\" ou \"se\" integrante: \"Espero QUE você passe\" (= espero isso).\n• ADJETIVA: começa por pronome relativo e caracteriza um nome. Restritiva (sem vírgula) ou explicativa (com vírgula).\n## Reduzidas\n• Sem conectivo, com verbo no infinitivo, gerúndio ou particípio: \"Terminada a prova, saímos\" (= quando a prova terminou).",
+  "lei": "Para classificar, troque o conectivo por outro de sentido conhecido: se \"embora\" encaixa, é concessiva; se \"porque\" encaixa, é causal.",
+  "pegadinhas": [
+   "\"Mas também\" em \"não só… mas também\" é ADITIVO, não adversativo.",
+   "\"Como\" pode ser causal, conformativo ou comparativo, conforme o contexto.",
+   "\"Pois\" antes do verbo é explicativo; depois do verbo, conclusivo."
+  ],
+  "faceis": [
+   {
+    "q": "Em \"Estava cansado, mas terminou a ronda\", a conjunção \"mas\" expressa:",
+    "a": [
+     "Oposição.",
+     "Adição.",
+     "Conclusão.",
+     "Causa."
+    ],
+    "e": "\"Mas\" é conjunção adversativa: introduz uma ideia que contraria o esperado."
+   },
+   {
+    "q": "Em \"Embora chovesse, a formatura aconteceu\", a oração destacada expressa:",
+    "a": [
+     "Concessão.",
+     "Condição.",
+     "Causa.",
+     "Finalidade."
+    ],
+    "e": "\"Embora\" é concessiva: a chuva poderia impedir, mas não impediu a formatura."
+   },
+   {
+    "q": "Em \"Se você estudar todos os dias, será aprovado\", a oração iniciada por \"se\" expressa:",
+    "a": [
+     "Condição.",
+     "Concessão.",
+     "Consequência.",
+     "Tempo."
+    ],
+    "e": "\"Se\" introduz uma CONDIÇÃO para que a outra oração aconteça. Daria para trocar por \"caso você estude\"."
+   }
+  ]
+ },
+ {
+  "id": "pm-port-9",
+  "materia": "Português",
+  "titulo": "Figuras de linguagem e significado das palavras",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "figura|metáfora|metonímia|hipérbole|ironia|antítese|prosopopeia|personifica|sentido|significa|sinôni|antôni|conotativ|denotativ|polissêm|parônim|homônim|substituíd"
+  },
+  "resumo": "## Figuras que mais caem\n• METÁFORA: comparação SEM conectivo (\"Ele é uma fera\").\n• COMPARAÇÃO: com conectivo (\"forte como um touro\").\n• METONÍMIA: troca por proximidade (\"o quartel aplaudiu\" = as pessoas; \"li Machado\" = a obra).\n• HIPÉRBOLE: exagero (\"falei com Deus e todo o mundo\").\n• IRONIA: diz o contrário do que pensa (\"Que belo serviço!\" para um erro).\n• ANTÍTESE: ideias opostas (\"amor e ódio\"). PARADOXO: opostos que se fundem (\"dor que desatina sem doer\").\n• PROSOPOPEIA/PERSONIFICAÇÃO: características humanas a seres não humanos (\"a cidade dormia\").\n• EUFEMISMO: suaviza (\"partiu\" = morreu).\n• ONOMATOPEIA: imita sons (tic-tac).\n## Significado das palavras\n• DENOTATIVO: sentido literal. CONOTATIVO: sentido figurado.\n• SINÔNIMOS: sentido parecido. ANTÔNIMOS: sentido oposto.\n• PARÔNIMOS: parecidos na forma (ratificar = confirmar x retificar = corrigir; descrição x discrição; eminente x iminente).\n• POLISSEMIA: uma palavra, vários sentidos (vela, cabo, manga).",
+  "lei": "Diante de uma palavra \"estranha\", releia a frase inteira e teste cada alternativa no lugar dela: o sinônimo certo mantém o sentido.",
+  "pegadinhas": [
+   "Ratificar (confirmar) x retificar (corrigir).",
+   "Iminente (prestes a acontecer) x eminente (importante).",
+   "Metonímia é diferente de metáfora: a metonímia tem relação real de proximidade."
+  ],
+  "faceis": [
+   {
+    "q": "Na frase \"Aquele soldado é uma rocha\", há:",
+    "a": [
+     "Metáfora.",
+     "Hipérbole.",
+     "Onomatopeia.",
+     "Antítese."
+    ],
+    "e": "Compara o soldado a uma rocha (firmeza, resistência) sem conectivo: é METÁFORA."
+   },
+   {
+    "q": "\"O perigo era iminente\" significa que o perigo era:",
+    "a": [
+     "Prestes a acontecer.",
+     "Muito importante.",
+     "Já passado.",
+     "Inexistente."
+    ],
+    "e": "IMINENTE = prestes a acontecer. Não confunda com EMINENTE = importante, ilustre."
+   },
+   {
+    "q": "Em \"Retificar o boletim\", o verbo significa:",
+    "a": [
+     "Corrigir.",
+     "Confirmar.",
+     "Arquivar.",
+     "Assinar."
+    ],
+    "e": "RETIFICAR = corrigir. RATIFICAR = confirmar, validar. São parônimos muito cobrados."
+   }
+  ]
+ }
+]

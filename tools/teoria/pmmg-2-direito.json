@@ -1,0 +1,409 @@
+[
+ {
+  "id": "pm-dir-1",
+  "materia": "Noções de Direito e Direitos Humanos",
+  "titulo": "Princípios fundamentais (arts. 1º a 4º da CF)",
+  "match": {
+   "subjects": [
+    "Noções de Direito e Direitos Humanos",
+    "Direito Constitucional"
+   ],
+   "re": "art\\. ?[1-4]º|fundamento|objetivo fundamental|relações internacionais|soberania|cidadania|dignidade"
+  },
+  "resumo": "## Art. 1º – FUNDAMENTOS (o que a República É)\n• SOberania, CIdadania, DIgnidade da pessoa humana, VAlores sociais do trabalho e da livre iniciativa, PLUralismo político. Macete: SO-CI-DI-VA-PLU.\n• Parágrafo único: todo o poder emana do POVO, que o exerce por representantes eleitos ou diretamente.\n## Art. 2º – Poderes\n• Legislativo, Executivo e Judiciário: independentes e harmônicos entre si.\n## Art. 3º – OBJETIVOS (o que a República QUER fazer; começam com verbo)\n• CONSTRUIR uma sociedade livre, justa e solidária.\n• GARANTIR o desenvolvimento nacional.\n• ERRADICAR a pobreza e a marginalização e REDUZIR as desigualdades sociais e regionais.\n• PROMOVER o bem de todos, sem preconceitos.\n## Art. 4º – Relações internacionais\n• Independência nacional, PREVALÊNCIA DOS DIREITOS HUMANOS, autodeterminação dos povos, NÃO intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos para o progresso da humanidade, concessão de ASILO POLÍTICO.\n• Parágrafo único: integração dos povos da AMÉRICA LATINA (comunidade latino-americana de nações).",
+  "lei": "Fundamentos são substantivos (soberania, cidadania…); objetivos começam com verbos no infinitivo (construir, garantir, erradicar, promover).",
+  "pegadinhas": [
+   "\"Garantir o desenvolvimento nacional\" é OBJETIVO, não princípio internacional.",
+   "O princípio é de NÃO intervenção.",
+   "Pluralismo POLÍTICO é fundamento; pluralismo de ideias aparece em outros artigos."
+  ],
+  "faceis": [
+   {
+    "q": "É FUNDAMENTO da República Federativa do Brasil (art. 1º da CF):",
+    "a": [
+     "A cidadania.",
+     "Erradicar a pobreza.",
+     "A não intervenção.",
+     "Garantir o desenvolvimento nacional."
+    ],
+    "e": "Os fundamentos (SO-CI-DI-VA-PLU) incluem a CIDADANIA. Erradicar a pobreza e garantir o desenvolvimento são objetivos (art. 3º). A não intervenção é princípio internacional (art. 4º)."
+   },
+   {
+    "q": "É OBJETIVO fundamental da República (art. 3º da CF):",
+    "a": [
+     "Construir uma sociedade livre, justa e solidária.",
+     "A soberania.",
+     "O pluralismo político.",
+     "A concessão de asilo político."
+    ],
+    "e": "Os objetivos começam com verbo: CONSTRUIR uma sociedade livre, justa e solidária é o primeiro deles."
+   },
+   {
+    "q": "Nas relações internacionais, o Brasil se rege, entre outros, pelo princípio da (art. 4º da CF):",
+    "a": [
+     "Prevalência dos direitos humanos.",
+     "Dignidade da pessoa humana.",
+     "Erradicação da pobreza.",
+     "Livre iniciativa."
+    ],
+    "e": "A prevalência dos direitos humanos está no art. 4º. A dignidade e a livre iniciativa são fundamentos (art. 1º), e a erradicação da pobreza é objetivo (art. 3º)."
+   }
+  ]
+ },
+ {
+  "id": "pm-dir-2",
+  "materia": "Noções de Direito e Direitos Humanos",
+  "titulo": "Direitos individuais (art. 5º) – liberdades, casa e reunião",
+  "match": {
+   "subjects": [
+    "Noções de Direito e Direitos Humanos",
+    "Direito Constitucional"
+   ],
+   "re": "art\\. ?5º|direitos e deveres individuais|inviolável|casa|reunião|associação|manifestação do pensamento|anonimato|crença|propriedade"
+  },
+  "resumo": "## Igualdade e liberdades\n• Homens e mulheres são iguais em direitos e obrigações (I).\n• Ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de LEI (II, princípio da legalidade).\n• Ninguém será submetido a tortura nem a tratamento desumano ou degradante (III).\n• É livre a manifestação do pensamento, VEDADO O ANONIMATO (IV). Direito de resposta proporcional + indenização (V).\n• Escusa de consciência (VIII): quem recusar obrigação legal por crença ou convicção filosófica ou política e TAMBÉM recusar a prestação alternativa pode perder direitos.\n## Casa (XI)\n• Asilo inviolável. Só se entra sem consentimento:\n• em FLAGRANTE DELITO, DESASTRE ou para PRESTAR SOCORRO, a qualquer hora;\n• por DETERMINAÇÃO JUDICIAL, só DURANTE O DIA.\n## Comunicações (XII)\n• Sigilo de correspondência e comunicações; as telefônicas podem ser quebradas por ORDEM JUDICIAL, para investigação criminal ou instrução processual penal.\n## Reunião (XVI)\n• Pacífica, SEM ARMAS, em local aberto ao público, INDEPENDENTE DE AUTORIZAÇÃO, com PRÉVIO AVISO, sem frustrar outra já convocada.\n## Propriedade (XXII a XXV)\n• Deve atender à função social. Iminente perigo público: a autoridade pode usar a propriedade particular, com indenização ulterior SE HOUVER DANO (requisição).",
+  "lei": "Casa à noite: só flagrante, desastre ou socorro. Mandado judicial: só durante o dia.",
+  "pegadinhas": [
+   "Reunião depende de AVISO, não de autorização.",
+   "Requisição: indenização só se houver dano.",
+   "Manifestação do pensamento é livre, mas o anonimato é vedado."
+  ],
+  "faceis": [
+   {
+    "q": "Segundo o art. 5º, XI, da CF, durante a noite é permitido entrar na casa de alguém sem consentimento em caso de:",
+    "a": [
+     "Flagrante delito.",
+     "Mandado judicial de busca.",
+     "Ordem verbal do comandante.",
+     "Suspeita sem qualquer indício."
+    ],
+    "e": "À noite só é possível entrar em caso de flagrante delito, desastre ou para prestar socorro. A ordem judicial só pode ser cumprida durante o dia."
+   },
+   {
+    "q": "O direito de reunião pacífica em local aberto ao público (art. 5º, XVI) exige:",
+    "a": [
+     "Apenas prévio aviso à autoridade competente.",
+     "Autorização prévia da Polícia Militar.",
+     "Autorização judicial.",
+     "Pagamento de taxa à prefeitura."
+    ],
+    "e": "A reunião INDEPENDE de autorização; basta o prévio AVISO à autoridade e que não frustre outra reunião já convocada."
+   },
+   {
+    "q": "Sobre a manifestação do pensamento, a Constituição estabelece que ela é:",
+    "a": [
+     "Livre, sendo vedado o anonimato.",
+     "Livre, inclusive de forma anônima.",
+     "Dependente de autorização prévia.",
+     "Proibida para servidores públicos."
+    ],
+    "e": "Art. 5º, IV: é livre a manifestação do pensamento, sendo VEDADO O ANONIMATO."
+   }
+  ]
+ },
+ {
+  "id": "pm-dir-3",
+  "materia": "Noções de Direito e Direitos Humanos",
+  "titulo": "Art. 5º – prisão, penas, crimes graves e remédios constitucionais",
+  "match": {
+   "subjects": [
+    "Noções de Direito e Direitos Humanos",
+    "Direito Constitucional"
+   ],
+   "re": "pris|preso|pena|inafiançáve|imprescritíve|tortura|racismo|habeas|mandado de segurança|extradi|júri|exceção"
+  },
+  "resumo": "## Crimes graves\n• RACISMO (XLII) e AÇÃO DE GRUPOS ARMADOS contra a ordem constitucional (XLIV): INAFIANÇÁVEIS e IMPRESCRITÍVEIS.\n• TORTURA, TRÁFICO, TERRORISMO e HEDIONDOS (XLIII, macete 3TH): inafiançáveis e INSUSCETÍVEIS DE GRAÇA OU ANISTIA. Respondem mandantes, executores e quem, podendo evitar, se omitir.\n## Penas\n• Proibidas (XLVII): morte (SALVO GUERRA DECLARADA), caráter perpétuo, trabalhos forçados, banimento e cruéis.\n• A pena não passa da pessoa do condenado (XLV).\n• Presidiárias podem ficar com os filhos durante a AMAMENTAÇÃO (L).\n## Prisão\n• Só em flagrante ou por ordem escrita e fundamentada de juiz, salvo transgressão militar ou crime propriamente militar (LXI).\n• Comunicação IMEDIATA ao juiz e à família ou pessoa indicada (LXII).\n• Direito de permanecer CALADO, assistência da família e de advogado (LXIII); identificação dos responsáveis pela prisão (LXIV).\n## Extradição\n• Brasileiro NATO: nunca. NATURALIZADO: por crime comum ANTES da naturalização ou tráfico de drogas. Por crime político ou de opinião, nenhum estrangeiro.\n## Remédios\n• HABEAS CORPUS: liberdade de locomoção (gratuito).\n• HABEAS DATA: conhecer ou retificar informações sobre si (gratuito).\n• MANDADO DE SEGURANÇA: direito líquido e certo não amparado por HC ou HD.\n• MANDADO DE INJUNÇÃO: falta de norma regulamentadora.\n• AÇÃO POPULAR: qualquer cidadão, contra ato lesivo ao patrimônio público.",
+  "lei": "Imprescritíveis: só racismo e ação de grupos armados. Os 3TH são inafiançáveis e sem graça/anistia, mas prescrevem.",
+  "pegadinhas": [
+   "Tortura NÃO é imprescritível.",
+   "Pena de morte: exceção só em guerra declarada.",
+   "Presidiárias: período de amamentação, e não primeira infância."
+  ],
+  "faceis": [
+   {
+    "q": "Segundo a CF, é crime INAFIANÇÁVEL e IMPRESCRITÍVEL:",
+    "a": [
+     "O racismo.",
+     "A tortura.",
+     "O tráfico de drogas.",
+     "O furto."
+    ],
+    "e": "Imprescritíveis na CF são o RACISMO e a ação de grupos armados contra a ordem constitucional. A tortura e o tráfico são inafiançáveis, mas prescrevem."
+   },
+   {
+    "q": "O remédio constitucional que protege a liberdade de locomoção é o:",
+    "a": [
+     "Habeas corpus.",
+     "Habeas data.",
+     "Mandado de injunção.",
+     "Ação popular."
+    ],
+    "e": "HABEAS CORPUS protege o direito de ir e vir contra ilegalidade ou abuso de poder."
+   },
+   {
+    "q": "A Constituição admite a pena de morte:",
+    "a": [
+     "Somente em caso de guerra declarada.",
+     "Para crimes hediondos.",
+     "Para reincidentes em homicídio.",
+     "Em nenhuma hipótese."
+    ],
+    "e": "O art. 5º, XLVII, proíbe a pena de morte, SALVO em caso de guerra declarada."
+   }
+  ]
+ },
+ {
+  "id": "pm-dir-4",
+  "materia": "Noções de Direito e Direitos Humanos",
+  "titulo": "Nacionalidade (art. 12)",
+  "match": {
+   "subjects": [
+    "Noções de Direito e Direitos Humanos",
+    "Direito Constitucional"
+   ],
+   "re": "nato|naturaliza|nacionalidade|estrangeiro|art\\. ?12"
+  },
+  "resumo": "## Brasileiro NATO (art. 12, I)\n• a) Nascido no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país.\n• b) Nascido no estrangeiro, de pai OU mãe brasileiros, se qualquer deles estiver A SERVIÇO DO BRASIL.\n• c) Nascido no estrangeiro, de pai ou mãe brasileiros, REGISTRADO em repartição brasileira competente OU que venha a residir no Brasil e OPTE, após a maioridade, pela nacionalidade brasileira.\n## NATURALIZADO (art. 12, II)\n• Originários de países de língua portuguesa: 1 ano ininterrupto de residência + idoneidade moral.\n• Demais estrangeiros: mais de 15 anos ininterruptos de residência e sem condenação penal, desde que requeiram.\n## Cargos PRIVATIVOS de nato (§3º)\n• Presidente e Vice-Presidente da República; Presidente da Câmara e do Senado; Ministro do STF; carreira diplomática; OFICIAL DAS FORÇAS ARMADAS; Ministro de Estado da Defesa.\n## Diferenças\n• A lei não pode distinguir natos e naturalizados, salvo nos casos da própria CF (§2º).",
+  "lei": "Nascer no Brasil = nato (salvo pais estrangeiros a serviço do país deles). Oficial das Forças Armadas exige brasileiro nato.",
+  "pegadinhas": [
+   "Ministro do STJ ou do STM NÃO precisa ser nato.",
+   "Filho de brasileiro a serviço do Brasil, nascido fora, é nato.",
+   "Naturalização comum exige mais de 15 anos e nenhuma condenação."
+  ],
+  "faceis": [
+   {
+    "q": "Quem nasce no Brasil, filho de pais estrangeiros que estão aqui a turismo, é:",
+    "a": [
+     "Brasileiro nato.",
+     "Brasileiro naturalizado.",
+     "Estrangeiro.",
+     "Apátrida."
+    ],
+    "e": "Pelo critério do solo (art. 12, I, a), nasceu no Brasil e os pais não estavam a serviço de seu país: é brasileiro NATO."
+   },
+   {
+    "q": "É cargo PRIVATIVO de brasileiro nato:",
+    "a": [
+     "Oficial das Forças Armadas.",
+     "Senador.",
+     "Ministro do STJ.",
+     "Prefeito."
+    ],
+    "e": "Oficial das Forças Armadas está no rol do art. 12, §3º. Senador, ministro do STJ e prefeito podem ser naturalizados."
+   },
+   {
+    "q": "Filho de mãe brasileira que trabalhava na embaixada do Brasil na França, nascido em Paris, é:",
+    "a": [
+     "Brasileiro nato.",
+     "Francês, sem direito à nacionalidade brasileira.",
+     "Brasileiro naturalizado.",
+     "Brasileiro somente se morar 15 anos no Brasil."
+    ],
+    "e": "Art. 12, I, b: nascido no estrangeiro de mãe brasileira A SERVIÇO DO BRASIL é brasileiro nato."
+   }
+  ]
+ },
+ {
+  "id": "pm-dir-5",
+  "materia": "Noções de Direito e Direitos Humanos",
+  "titulo": "Administração pública e militares (arts. 37, 42 e 142)",
+  "match": {
+   "subjects": [
+    "Noções de Direito e Direitos Humanos",
+    "Direito Constitucional"
+   ],
+   "re": "art\\. ?37|art\\. ?42|art\\. ?142|administração pública|concurso público|sindica|greve|militar|forças armadas|cargo|LIMPE|legalidade"
+  },
+  "resumo": "## Art. 37 – princípios (LIMPE)\n• Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência (a eficiência veio com a EC 19/98).\n## Regras que caem\n• Concurso público para cargo efetivo; validade de ATÉ 2 anos, prorrogável UMA vez por igual período.\n• Durante o prazo do edital, o aprovado tem prioridade sobre novos concursados.\n• FUNÇÕES de confiança: só servidores efetivos. CARGOS em comissão: preenchidos também por servidores de carreira nos percentuais da lei. Ambos só para direção, chefia e assessoramento.\n• O servidor CIVIL tem direito de associação sindical e greve (nos termos de lei).\n• Vencimentos do Legislativo e do Judiciário não podem superar os do Executivo.\n• Publicidade dos órgãos: sem nomes ou imagens que caracterizem promoção pessoal.\n## Art. 42 – militares dos Estados\n• Membros das PM e CBM, instituições organizadas com base na HIERARQUIA e DISCIPLINA, são militares dos Estados, do DF e dos Territórios.\n• Aplica-se a eles o art. 37, XVI (acumulação de professor/saúde), com prevalência da atividade militar (EC 101/2019).\n## Art. 142 – regras aplicadas aos militares\n• PROIBIDAS a SINDICALIZAÇÃO e a GREVE.\n• Militar da ativa NÃO pode ser filiado a partido.\n• Não cabe HABEAS CORPUS contra punição disciplinar militar (cabe só para examinar a legalidade).\n• Militar da ativa que toma posse em cargo civil permanente é transferido para a RESERVA.",
+  "lei": "LIMPE + concurso de até 2 anos prorrogável uma vez. Ao militar: sem sindicato, sem greve e sem partido na ativa.",
+  "pegadinhas": [
+   "Direito de sindicalização do art. 37 é do servidor CIVIL.",
+   "O militar que assume cargo civil vai para a reserva; ele não perde o posto.",
+   "Prioridade do aprovado só DURANTE o prazo do edital."
+  ],
+  "faceis": [
+   {
+    "q": "São princípios expressos da Administração Pública no art. 37 da CF:",
+    "a": [
+     "Legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+     "Legalidade, hierarquia, disciplina, publicidade e eficiência.",
+     "Moralidade, razoabilidade, proporcionalidade e lealdade.",
+     "Eficiência, economia, sigilo, legalidade e impessoalidade."
+    ],
+    "e": "O caput do art. 37 traz o LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência."
+   },
+   {
+    "q": "O prazo de validade do concurso público é de:",
+    "a": [
+     "Até 2 anos, prorrogável uma vez por igual período.",
+     "5 anos, improrrogável.",
+     "1 ano, prorrogável indefinidamente.",
+     "Até 4 anos, prorrogável duas vezes."
+    ],
+    "e": "Art. 37, III: validade de até 2 anos, prorrogável UMA vez por igual período."
+   },
+   {
+    "q": "Segundo a CF, ao militar são:",
+    "a": [
+     "Proibidas a sindicalização e a greve.",
+     "Permitidas a sindicalização e a greve.",
+     "Permitida a greve, desde que avisada com 72 horas.",
+     "Permitida a sindicalização após 10 anos de serviço."
+    ],
+    "e": "Art. 142, §3º, IV, aplicado aos militares estaduais pelo art. 42: são PROIBIDAS a sindicalização e a greve."
+   }
+  ]
+ },
+ {
+  "id": "pm-dir-6",
+  "materia": "Noções de Direito e Direitos Humanos",
+  "titulo": "Segurança pública (art. 144) e Justiça Militar (art. 125)",
+  "match": {
+   "subjects": [
+    "Noções de Direito e Direitos Humanos",
+    "Direito Constitucional"
+   ],
+   "re": "art\\. ?144|art\\. ?125|segurança pública|polícia|bombeiro|justiça militar|guarda municipal|polícia penal"
+  },
+  "resumo": "## Órgãos e funções (art. 144)\n• POLÍCIA FEDERAL: infrações contra a União, tráfico interestadual e internacional, polícia marítima, aeroportuária e de fronteiras, polícia judiciária da União (exclusiva).\n• PRF: patrulhamento ostensivo das rodovias FEDERAIS.\n• POLÍCIA FERROVIÁRIA FEDERAL: ferrovias federais.\n• POLÍCIAS CIVIS: polícia judiciária e apuração de infrações penais, RESSALVADA a competência da União e EXCETO as militares.\n• POLÍCIAS MILITARES: POLÍCIA OSTENSIVA e PRESERVAÇÃO DA ORDEM PÚBLICA.\n• BOMBEIROS MILITARES: atividades de DEFESA CIVIL, além das previstas em lei.\n• POLÍCIAS PENAIS: segurança dos estabelecimentos penais.\n• PM e CBM: forças AUXILIARES e RESERVA DO EXÉRCITO, subordinadas aos GOVERNADORES.\n• Guardas municipais: proteção de bens, serviços e instalações do município.\n## Justiça Militar estadual (art. 125)\n• Criada por lei estadual, mediante proposta do TRIBUNAL DE JUSTIÇA. Tribunal de Justiça Militar próprio só onde o efetivo for SUPERIOR A 20 MIL (MG, SP e RS têm).\n• Julga os militares do Estado nos crimes militares e as ações contra atos disciplinares, RESSALVADA A COMPETÊNCIA DO JÚRI quando a vítima for CIVIL.\n• O juiz de direito julga SOZINHO os crimes militares contra civis e as ações disciplinares. O CONSELHO DE JUSTIÇA julga os demais crimes militares.",
+  "lei": "PM = polícia ostensiva + ordem pública. Polícia civil = polícia judiciária, exceto infrações militares. Militar que mata civil dolosamente vai a júri.",
+  "pegadinhas": [
+   "É reserva do EXÉRCITO, e não \"das Forças Armadas\".",
+   "20 mil integrantes (não 15 mil) para Tribunal de Justiça Militar.",
+   "A proposta de criação vem do Tribunal de Justiça, não do Governador."
+  ],
+  "faceis": [
+   {
+    "q": "Segundo o art. 144 da CF, cabem às polícias militares:",
+    "a": [
+     "A polícia ostensiva e a preservação da ordem pública.",
+     "A polícia judiciária e a apuração de infrações penais.",
+     "O patrulhamento das rodovias federais.",
+     "A segurança dos estabelecimentos penais."
+    ],
+    "e": "Art. 144, §5º: às PM cabem a polícia OSTENSIVA e a preservação da ORDEM PÚBLICA."
+   },
+   {
+    "q": "As polícias militares e os corpos de bombeiros militares são forças auxiliares e reserva:",
+    "a": [
+     "Do Exército.",
+     "Da Marinha.",
+     "Da Polícia Federal.",
+     "Do Ministério da Justiça."
+    ],
+    "e": "Art. 144, §6º: forças auxiliares e reserva do EXÉRCITO, subordinadas aos Governadores."
+   },
+   {
+    "q": "Um policial militar comete homicídio doloso contra um civil. Ele será julgado:",
+    "a": [
+     "Pelo Tribunal do Júri.",
+     "Pelo Conselho de Justiça Militar.",
+     "Pelo comandante do batalhão.",
+     "Pela Justiça Federal."
+    ],
+    "e": "Art. 125, §4º: fica ressalvada a competência do JÚRI quando a vítima for civil."
+   }
+  ]
+ },
+ {
+  "id": "pm-dir-7",
+  "materia": "Noções de Direito e Direitos Humanos",
+  "titulo": "Lei de Introdução às Normas do Direito Brasileiro (LINDB)",
+  "match": {
+   "subjects": [
+    "Noções de Direito e Direitos Humanos"
+   ],
+   "re": "LINDB|Lei de Introdução|Decreto- ?Lei nº? ?4\\.657"
+  },
+  "resumo": "## Vigência\n• Salvo disposição em contrário, a lei vigora no país 45 DIAS após publicada. No estrangeiro, 3 MESES (art. 1º).\n• O período entre a publicação e a vigência é a VACATIO LEGIS.\n• Correções a texto de lei já em vigor são consideradas LEI NOVA (art. 1º, §4º).\n## Revogação\n• Lei não temporária vigora até que outra a modifique ou revogue (art. 2º).\n• A lei posterior revoga a anterior quando declara expressamente, quando é incompatível ou quando regula inteiramente a matéria.\n• Lei nova com disposições gerais ou especiais a par das existentes NÃO revoga nem modifica a anterior.\n• Não há repristinação automática: a lei revogada não volta a valer porque a revogadora perdeu vigência (salvo disposição expressa).\n## Outros artigos que caem\n• Ninguém se escusa de cumprir a lei alegando que não a conhece (art. 3º).\n• Lei omissa: o juiz decide pela ANALOGIA, pelos COSTUMES e pelos PRINCÍPIOS GERAIS DE DIREITO (art. 4º).\n• Na aplicação, o juiz atende aos fins sociais e às exigências do bem comum (art. 5º).\n• A lei nova respeita o ATO JURÍDICO PERFEITO (já consumado), o DIREITO ADQUIRIDO e a COISA JULGADA (decisão sem recurso) (art. 6º).\n• Arts. 20 a 30 (incluídos em 2018): decisões devem considerar as consequências práticas; a MOTIVAÇÃO demonstra a necessidade e a adequação; regulamentos e súmulas administrativas vinculam o órgão até revisão (art. 30).",
+  "lei": "45 dias no Brasil, 3 meses no exterior. Lacuna: analogia, costumes e princípios gerais.",
+  "pegadinhas": [
+   "Ato jurídico perfeito ≠ coisa julgada.",
+   "\"Interpretação extensiva\" não está no art. 4º.",
+   "Correção de lei em vigor é lei nova."
+  ],
+  "faceis": [
+   {
+    "q": "Salvo disposição em contrário, a lei começa a vigorar no Brasil:",
+    "a": [
+     "45 dias após a publicação.",
+     "No dia da publicação.",
+     "90 dias após a publicação.",
+     "1 ano após a publicação."
+    ],
+    "e": "Art. 1º da LINDB: 45 dias depois de oficialmente publicada."
+   },
+   {
+    "q": "Quando a lei for omissa, o juiz decidirá de acordo com:",
+    "a": [
+     "A analogia, os costumes e os princípios gerais de direito.",
+     "A opinião pública.",
+     "A vontade do Ministério Público.",
+     "As leis de outros países, obrigatoriamente."
+    ],
+    "e": "Art. 4º da LINDB: analogia, costumes e princípios gerais de direito."
+   },
+   {
+    "q": "Segundo a LINDB, alegar que não conhece a lei:",
+    "a": [
+     "Não serve como desculpa para descumpri-la.",
+     "Isenta a pessoa de cumpri-la.",
+     "Reduz a pena pela metade.",
+     "Só vale para estrangeiros."
+    ],
+    "e": "Art. 3º: ninguém se escusa de cumprir a lei alegando que não a conhece."
+   }
+  ]
+ },
+ {
+  "id": "pm-dir-8",
+  "materia": "Noções de Direito e Direitos Humanos",
+  "titulo": "Declaração Universal e Convenção Americana de Direitos Humanos",
+  "match": {
+   "subjects": [
+    "Noções de Direito e Direitos Humanos",
+    "Direitos Humanos"
+   ],
+   "re": "Declaração Universal|DUDH|Convenção Americana|Pacto de S|San Jos|direitos humanos"
+  },
+  "resumo": "## Declaração Universal dos Direitos Humanos (ONU, 1948)\n• Todos nascem livres e iguais em dignidade e direitos (art. 1º).\n• Ninguém será submetido a tortura (art. 5º) nem arbitrariamente preso, detido ou exilado (art. 9º).\n• Presunção de inocência (art. 11). Vida privada sem interferências ARBITRÁRIAS (art. 12).\n• Direito de sair de qualquer país e voltar ao seu (art. 13). Asilo (art. 14). Casamento só com o livre e pleno consentimento (art. 16).\n• Liberdade de opinião e expressão (art. 19). Reunião pacífica (art. 20).\n• Instrução gratuita e OBRIGATÓRIA nos graus elementares; a superior, baseada no mérito (art. 26).\n• Deveres com a comunidade; limitações só pela lei, para respeitar direitos alheios, a moral, a ordem pública e o bem-estar (art. 29).\n• É uma DECLARAÇÃO: tem enorme força moral, mas não foi um tratado ratificado.\n## Convenção Americana (Pacto de São José, 1969)\n• Direito à vida; a pena de morte não pode ser restabelecida onde foi abolida (art. 4º).\n• Integridade pessoal; a pena não passa do condenado; processados separados dos condenados; menores em tribunal especializado; a pena tem por finalidade a REFORMA e a READAPTAÇÃO social (art. 5º).\n• Liberdade pessoal: ninguém será detido por dívidas, SALVO a ALIMENTAR (art. 7º). Por isso o STF proibiu a prisão do depositário infiel (Súmula Vinculante 25).\n• Preso levado SEM DEMORA a um juiz, base da audiência de custódia (art. 7.5).\n• Órgãos: COMISSÃO Interamericana (recebe petições de pessoas e ONGs) e CORTE Interamericana (julga casos levados pela Comissão ou pelos Estados).",
+  "lei": "Prisão civil por dívida: só a alimentar. Pena de morte abolida não volta. Finalidade da pena: reforma e readaptação social.",
+  "pegadinhas": [
+   "A DUDH fala em interferência ARBITRÁRIA, não em \"autorização policial\".",
+   "Indivíduo não aciona a Corte diretamente; peticiona à Comissão.",
+   "A Convenção admite restringir a reunião para proteger também a moral pública."
+  ],
+  "faceis": [
+   {
+    "q": "Segundo a Convenção Americana de Direitos Humanos, a prisão por dívida é permitida apenas em caso de:",
+    "a": [
+     "Inadimplemento de pensão alimentícia.",
+     "Depositário infiel.",
+     "Dívidas bancárias.",
+     "Impostos atrasados."
+    ],
+    "e": "Art. 7.7: ninguém será detido por dívidas, salvo inadimplemento de obrigação ALIMENTAR. A prisão do depositário infiel é ilícita (Súmula Vinculante 25)."
+   },
+   {
+    "q": "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em:",
+    "a": [
+     "1948.",
+     "1988.",
+     "1969.",
+     "1789."
+    ],
+    "e": "A DUDH é de 10/12/1948. 1969 é o ano da Convenção Americana, 1988 da CF e 1789 da Declaração francesa."
+   },
+   {
+    "q": "No sistema interamericano, quem recebe as petições de pessoas que tiveram direitos violados é a:",
+    "a": [
+     "Comissão Interamericana de Direitos Humanos.",
+     "Corte Interamericana de Direitos Humanos, diretamente.",
+     "Organização das Nações Unidas.",
+     "Corte Internacional de Justiça."
+    ],
+    "e": "O indivíduo peticiona à COMISSÃO. Só a Comissão e os Estados levam casos à Corte."
+   }
+  ]
+ }
+]

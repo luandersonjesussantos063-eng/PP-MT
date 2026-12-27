@@ -1,0 +1,405 @@
+[
+ {
+  "id": "pm-rlm-1",
+  "materia": "Raciocínio Lógico-Matemático",
+  "titulo": "Porcentagem, razão, proporção e regra de três",
+  "match": {
+   "subjects": [
+    "Raciocínio Lógico-Matemático",
+    "Estatística"
+   ],
+   "re": "%|porcent|razão|propor|regra de três|escala|aumento|desconto|funcionários|horas por dia|lucro"
+  },
+  "resumo": "## Porcentagem\n• x% de um valor = valor × x/100. 30% de 200 = 60.\n• Aumento de x%: multiplique por (1 + x/100). Desconto: por (1 − x/100).\n• Aumentos e descontos SUCESSIVOS se multiplicam: +40% e +10% = 1,4 × 1,1 = 1,54 (+54%). −20% e +20% = 0,96 (−4%).\n## Razão e proporção\n• Razão 3:5 = divida o total em 3 + 5 = 8 partes.\n• Grandezas diretamente proporcionais: uma dobra, a outra dobra. Inversas: uma dobra, a outra cai pela metade.\n## Regra de três composta (método do \"trabalho total\")\n• Multiplique tudo o que produz o trabalho: pessoas × horas × dias. Exemplo: 5 pessoas × 8 h = 40 pessoa-horas para 3.000 peças → 75 peças por pessoa-hora.\n• Monte a nova situação com o mesmo rendimento.\n## Escala\n• Escala 1:100.000 → 1 cm no mapa = 100.000 cm = 1 km.\n• Para passar de cm para km, divida por 100.000.",
+  "lei": "Porcentagens sucessivas: multiplique os fatores, nunca some.",
+  "pegadinhas": [
+   "−20% e +20% não voltam ao valor inicial.",
+   "Mais pessoas, menos dias: grandezas inversas.",
+   "Converta as unidades antes de calcular a escala."
+  ],
+  "faceis": [
+   {
+    "q": "Quanto é 25% de 480?",
+    "a": [
+     "120",
+     "100",
+     "96",
+     "140"
+    ],
+    "e": "25% = 1/4. 480 ÷ 4 = 120."
+   },
+   {
+    "q": "Um produto de R$ 200,00 teve aumento de 10% e, depois, mais 10%. O preço final é:",
+    "a": [
+     "R$ 242,00",
+     "R$ 240,00",
+     "R$ 220,00",
+     "R$ 244,00"
+    ],
+    "e": "Aumentos sucessivos se multiplicam: 200 × 1,1 × 1,1 = 242."
+   },
+   {
+    "q": "Em uma escala de 1:50.000, 4 cm no mapa correspondem a:",
+    "a": [
+     "2 km",
+     "20 km",
+     "200 m",
+     "4 km"
+    ],
+    "e": "4 × 50.000 = 200.000 cm = 2 km (divida por 100.000)."
+   }
+  ]
+ },
+ {
+  "id": "pm-rlm-2",
+  "materia": "Raciocínio Lógico-Matemático",
+  "titulo": "Lógica proposicional",
+  "match": {
+   "subjects": [
+    "Raciocínio Lógico-Matemático"
+   ],
+   "re": "proposi|verdadeir|negação|equivalente|se .*então|lógic|conclui|afirmação|todo|nenhum|algum"
+  },
+  "resumo": "## Conectivos e quando são verdadeiros\n• E (∧): só é verdadeiro se as DUAS partes forem verdadeiras.\n• OU (∨): só é falso se as DUAS partes forem falsas.\n• OU… OU (exclusivo): verdadeiro se SÓ UMA parte for verdadeira.\n• SE… ENTÃO (→): só é FALSO quando a primeira parte é V e a segunda é F (\"Vera Fischer\").\n• SE E SOMENTE SE (↔): verdadeiro quando as duas partes têm o mesmo valor.\n## Negações\n• Não (P e Q) = não P OU não Q.\n• Não (P ou Q) = não P E não Q.\n• Não (se P então Q) = P E não Q.\n• Não (TODO A é B) = ALGUM A NÃO é B. Não (NENHUM A é B) = ALGUM A é B.\n## Equivalências do condicional\n• Se P então Q ≡ Se não Q então não P (contrapositiva).\n• Se P então Q ≡ não P ou Q.\n## Dedução (modus tollens)\n• \"Se estudou, passou\" + \"não passou\" → \"não estudou\".",
+  "lei": "O condicional só é falso em V → F. Negação de \"todo\" é \"algum… não\".",
+  "pegadinhas": [
+   "\"Nenhum\" NÃO é a negação de \"todo\".",
+   "Inverter o condicional (Q → P) não é equivalente.",
+   "\"Ou… ou\" não admite as duas partes verdadeiras."
+  ],
+  "faceis": [
+   {
+    "q": "A negação de \"Todo policial é disciplinado\" é:",
+    "a": [
+     "Algum policial não é disciplinado.",
+     "Nenhum policial é disciplinado.",
+     "Todo policial é indisciplinado.",
+     "Algum policial é disciplinado."
+    ],
+    "e": "Negação de TODO é ALGUM… NÃO: basta um policial não ser disciplinado para a frase ser falsa."
+   },
+   {
+    "q": "A proposição \"Se chove, então a rua molha\" é FALSA quando:",
+    "a": [
+     "Chove e a rua não molha.",
+     "Não chove e a rua molha.",
+     "Não chove e a rua não molha.",
+     "Chove e a rua molha."
+    ],
+    "e": "O condicional só é falso quando a primeira parte é verdadeira e a segunda é falsa (V → F)."
+   },
+   {
+    "q": "Sabe-se que: \"Se o soldado estudou, então foi aprovado.\" O soldado NÃO foi aprovado. Conclui-se que:",
+    "a": [
+     "O soldado não estudou.",
+     "O soldado estudou.",
+     "O soldado foi aprovado.",
+     "Nada se pode concluir."
+    ],
+    "e": "É o modus tollens: se a consequência é falsa, a causa também é falsa. Não aprovado → não estudou."
+   }
+  ]
+ },
+ {
+  "id": "pm-rlm-3",
+  "materia": "Raciocínio Lógico-Matemático",
+  "titulo": "Conjuntos, contagem e probabilidade",
+  "match": {
+   "subjects": [
+    "Raciocínio Lógico-Matemático",
+    "Estatística"
+   ],
+   "re": "conjunto|ambos|ambas|nenhum|probabilidade|chance|sortead|dado|moeda|urna|maneiras|formas|combina|arranjo|permuta|algarismos"
+  },
+  "resumo": "## Conjuntos (diagrama de Venn)\n• n(A ∪ B) = n(A) + n(B) − n(A ∩ B).\n• Se há quem não está em nenhum: total = n(A ∪ B) + nenhum.\n• Com três conjuntos, comece pelo centro (os que estão nos três) e vá para fora.\n## Princípio fundamental da contagem\n• Etapas independentes: MULTIPLIQUE as possibilidades. 3 camisas × 2 calças = 6 combinações.\n• A ORDEM importa (funções diferentes, senha, pódio)? É ARRANJO: A(n,p) = n!/(n−p)!\n• A ordem NÃO importa (grupo, comissão)? É COMBINAÇÃO: C(n,p) = n!/[p!(n−p)!].\n• Todos em fila: PERMUTAÇÃO, n!.\n• Números de 3 algarismos distintos: 9 × 9 × 8 = 648 (o primeiro não pode ser zero).\n## Probabilidade\n• P = casos favoráveis ÷ casos possíveis.\n• P(não A) = 1 − P(A).\n• Eventos em sequência (\"e\"): multiplique. Sem reposição, o total diminui a cada retirada.\n• Condicional: o espaço amostral é reduzido ao que já se sabe.",
+  "lei": "Ordem importa → arranjo; não importa → combinação. Probabilidade = favoráveis ÷ possíveis.",
+  "pegadinhas": [
+   "Comissão (ordem não importa) x chapa com cargos (ordem importa).",
+   "Sem reposição muda o denominador.",
+   "Não esqueça os que não estão em nenhum conjunto."
+  ],
+  "faceis": [
+   {
+    "q": "Em um grupo de 30 policiais, 18 sabem dirigir moto, 15 sabem dirigir caminhão e 5 não sabem dirigir nenhum dos dois. Quantos sabem dirigir os dois?",
+    "a": [
+     "8",
+     "3",
+     "10",
+     "5"
+    ],
+    "e": "Sabem pelo menos um: 30 − 5 = 25. Então 25 = 18 + 15 − x, e x = 8."
+   },
+   {
+    "q": "Lançando uma moeda e um dado comuns, o número de resultados possíveis é:",
+    "a": [
+     "12",
+     "8",
+     "6",
+     "36"
+    ],
+    "e": "Princípio multiplicativo: 2 (moeda) × 6 (dado) = 12."
+   },
+   {
+    "q": "Em uma urna há 4 bolas verdes e 6 azuis. Retirando uma ao acaso, a probabilidade de sair verde é:",
+    "a": [
+     "40%",
+     "60%",
+     "25%",
+     "4%"
+    ],
+    "e": "4 favoráveis em 10 possíveis: 4/10 = 40%."
+   }
+  ]
+ },
+ {
+  "id": "pm-rlm-4",
+  "materia": "Raciocínio Lógico-Matemático",
+  "titulo": "Sequências, PA e PG",
+  "match": {
+   "subjects": [
+    "Raciocínio Lógico-Matemático"
+   ],
+   "re": "sequência|termo|progressão|\\bPA\\b|\\bPG\\b|dobro"
+  },
+  "resumo": "## Sequências lógicas\n• Procure o padrão entre termos vizinhos: soma constante, multiplicação, diferença que cresce (+2, +3, +4…) ou \"dobro mais 1\".\n## Progressão Aritmética (PA): soma uma razão r\n• Termo geral: aₙ = a₁ + (n − 1)·r.\n• Soma dos n termos: Sₙ = (a₁ + aₙ)·n ÷ 2.\n• Três termos em PA: use x − r, x, x + r.\n## Progressão Geométrica (PG): multiplica uma razão q\n• Termo geral: aₙ = a₁·q^(n−1).\n• Soma: Sₙ = a₁·(qⁿ − 1)/(q − 1).\n## Dica de prova\n• Do 1º ao 15º termo há 14 \"pulos\", não 15.\n• Conte os anos com cuidado: de 2024 a 2033 são 10 anos.",
+  "lei": "PA: aₙ = a₁ + (n−1)r. PG: aₙ = a₁·q^(n−1).",
+  "pegadinhas": [
+   "Esquecer o (n − 1) no termo geral.",
+   "Contar errado os anos ou termos de um intervalo.",
+   "Confundir PA (soma) com PG (multiplica)."
+  ],
+  "faceis": [
+   {
+    "q": "Qual o próximo termo da sequência 5, 9, 13, 17, …?",
+    "a": [
+     "21",
+     "20",
+     "22",
+     "25"
+    ],
+    "e": "PA de razão 4: 17 + 4 = 21."
+   },
+   {
+    "q": "Qual o próximo termo da sequência 3, 6, 12, 24, …?",
+    "a": [
+     "48",
+     "36",
+     "30",
+     "27"
+    ],
+    "e": "PG de razão 2: cada termo é o dobro do anterior, então 24 × 2 = 48."
+   },
+   {
+    "q": "Em uma PA, a₁ = 10 e a razão é 5. O 10º termo é:",
+    "a": [
+     "55",
+     "60",
+     "50",
+     "45"
+    ],
+    "e": "a₁₀ = 10 + (10 − 1) × 5 = 10 + 45 = 55."
+   }
+  ]
+ },
+ {
+  "id": "pm-rlm-5",
+  "materia": "Raciocínio Lógico-Matemático",
+  "titulo": "Estatística básica: média, moda, mediana e gráficos",
+  "match": {
+   "subjects": [
+    "Raciocínio Lógico-Matemático",
+    "Estatística"
+   ],
+   "re": "média|moda|mediana|desvio|frequência|gráfico|tabela|amostra|população|variável"
+  },
+  "resumo": "## Medidas de tendência central\n• MÉDIA: soma ÷ quantidade. Ponderada: soma de (valor × peso) ÷ soma dos pesos.\n• MODA: o valor que mais aparece (pode haver mais de uma ou nenhuma).\n• MEDIANA: o valor do MEIO com os dados ORDENADOS. Se a quantidade for par, é a média dos dois centrais.\n## Dispersão\n• DESVIO-PADRÃO: quanto os dados se afastam da média. Perto de zero = conjunto homogêneo.\n## Conceitos\n• POPULAÇÃO: todos os elementos. AMOSTRA: parte deles. AMOSTRAGEM: a técnica de escolha.\n• Variável QUALITATIVA: categoria (escolaridade, cor). QUANTITATIVA DISCRETA: contagem (número de filhos). CONTÍNUA: medida (altura, litros).\n## Tabelas e gráficos\n• fi = frequência absoluta; fr% = relativa; fac = acumulada.\n• Variação percentual = (novo − antigo) ÷ antigo × 100.",
+  "lei": "Mediana só depois de ORDENAR os dados.",
+  "pegadinhas": [
+   "Calcular a mediana sem ordenar.",
+   "Maior variação absoluta ≠ maior variação percentual.",
+   "Escolaridade é qualitativa (ordinal), não quantitativa."
+  ],
+  "faceis": [
+   {
+    "q": "A média aritmética de 6, 8 e 10 é:",
+    "a": [
+     "8",
+     "24",
+     "9",
+     "7"
+    ],
+    "e": "(6 + 8 + 10) ÷ 3 = 24 ÷ 3 = 8."
+   },
+   {
+    "q": "A moda do conjunto 2, 3, 3, 5, 7, 3, 9 é:",
+    "a": [
+     "3",
+     "5",
+     "7",
+     "9"
+    ],
+    "e": "MODA é o valor que mais se repete: o 3 aparece três vezes."
+   },
+   {
+    "q": "A mediana do conjunto 9, 1, 5, 7, 3 é:",
+    "a": [
+     "5",
+     "7",
+     "3",
+     "9"
+    ],
+    "e": "Ordenando: 1, 3, 5, 7, 9. O valor do meio é 5."
+   }
+  ]
+ },
+ {
+  "id": "pm-rlm-6",
+  "materia": "Raciocínio Lógico-Matemático",
+  "titulo": "Geometria: áreas, volumes e equações",
+  "match": {
+   "subjects": [
+    "Raciocínio Lógico-Matemático"
+   ],
+   "re": "área|volume|metros|cm|raio|círculo|cilindro|esfera|quadrado|retângul|triângul|paralelepípedo|equação|função|lucro|preço"
+  },
+  "resumo": "## Áreas\n• Retângulo: base × altura. Quadrado: lado².\n• Triângulo: base × altura ÷ 2.\n• Círculo: π·r². Comprimento da circunferência: 2·π·r.\n## Volumes\n• Paralelepípedo: a × b × c. Cubo: aresta³.\n• Cilindro: π·r²·h. Esfera: (4/3)·π·r³.\n• 1 m³ = 1.000 litros.\n## Equações e problemas\n• Monte a equação com o que o problema dá. Exemplo: 3 latas + 1 lata = R$ 6 → 3x + y = 6.\n• Sistemas: some ou subtraia as equações para eliminar uma incógnita.\n• Equação do 2º grau: Δ = b² − 4ac; x = (−b ± √Δ) ÷ 2a. Para L(x) ≥ 0 com a < 0, a solução fica ENTRE as raízes.",
+  "lei": "Área é sempre em unidade ao quadrado (m²); volume em unidade ao cubo (m³).",
+  "pegadinhas": [
+   "Esquecer de dividir por 2 a área do triângulo.",
+   "Misturar centímetros e metros.",
+   "Usar o diâmetro no lugar do raio."
+  ],
+  "faceis": [
+   {
+    "q": "Um quarto retangular mede 4 m por 3 m. Sua área é:",
+    "a": [
+     "12 m²",
+     "7 m²",
+     "14 m²",
+     "24 m²"
+    ],
+    "e": "Área do retângulo = base × altura = 4 × 3 = 12 m²."
+   },
+   {
+    "q": "Uma caixa d'água tem 2 m × 1 m × 1 m. Sua capacidade, em litros, é:",
+    "a": [
+     "2.000 litros",
+     "200 litros",
+     "20 litros",
+     "20.000 litros"
+    ],
+    "e": "Volume = 2 × 1 × 1 = 2 m³. Como 1 m³ = 1.000 L, são 2.000 litros."
+   },
+   {
+    "q": "Se 2x + 6 = 20, então x vale:",
+    "a": [
+     "7",
+     "13",
+     "10",
+     "8"
+    ],
+    "e": "2x = 20 − 6 = 14, então x = 7."
+   }
+  ]
+ },
+ {
+  "id": "pm-ing-1",
+  "materia": "Inglês",
+  "titulo": "Leitura de textos em inglês",
+  "match": {
+   "subjects": [
+    "Inglês"
+   ],
+   "re": "."
+  },
+  "resumo": "## Estratégia de leitura (skimming e scanning)\n• Leia o TÍTULO e a FONTE: dizem o assunto e o tipo de texto.\n• Leia as perguntas antes; depois procure no texto só o trecho que responde.\n• Use as COGNATAS (police, violent, crime, statistics) e ignore as palavras que não conhece se o resto da frase já dá o sentido.\n## Falsos cognatos que mais caem\n• Actually = na verdade. Attend = comparecer. Pretend = fingir. Push = empurrar.\n• Library = biblioteca. Parents = pais. Exquisite = requintado. Sensible = sensato.\n## Conectivos\n• Adição: and, also, moreover, furthermore. Contraste: but, however, although, while.\n• Causa: because, since, as, due to. Conclusão: so, therefore, thus.\n## Verbos\n• Passado regular: -ed (arrested). Presente perfeito: have/has + particípio (has decreased).\n• Voz passiva: to be + particípio (was arrested = foi preso).\n• Modais: must (obrigação), should (conselho), can (capacidade/permissão), may/might (possibilidade).\n## Palavras de quantidade e tendência\n• Increase/rise = aumentar. Decrease/drop/decline/fall = diminuir. Down 0.5% = caiu 0,5%.",
+  "lei": "Não traduza o texto inteiro: localize a informação pedida e confira se a alternativa diz exatamente a mesma coisa.",
+  "pegadinhas": [
+   "Alternativa com \"apenas\" ou \"exclusivamente\" que o texto não diz.",
+   "Falsos cognatos (attend, actually).",
+   "Confundir increase (subiu) com decrease (caiu)."
+  ],
+  "faceis": [
+   {
+    "q": "Na frase \"Crime decreased last year\", o verbo \"decreased\" significa:",
+    "a": [
+     "Diminuiu.",
+     "Aumentou.",
+     "Permaneceu igual.",
+     "Foi registrado."
+    ],
+    "e": "\"Decrease\" = diminuir. O oposto é \"increase\" (aumentar)."
+   },
+   {
+    "q": "A palavra \"actually\" significa:",
+    "a": [
+     "Na verdade.",
+     "Atualmente.",
+     "Rapidamente.",
+     "Felizmente."
+    ],
+    "e": "Falso cognato: \"actually\" = na verdade. \"Atualmente\" é \"currently\" ou \"nowadays\"."
+   },
+   {
+    "q": "Em \"The suspect was arrested\", a forma \"was arrested\" indica:",
+    "a": [
+     "Voz passiva no passado: foi preso.",
+     "Futuro: será preso.",
+     "Voz ativa no presente: prende.",
+     "Pedido: prenda-o."
+    ],
+    "e": "To be no passado (was) + particípio (arrested) = voz passiva: \"o suspeito FOI PRESO\"."
+   }
+  ]
+ },
+ {
+  "id": "pm-lit-1",
+  "materia": "Literatura",
+  "titulo": "Literatura: como estudar as obras do edital",
+  "match": {
+   "subjects": [
+    "Literatura"
+   ],
+   "re": "."
+  },
+  "resumo": "## O que a banca cobra\n• Enredo e sequência dos fatos, características das personagens, tipo de narrador, espaço e tempo, temas centrais e o sentido de palavras e trechos no contexto.\n• As obras mudam a cada edital: confira a lista do edital de Soldado e leia as obras COMPLETAS, não só resumos.\n## Roteiro para cada obra\n• Faça uma ficha: autor e escola literária, narrador (1ª ou 3ª pessoa, onisciente?), personagens principais com 2 ou 3 traços cada, espaço, tempo e 5 acontecimentos-chave em ordem.\n• Anote frases marcantes e o que revelam sobre a personagem.\n## Obras que já caíram\n• \"Memórias Póstumas de Brás Cubas\" (Machado de Assis): narrador DEFUNTO AUTOR, ironia, pessimismo.\n• \"Triste Fim de Policarpo Quaresma\" (Lima Barreto): patriotismo ingênuo e desilusão.\n• \"Campo Geral\" (Guimarães Rosa): infância de Miguilim no sertão, miopia como metáfora, linguagem inventiva.\n• \"Vidas Secas\" (Graciliano Ramos): seca, opressão, falta de linguagem; capítulos quase independentes.\n## Escolas que ajudam\n• Realismo: crítica social e ironia (Machado). Pré-Modernismo: Brasil real (Lima Barreto). Regionalismo de 30: o sertão e a seca (Graciliano). Terceira fase modernista: invenção da linguagem (Rosa).",
+  "lei": "Em literatura, detalhe trocado (nome, ordem dos fatos, quem fez o quê) é a pegadinha mais comum.",
+  "pegadinhas": [
+   "Brás Cubas é \"defunto autor\", não \"autor defunto\".",
+   "Inverter traços de personagens (o menino mais novo x o mais velho em Vidas Secas).",
+   "Atribuir a uma personagem a fala de outra."
+  ],
+  "faceis": [
+   {
+    "q": "O narrador de \"Memórias Póstumas de Brás Cubas\" conta a história:",
+    "a": [
+     "Depois de morto, como \"defunto autor\".",
+     "Como um observador que não participa da história.",
+     "Por meio de cartas de outros personagens.",
+     "Antes de nascer."
+    ],
+    "e": "Brás Cubas narra depois de morrer: ele se define como \"defunto autor\". Essa posição permite franqueza e ironia."
+   },
+   {
+    "q": "Em \"Vidas Secas\", o tema central é:",
+    "a": [
+     "A seca e a opressão vividas por uma família de retirantes.",
+     "A vida luxuosa da elite carioca.",
+     "A guerra no sul do país.",
+     "A rotina de um quartel militar."
+    ],
+    "e": "Graciliano Ramos retrata Fabiano, Sinha Vitória, os filhos e a cachorra Baleia diante da seca e da opressão social."
+   },
+   {
+    "q": "O narrador em 3ª pessoa que conhece os pensamentos e sentimentos das personagens é chamado de:",
+    "a": [
+     "Onisciente.",
+     "Narrador-personagem.",
+     "Narrador testemunha em 1ª pessoa.",
+     "Eu lírico."
+    ],
+    "e": "O narrador ONISCIENTE \"sabe tudo\", inclusive o que as personagens pensam e sentem."
+   }
+  ]
+ }
+]
