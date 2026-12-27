@@ -1,7 +1,10 @@
 /* Missão Farda 3 — progresso local, estudo gradual e provas PMMG/PCMG por perfil. */
 "use strict";
 (function(){
-const BASE=window.EXAM_BANK,C=window.MFCore,PC=window.PCMG_BANK||{exams:{},questions:[]};
+const C=window.MFCore,IN=window.MF_INEDITAS||{exams:{},questions:[]},CM=window.MF_COMENTARIOS||{};
+const mergeBank=(b,pre)=>b?{...b,exams:{...b.exams,...Object.fromEntries(Object.entries(IN.exams).filter(([k])=>k.startsWith(pre)))},questions:[...b.questions,...IN.questions.filter(q=>q.exam.startsWith(pre))]}:b;
+const BASE=mergeBank(window.EXAM_BANK,'pmmg'),PC=mergeBank(window.PCMG_BANK||{exams:{},questions:[]},'pcmg');
+const commentOf=q=>q.comment||CM[q.id]||'';
 let DB=BASE;
 if(!DB||!C){document.body.textContent="Não foi possível carregar o banco de provas. Atualize a página com internet.";return;}
 const ALL={exams:{...BASE.exams,...PC.exams},questions:[...BASE.questions,...PC.questions]};
@@ -66,6 +69,7 @@ function chooseProfile(id){
  performancePanel='general';$('performance-filter-name').value='';
  if(save())try{if(!read(PROFILEKEY))localStorage.setItem(PROFILEKEY,JSON.stringify(id));}catch{}
  $("active-profile-name").textContent=PROFILES[id];
+ brand(id);
  $("active-profile-avatar").src="./avatares/"+id+".webp";$("active-profile-avatar").hidden=false;
  document.querySelectorAll("[data-profile]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.profile===id)));
  $("profile-picker").hidden=true;$("main").inert=false;
@@ -74,6 +78,12 @@ function chooseProfile(id){
  renderHome();renderTraining();renderPath();renderInsights();show("home");
  $("switch-profile").focus();
  syncClient?.start(id);updateSyncCode();if(state.session&&!state.session.finished)timerStart();
+}
+function brand(id){
+ const both=id==='jackeline';
+ const sub=document.querySelector('.logo small');if(sub)sub.textContent=both?'PMMG SOLDADO · PCMG INVESTIGADOR':'TRILHA PMMG · SOLDADO';
+ const foot=$('footer-target');if(foot)foot.textContent=both?'para a PMMG e a PCMG':'para a PMMG';
+ const pt=$('path-title');if(pt)pt.textContent=both?'Trilha de preparação: Soldado PMMG e Investigador PCMG':'Trilha de preparação para Soldado';
 }
 function updateSyncCode(){const code=syncClient?.getCode();$("sync-code").value=code||"";$("sync-connect-code").value="";}
 function initSync(){
@@ -103,7 +113,8 @@ function renderLegacySettings(){
 }
 function openProfiles(){
  $("profile-picker").hidden=false;$("main").inert=true;
- const legacy=read(LEGACYKEY)||read("missao-farda-pmmg-progress-v1");
+ const lg=read(LEGACYKEY),old=read("missao-farda-pmmg-progress-v1");
+ const legacy=(lg&&((lg.events||[]).length||Object.keys(lg.progress||{}).length))||(old&&typeof old==='object'&&Object.keys(old).length);
  $("profile-migration-note").hidden=!!read(PROFILEKEY)||!legacy;
  $("profile-cancel").hidden=!activeProfile;
  $("profile-luanderson").focus();
@@ -139,9 +150,9 @@ function meter(id,percentage){$(id).style.width=Math.max(0,Math.min(100,percenta
 function weekGrid(target){const activity=C.weeklyActivity(state.events,DAY),names=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];target.replaceChildren();activity.forEach(d=>{const date=new Date(d.day+"T12:00:00Z"),box=el("div","week-day");const b=add(box,"b",d.count?"done":"",d.count?String(d.count):"·");b.title=d.count+" tentativa(s) em "+d.day;add(box,"small","",names[date.getUTCDay()]);target.appendChild(box);});}
 function upcoming(){
  $('registration-title').textContent=activeProfile==='jackeline'?'Seu foco: Soldado PMMG + Investigador PCMG.':'Seu foco agora é Soldado da PMMG.';
- $('registration-subtitle').textContent=activeProfile==='jackeline'?'Provas de Investigador PCMG de 2021 e 2025 junto ao acervo PMMG. Escolha qual polícia estudar no início. Na aba Estudar, você também pode escolher uma edição.':'214 questões reais da PMMG: acervo principal de 2018, 2021, 2023 e 2024 e 34 selecionadas de 2015 e 2017.';
+ $('registration-subtitle').textContent=activeProfile==='jackeline'?'Provas de Investigador PCMG de 2021 e 2025, inéditas no estilo FGV e o acervo PMMG. Escolha qual polícia estudar no início. Na aba Estudar, você também pode escolher uma edição.':(()=>{const r=DB.questions.filter(q=>!DB.exams[q.exam]?.original).length,n=DB.questions.length-r;return r+' questões de provas reais da PMMG (2015 a 2024)'+(n?' e '+n+' inéditas no estilo da banca CRS':'')+', todas com gabarito.'})();
  document.querySelector('label[for="exam"]').textContent=activeProfile==='jackeline'?'Prova ou treino misto':'Edição da PMMG';
- $("days-left").textContent=activeProfile==='jackeline'?'Confira os próximos editais PMMG e PCMG':'Confira o próximo edital no CRS/PMMG';$("path-days").textContent="A confirmar";}
+ $("days-left").textContent=activeProfile==='jackeline'?'Confira os próximos editais PMMG e PCMG':'Confira o próximo edital no CRS/PMMG';const pd=examDates()[activeProfile==='jackeline'?'pcmg':'pmmg'];$("path-days").textContent=pd?Math.max(0,C.daysBetween(DAY,pd))+' dias':'A confirmar';}
 function getWeeklyCount(){return new Set(C.weeklyActivity(state.events,DAY).filter(x=>x.count).map(x=>x.day)).size;}
 function renderHome(){
  const events=totalEvents(),score=C.score(events,DB.questions),seen=C.progressCount(state.progress,DB.questions,DAY),week=getWeeklyCount();
@@ -170,16 +181,32 @@ function renderHome(){
  $("week-tip").textContent="Sugestão de hoje: "+C.nextSubject(DAY)+". Você pode mudar de matéria sempre que precisar.";
  weekGrid($("week-calendar"));upcoming();
  const chosen=Number(state.settings.goal)||5;
+ const today=events.filter(e=>e.day===DAY).length;
+ if(!ongoing&&today>=chosen){$("greeting").textContent="Meta de hoje cumprida ✓";$("daily-copy").textContent="Você resolveu "+today+" questões hoje. Se quiser, faça mais um bloco ou revise seus erros.";if(activeProfile!=='jackeline')$("daily-start").textContent="Fazer mais um bloco";}
+ renderCountdown();
  document.querySelectorAll("[data-goal]").forEach(b=>{const active=+b.dataset.goal===chosen;b.classList.toggle("selected",active);b.setAttribute("aria-pressed",String(active));});
+}
+function examDates(){return state.settings.examDates||(state.settings.examDates={})}
+function renderCountdown(){
+ const box=$('exam-countdown');if(!box)return;box.replaceChildren();
+ const list=activeProfile==='jackeline'?[['pmmg','PMMG'],['pcmg','PCMG']]:[['pmmg','PMMG']];
+ for(const [k,label] of list){
+  const d=examDates()[k],row=add(box,'div','countdown-row');
+  if(d){const n=C.daysBetween(DAY,d);add(row,'strong','',n>0?'Faltam '+n+' dia'+(n>1?'s':'')+' para a prova '+label:n===0?'Hoje é a prova '+label+'. Boa prova!':'Prova '+label+' já passou');add(row,'small','',d.split('-').reverse().join('/'));}
+  else add(row,'span','','Prova '+label+': data ainda não definida');
+  const inp=el('input');inp.type='date';inp.value=d||'';inp.min=DAY;inp.setAttribute('aria-label','Data da prova '+label);inp.className='countdown-date';
+  inp.addEventListener('change',()=>{if(inp.value)examDates()[k]=inp.value;else delete examDates()[k];save();renderHome();upcoming();});
+  const lab=el('label','countdown-edit',d?'alterar':'informar data');lab.appendChild(inp);row.appendChild(lab);
+ }
 }
 function renderSources(){
  const selection=$('exam').value,mixed=selection==='all',grouped=['pcmg','pmmg'].includes(selection),combined=mixed||grouped;
  const exam=DB.exams[$("exam").value]||DB.exams.pmmg2024;
- const full=$('mode').querySelector('[value="full"]');full.disabled=combined||!!exam.complementary;full.hidden=combined||!!exam.complementary;
- if((combined||exam.complementary)&&$('mode').value==='full')$('mode').value='daily';
+ const full=$('mode').querySelector('[value="full"]');full.disabled=combined||!!exam.complementary||!!exam.original;full.hidden=full.disabled;
+ if((combined||exam.complementary||exam.original)&&$('mode').value==='full')$('mode').value='daily';
  $('exam-selection-note').hidden=combined||!exam.complementary;$('exam-selection-note').textContent=exam.complementary?exam.includedCount+' questões selecionadas de '+exam.originalTotal+'. Treino complementar; não é a prova completa. Gabarito publicado na época, sem confirmação da versão após recursos.':'';
  $("exam-note").textContent=grouped?(selection==='pcmg'?"Somente Polícia Civil · Investigador. Provas de 2021 e 2025.":"Somente Polícia Militar · Soldado. Questões do acervo PMMG.")+" Para simulado completo e PDFs, escolha uma edição.":mixed?"Treino misto de PMMG e PCMG — Investigador. Cada questão identifica sua prova de origem. Para simulado completo e PDFs, escolha uma edição.":exam.note;
- $("paper-link").hidden=combined;$("key-link").hidden=combined;$("paper-link").href=exam.source;
+ $("paper-link").hidden=combined||!!exam.original;$("key-link").hidden=combined||!!exam.original;$("paper-link").href=exam.source;
  $("paper-link").textContent="PDF da prova original ↗";
  $("key-link").href=exam.keySource||exam.source;
 }
@@ -219,7 +246,7 @@ async function sessionNew(options={}){
  const grading=kind==="full"||kind==="diagnostic"?"exam":options.grading||$("grading").value;
  const exam=kind==="diagnostic"?(activeProfile==='jackeline'?'all':'pmmg2024'):options.exam||$("exam").value||"pmmg2024";
  if(!['all','pmmg',...(activeProfile==='jackeline'?['pcmg']:[])].includes(exam)&&!Object.hasOwn(DB.exams,exam))return;
- if(kind==='full'&&(['all','pcmg','pmmg'].includes(exam)||DB.exams[exam]?.complementary)){toast('Esta edição contém um recorte complementar. Escolha um treino de questões selecionadas.');return;}
+ if(kind==='full'&&(['all','pcmg','pmmg'].includes(exam)||DB.exams[exam]?.complementary||DB.exams[exam]?.original)){toast('Esta edição contém um recorte complementar. Escolha um treino de questões selecionadas.');return;}
  const subject=kind==="diagnostic"||kind==="full"?"all":options.subject||$("subject").value||"all";
  const count=kind==="diagnostic"?10:kind==="full"?DB.questions.filter(q=>q.exam===exam).length:Number(options.count||$("quantity").value||5);
  const candidates=kind==='favorites'?DB.questions.filter(q=>(state.settings.favorites||[]).includes(q.id)):kind==='mistakes'?outstandingMistakes():DB.questions;
@@ -297,11 +324,11 @@ function renderQuestion(){
  s.index=Math.max(0,Math.min(items.length-1,Number(s.index)||0));
  const q=items[s.index],info=DB.exams[q.exam],chosen=s.picks[q.id]||"",graded=!!s.checked[q.id]&&s.grading==="practice"||!!s.finished;
  const moved=area.dataset.question!==q.id;area.dataset.question=q.id;
- $("question-chip").textContent=(info.contest||"PMMG")+" "+info.year+" · "+(info.complementary?'Treino complementar':info.board);
+ $("question-chip").textContent=info.original?(info.contest||"PMMG")+" · QUESTÃO INÉDITA":(info.contest||"PMMG")+" "+info.year+" · "+(info.complementary?'Treino complementar':info.board);$("question-chip").classList.toggle('inedita',!!info.original);
  $("question-counter").textContent=(s.reviewIds&&s.reviewing?'Erros · ':'')+(s.index+1)+" / "+items.length;
- $("question-meta").textContent=C.subjectGroup(q)+" · questão original nº "+q.number+" · "+(info.type||"caderno original");
+ $("question-meta").textContent=info.original?C.subjectGroup(q)+(q.topic?" · "+q.topic:"")+" · "+info.type:C.subjectGroup(q)+" · questão original nº "+q.number+" · "+(info.type||"caderno original");
  meter("quiz-meter",percent(items.filter(x=>s.checked[x.id]).length,items.length));
- const title=add(area,"h2","question-title","Questão "+q.number+" — "+C.subjectGroup(q));
+ const title=add(area,"h2","question-title",(info.original?"Inédita "+q.number:"Questão "+q.number)+" — "+C.subjectGroup(q));
  title.tabIndex=-1;
  add(area,"p","actual-question",q.text||"Enunciado em revisão.");
  function sourceImages(paths,label,opened){
@@ -319,7 +346,7 @@ function renderQuestion(){
  const tools=add(area,'div','legacy-question-tools');
  const favorites=state.settings.favorites||(state.settings.favorites=[]);
  tools.appendChild(button(favorites.includes(q.id)?'★ Favorita':'☆ Salvar', 'outline',()=>{const i=favorites.indexOf(q.id);if(i<0)favorites.push(q.id);else favorites.splice(i,1);save();renderQuestion()}));
- if(s.grading==='practice'||s.finished)tools.appendChild(button('💡 Entender o conteúdo','outline',()=>window.MFAccount.help(q.id,'base',chosen)));
+ if((s.grading==='practice'||s.finished)&&!info.original)tools.appendChild(button('💡 Entender o conteúdo','outline',()=>window.MFAccount.help(q.id,'base',chosen)));
  if(!window.MFAccount.localGuest&&graded&&chosen&&chosen!==q.key&&!q.annulled)tools.appendChild(button('Explicar meu erro com IA','outline',()=>window.MFAccount.help(q.id,'ai',chosen)));
  add(area,"h3","subheading",graded?"Alternativas e correção":"Marque sua resposta (A a "+Object.keys(q.options).at(-1)+")");
  add(area,"p","swipe-hint","Deslize uma alternativa para o lado para riscá-la. Repita para desfazer.");
@@ -361,21 +388,23 @@ function renderQuestion(){
  if(q.annulled){add(f,"strong","","Anulada no gabarito definitivo");add(f,"p","","Não conta como acerto nem erro. Continue estudando as demais questões.");}
  else if(!q.key){add(f,"strong","","Resposta registrada");add(f,"p","","Ainda não há gabarito definitivo conferido nesta versão. Sua escolha não será contada como erro nem acerto.");}
  else {
- add(f,"strong","",chosen===q.key?"✓ Você acertou!":"Gabarito oficial: alternativa "+q.key);
- add(f,'p','correct-answer','Resposta do gabarito: '+q.key+'. '+q.options[q.key]);
- if(info.complementary)add(f,'p','fine','Gabarito publicado em '+info.answerPublishedAt.split('-').reverse().join('/')+'. Não foi confirmada versão posterior aos recursos.');
+ add(f,"strong","",chosen===q.key?"✓ Você acertou!":(info.original?"Resposta certa: alternativa ":"Gabarito oficial: alternativa ")+q.key);
+ add(f,'p','correct-answer',(info.original?'Resposta: ':'Resposta do gabarito: ')+q.key+'. '+q.options[q.key]);
  if(chosen&&chosen!==q.key)add(f,'p','chosen-answer','Você marcou: '+chosen+'. '+q.options[chosen]);
+ const cm=commentOf(q);
+ if(cm){const box=add(f,'div','comment-box');add(box,'strong','','Por que é a letra '+q.key);for(const par of cm.split(/\n+/))add(box,'p','',par);}
+ if(info.complementary)add(f,'p','fine','Gabarito publicado em '+info.answerPublishedAt.split('-').reverse().join('/')+'. Não foi confirmada versão posterior aos recursos.');
  const explanation=add(f,'details','correction-guide');
- add(explanation,'summary','','Entender a correção passo a passo');
+ add(explanation,'summary','',cm?'Revisar a base deste assunto':'Entender a correção passo a passo');
  const guide=window.MFAccount.correction?.(q.id)||{};
  add(explanation,'p','',guide.foundation||LESSONS[C.subjectGroup(q)]?.intro||'Confira o comando, os dados e o contexto antes de comparar as alternativas.');
- const steps=add(explanation,'ol','lesson-steps');
+ if(!cm){const steps=add(explanation,'ol','lesson-steps');
  add(steps,'li','',guide.tip||(/\bII\./.test(q.text)?'Julgue cada afirmativa separadamente antes de comparar as combinações.':/incorreta|exceto/i.test(q.text)?'O comando pede uma exceção ou uma afirmação incorreta. Confira a negação antes de escolher.':'Identifique exatamente o que o comando pede e localize a regra ou os dados necessários.'));
  add(steps,'li','','Compare a alternativa '+q.key+' com o enunciado: '+q.options[q.key]);
- if(chosen&&chosen!==q.key)add(steps,'li','','Volte à alternativa '+chosen+' e identifique qual trecho muda o sentido ou não atende ao comando.');
- if(guide.reasoning)add(explanation,'p','',guide.reasoning);
- else add(explanation,'p','fine','Este roteiro orienta a análise. O item ainda não tem comentário individual de resolução conferido.');
- explanation.appendChild(button('Abrir aula curta deste conteúdo','outline',()=>window.MFAccount.help(q.id,'lesson',chosen)));
+ if(chosen&&chosen!==q.key)add(steps,'li','','Volte à alternativa '+chosen+' e identifique qual trecho muda o sentido ou não atende ao comando.');}
+ if(!cm){if(guide.reasoning)add(explanation,'p','',guide.reasoning);
+ else add(explanation,'p','fine','Este roteiro orienta a análise. O item ainda não tem comentário individual de resolução conferido.');}
+ if(!info.original)explanation.appendChild(button('Abrir aula curta deste conteúdo','outline',()=>window.MFAccount.help(q.id,'lesson',chosen)));
  if(chosen&&chosen!==q.key){
  const help=button("Estudar a base de "+C.subjectGroup(q)+" →","small-button",()=>{
   show("path");$("lesson-subject").value=C.subjectGroup(q);renderLesson();$("lesson-hub").scrollIntoView({block:"start",behavior:"smooth"});

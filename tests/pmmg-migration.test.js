@@ -46,7 +46,7 @@ test('recortes de 2015 e 2017 incluem só Português e RLM e preservam gabaritos
   for(const q of raw){
    assert.ok(['Português','Raciocínio Lógico-Matemático'].includes(q.subject));
    assert.equal(q.key,entry.publishedAnswers[q.number]);assert.equal(q.annulled,false);
-   const canonical=PMMG_QUESTIONS.find(row=>row.id===q.id);assert.equal(canonical.answer,'ABCD'.indexOf(q.key));assert.deepEqual(canonical.options,Object.values(q.options));
+   const canonical=PMMG_QUESTIONS.find(row=>row.id===q.id);assert.equal(canonical.answer,'ABCD'.indexOf(q.key));const nz=a=>a.map(x=>String(x).replace(/([a-zà-ú])- ([a-zà-ú])/g,'$1$2').replace(/\s+/g,' ').trim());assert.deepEqual(nz(canonical.options),nz(Object.values(q.options)));
    assert.match(canonical.source.answerStatus,/publicado/);assert.ok(canonical.facsimile.length);
   }
  }

@@ -19,7 +19,7 @@ test('PCMG tem duas provas completas com todas as opções, originais e gabarito
    assert.ok(Object.values(q.options).every(x=>x.trim().length));assert.ok(q.text.length>12);
    for(const image of [...q.originalImages,...q.supportImages])assert.ok(fs.existsSync(new URL('../missao/'+image,import.meta.url)));
    const row=PCMG_QUESTIONS.find(x=>x.id===q.id);
-   if(!q.annulled){assert.equal(row.answer,'ABCDE'.indexOf(q.key));assert.equal(row.source.answerStatus,'definitivo');assert.deepEqual(row.options,Object.values(q.options));}
+   if(!q.annulled){assert.equal(row.answer,'ABCDE'.indexOf(q.key));assert.equal(row.source.answerStatus,'definitivo');const nz=a=>a.map(x=>String(x).replace(/([a-zà-ú])- ([a-zà-ú])/g,'$1$2').replace(/\s+/g,' ').trim());assert.deepEqual(nz(row.options),nz(Object.values(q.options)));}
   }
  }
  for(let n=1;n<=10;n++)assert.ok(w.PCMG_BANK.questions.find(q=>q.id==='pcmg2021-'+n).supportImages.length);

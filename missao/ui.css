@@ -192,3 +192,10 @@ body{padding-bottom:calc(var(--mf-bottom-nav) + var(--mf-safe-bottom,env(safe-ar
 .contest-card strong{font-size:20px;line-height:1.25}.contest-card small{color:var(--dim);font-size:14px}.contest-code{font-weight:800;font-size:12px;letter-spacing:.1em;color:var(--mint)}
 @media(max-width:380px){.contest-choice{gap:8px}.contest-card{padding:16px 12px}.contest-card strong{font-size:18px}}
 .profile-extra{grid-column:1/-1;text-decoration:none;padding:16px 12px!important;border-color:#ff8fa3}.profile-extra strong{color:#ff8fa3}
+
+/* 3.3 — contagem regressiva e topo compacto no celular */
+.exam-countdown{display:grid;gap:6px;margin:4px 0 14px}.countdown-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:13px;color:var(--dim)}.countdown-row strong{color:var(--mint);font-size:15px}.countdown-row small{color:var(--muted)}
+.countdown-edit{position:relative;color:#bcc3ff;text-decoration:underline;font-size:12px;cursor:pointer;overflow:hidden}.countdown-date{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+.comment-box{margin:12px 0 4px;padding:12px 14px;border-radius:12px;background:#ffffff10;border-left:3px solid var(--mint)}.comment-box strong{display:block;margin-bottom:6px}.comment-box p{margin:6px 0 0;line-height:1.55}
+.question-chip.inedita{background:#3d2a6b}
+@media(max-width:580px){.head-inner{min-height:54px}.logo-symbol{width:34px;height:39px}.logo strong{font-size:12px}.profile-bar{padding:6px 0}.profile-identity>img{width:30px;height:45px}.profile-bar small{font-size:9px}.profile-bar strong{font-size:15px}.profile-bar .sync-status{display:none}.profile-bar .outline,.profile-bar button{padding:7px 10px;min-height:36px;font-size:12px}.actual-question{font-weight:500;line-height:1.5}}
