@@ -1,110 +1,660 @@
 [
-{"id":"pc-const-1","contest":"pcmg","materia":"Direito Constitucional","titulo":"Direitos fundamentais, provas e remédios constitucionais","match":{"subjects":["Direito Constitucional","Noções de Direito","Direitos Humanos"],"re":"art\\. ?5º|direito fundamental|direitos fundamentais|prova|silêncio|escusa|habeas|mandado|igualdade|liberdade"},
-"resumo":"## Direitos que mais caem para a carreira policial\n• Casa (XI): sem consentimento, só em flagrante, desastre ou socorro (qualquer hora) ou por ordem judicial (durante o dia).\n• Comunicações (XII): interceptação telefônica só com ORDEM JUDICIAL, para investigação criminal ou instrução penal (Lei 9.296/96).\n• Provas obtidas por meios ILÍCITOS são inadmissíveis (LVI).\n• Preso: direito ao SILÊNCIO e a assistência de família e advogado (LXIII). O silêncio não pode ser interpretado contra ele.\n• Ninguém será considerado culpado até o trânsito em julgado da sentença condenatória (LVII).\n• Escusa de consciência (VIII): crença religiosa OU convicção filosófica OU política, com prestação alternativa.\n## Igualdade material\n• Tratar desigualmente os desiguais na medida da desigualdade. Políticas para regiões pobres concretizam o objetivo do art. 3º, III.\n## Remédios constitucionais\n• HC: liberdade de locomoção. HD: dados pessoais em registros públicos (exige recusa administrativa prévia). MS: direito líquido e certo. MI: falta de norma. Ação popular: qualquer cidadão, contra lesão ao patrimônio público.\n## Status dos tratados de direitos humanos\n• Aprovados em 2 turnos por 3/5 em cada Casa: equivalentes a EMENDA (art. 5º, §3º). Os demais: SUPRALEGAIS.",
-"lei":"Prova ilícita é inadmissível e o silêncio do investigado nunca pode pesar contra ele.",
-"pegadinhas":["A escusa de consciência vale também para convicção POLÍTICA.","Uma lei não pode transformar o silêncio em indício de culpa.","Tratado de direitos humanos fora do rito especial é supralegal, não constitucional."],
-"faceis":[
-{"q":"Segundo a Constituição Federal, as provas obtidas por meios ilícitos são:","a":["inadmissíveis no processo.","válidas se o crime for grave.","válidas se confirmadas pelo delegado.","admissíveis só na fase de inquérito.","admissíveis se o réu confessar."],"e":"Art. 5º, LVI: são inadmissíveis, no processo, as provas obtidas por meios ilícitos."},
-{"q":"A interceptação telefônica para investigação criminal depende de:","a":["ordem judicial.","autorização do delegado.","requisição do Ministério Público, apenas.","autorização da operadora.","consentimento da vítima."],"e":"Art. 5º, XII, e Lei 9.296/96: só com ORDEM JUDICIAL, para investigação criminal ou instrução processual penal."},
-{"q":"O direito do preso de permanecer calado está previsto:","a":["na Constituição Federal, art. 5º.","apenas no Código Penal.","somente em tratados internacionais.","apenas em resolução da polícia.","em nenhuma norma, sendo costume."],"e":"Art. 5º, LXIII, da CF: o preso será informado de seus direitos, entre os quais o de permanecer calado."}
-]},
-{"id":"pc-const-2","contest":"pcmg","materia":"Direito Constitucional","titulo":"Organização do Estado, intervenção e segurança pública","match":{"subjects":["Direito Constitucional","Noções de Direito"],"re":"intervenção|competência|União|Estado|Município|art\\. ?144|polícia|segurança pública|Constituição do Estado|objetivo|fundamental"},
-"resumo":"## Federação\n• Entes: União, Estados, DF e Municípios, todos autônomos.\n• Competência PRIVATIVA da União para legislar (art. 22, I): direito civil, comercial, PENAL, PROCESSUAL, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho (CAPACETE PM).\n## Intervenção\n• A UNIÃO intervém nos ESTADOS e no DF (art. 34) e nos municípios localizados em TERRITÓRIO federal.\n• Os ESTADOS intervêm nos seus MUNICÍPIOS (art. 35).\n• Quem decreta é o chefe do Executivo (Presidente ou Governador). Algumas hipóteses dependem de requisição do Judiciário ou de representação do PGR.\n## Segurança pública (art. 144)\n• POLÍCIA CIVIL: dirigida por DELEGADO de carreira; polícia judiciária e apuração de infrações penais, RESSALVADA a competência da União e EXCETO as militares.\n• POLÍCIA PENAL: vinculada ao órgão administrador do sistema penal; segurança dos estabelecimentos penais.\n• PM: polícia ostensiva e preservação da ordem pública. PRF: rodovias federais. PF: polícia judiciária da União com exclusividade.\n• Polícias civis, PM, CBM e polícias penais estaduais subordinam-se aos GOVERNADORES.",
-"lei":"União não intervém em município de Estado; quem intervém é o Estado.",
-"pegadinhas":["Polícia civil não apura crimes militares.","Estados e municípios não criam crimes.","Polícia penal é comandada pelo órgão do sistema penal, não pela PM."],
-"faceis":[
-{"q":"Legislar sobre direito penal é competência:","a":["privativa da União.","dos Estados.","dos Municípios.","concorrente de todos os entes.","exclusiva do Poder Judiciário."],"e":"Art. 22, I, da CF: compete PRIVATIVAMENTE à União legislar sobre direito penal e processual."},
-{"q":"Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem:","a":["as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.","a polícia ostensiva e a preservação da ordem pública.","o patrulhamento das rodovias federais.","a segurança dos presídios.","a defesa civil."],"e":"Art. 144, §4º, com a ressalva da competência da União e a exceção das infrações militares."},
-{"q":"A intervenção em um Município localizado no Estado de Minas Gerais pode ser decretada:","a":["pelo Estado de Minas Gerais.","pela União, diretamente.","pelo Supremo Tribunal Federal.","por outro Município.","pela Polícia Civil."],"e":"Município dentro de Estado só sofre intervenção ESTADUAL (art. 35). A União só intervém em municípios de Território Federal."}
-]},
-{"id":"pc-adm-1","contest":"pcmg","materia":"Direito Administrativo","titulo":"Organização administrativa, princípios, poderes e atos","match":{"subjects":["Direito Administrativo","Noções de Direito"],"re":"órgão|autarquia|direta|indireta|desconcentra|descentraliza|poder|regulamentar|disciplinar|polícia|ato|princípio|impessoalidade|moralidade"},
-"resumo":"## Organização\n• ADMINISTRAÇÃO DIRETA: os próprios entes e seus ÓRGÃOS (sem personalidade jurídica). A Polícia Civil é ÓRGÃO do Estado.\n• DESCONCENTRAÇÃO: distribuição interna, que cria órgãos.\n• DESCENTRALIZAÇÃO: passa a atividade para outra pessoa jurídica, a ADMINISTRAÇÃO INDIRETA: autarquias e fundações públicas (direito público), empresas públicas e sociedades de economia mista (direito privado).\n## Princípios (LIMPE + implícitos)\n• Legalidade, impessoalidade, moralidade, publicidade, eficiência. Também supremacia e indisponibilidade do interesse público, razoabilidade e proporcionalidade.\n• Nepotismo (SV 13) viola impessoalidade e moralidade.\n## Poderes\n• HIERÁRQUICO: organizar, dar ordens, rever atos dos subordinados.\n• DISCIPLINAR: punir servidores e quem tem vínculo especial.\n• REGULAMENTAR: decretos para a fiel execução das leis.\n• DE POLÍCIA: limitar liberdade e propriedade dos PARTICULARES em favor do interesse público.\n• Abuso de poder: EXCESSO (fora da competência) ou DESVIO DE FINALIDADE (fim diferente do público).\n## Atributos do ato (PATI)\n• Presunção de legitimidade, Autoexecutoriedade, Tipicidade e Imperatividade.",
-"lei":"Órgão = sem personalidade, Administração Direta, desconcentração. Autarquia = pessoa de direito público, Indireta, descentralização.",
-"pegadinhas":["Punir servidor é poder DISCIPLINAR, não poder de polícia.","Desvio de finalidade torna o ato nulo mesmo que a sanção exista em lei.","Decreto que detalha lei = poder regulamentar."],
-"faceis":[
-{"q":"A Polícia Civil de Minas Gerais é:","a":["um órgão da Administração Direta do Estado.","uma autarquia estadual.","uma empresa pública.","uma fundação privada.","uma entidade da Administração Indireta federal."],"e":"A PCMG não tem personalidade jurídica própria: é ÓRGÃO do Estado, da Administração Direta, criado por desconcentração."},
-{"q":"A aplicação de suspensão a um servidor que cometeu falta é manifestação do poder:","a":["disciplinar.","de polícia.","regulamentar.","normativo do Legislativo.","jurisdicional."],"e":"Punir servidores por infrações funcionais é o PODER DISCIPLINAR."},
-{"q":"O atributo que permite à Administração executar suas decisões sem ordem judicial é a:","a":["autoexecutoriedade.","tipicidade.","publicidade.","motivação.","discricionariedade."],"e":"AUTOEXECUTORIEDADE: a Administração executa diretamente seus atos, como numa interdição."}
-]},
-{"id":"pc-adm-2","contest":"pcmg","materia":"Direito Administrativo","titulo":"Agentes públicos, responsabilidade civil e improbidade","match":{"subjects":["Direito Administrativo","Noções de Direito"],"re":"servidor|agente|estatutário|cargo|responsabilidade|indeniz|improbidade|8\\.429|enriquecimento"},
-"resumo":"## Agentes públicos\n• Servidor ESTATUTÁRIO ocupa CARGO público (regido por estatuto). Empregado público (CLT) ocupa EMPREGO.\n• Agente DE DIREITO: investidura regular. Agente DE FATO: investidura irregular ou em emergência.\n• Estabilidade (art. 41): 3 anos de efetivo exercício + avaliação especial de desempenho. Perde o cargo por sentença transitada em julgado, processo administrativo ou avaliação periódica insuficiente.\n## Responsabilidade civil do Estado (art. 37, §6º)\n• OBJETIVA: basta conduta, dano e nexo causal; não precisa provar culpa.\n• O agente responde perante o Estado em AÇÃO REGRESSIVA, se agiu com dolo ou culpa (responsabilidade SUBJETIVA).\n• STF (dupla garantia): a vítima processa o Estado, não o agente diretamente.\n• Morte de preso sob custódia: responsabilidade objetiva do Estado.\n## Improbidade (Lei 8.429/92, reforma de 2021)\n• Só há improbidade com DOLO.\n• Espécies: enriquecimento ilícito (art. 9º), lesão ao erário (art. 10) e atentado aos princípios (art. 11, rol taxativo).\n• O réu tem direito a ser interrogado; o silêncio não é confissão. Não há reexame necessário da sentença.\n• Sanções de outras esferas são compensadas.",
-"lei":"Estado responde objetivamente; o agente responde em regresso, com dolo ou culpa. Improbidade exige dolo.",
-"pegadinhas":["A responsabilidade do Estado não é subsidiária.","Improbidade culposa foi extinta em 2021.","Cargo é do estatutário; emprego é do celetista."],
-"faceis":[
-{"q":"A responsabilidade civil do Estado por danos causados por seus agentes a terceiros é, em regra:","a":["objetiva.","subjetiva, exigindo prova de culpa.","inexistente.","subsidiária.","exclusiva do agente."],"e":"Art. 37, §6º: o Estado responde OBJETIVAMENTE, bastando conduta, dano e nexo causal."},
-{"q":"Após a reforma de 2021, o ato de improbidade administrativa exige:","a":["dolo.","apenas culpa leve.","apenas dano ao erário.","apenas ilegalidade.","condenação criminal prévia."],"e":"A Lei 14.230/2021 deixou claro que só o DOLO configura improbidade."},
-{"q":"A estabilidade do servidor público é adquirida após:","a":["3 anos de efetivo exercício e avaliação especial de desempenho.","a posse.","2 anos de exercício.","5 anos de exercício, sem avaliação.","a aprovação no concurso."],"e":"Art. 41 da CF: 3 anos de efetivo exercício + avaliação especial de desempenho."}
-]},
-{"id":"pc-pen-1","contest":"pcmg","materia":"Direito Penal","titulo":"Teoria do crime: tentativa, erro, excludentes e concurso de pessoas","match":{"subjects":["Direito Penal","Noções de Direito"],"re":"tentativa|desist|arrepend|erro|legítima defesa|estado de necessidade|excludente|ilicitude|culpabilidade|partícipe|concurso|lei penal|retroag|imputabil"},
-"resumo":"## Crime: fato típico, ilícito e culpável\n• TENTATIVA (art. 14, II): iniciada a execução, não se consuma por circunstâncias ALHEIAS à vontade do agente. Pena reduzida de 1/3 a 2/3.\n• DESISTÊNCIA VOLUNTÁRIA e ARREPENDIMENTO EFICAZ (art. 15): o agente responde só pelos atos já praticados.\n• CRIME IMPOSSÍVEL (art. 17): ineficácia absoluta do meio ou impropriedade absoluta do objeto; não se pune.\n• ERRO NA EXECUÇÃO (art. 73): responde como se tivesse atingido a vítima pretendida.\n## Excludentes de ILICITUDE (art. 23)\n• Estado de necessidade (perigo atual não provocado), legítima defesa (agressão injusta, atual ou iminente), estrito cumprimento do dever legal e exercício regular de direito. Responde pelo excesso doloso ou culposo.\n## CULPABILIDADE\n• Menores de 18 e doentes mentais inteiramente incapazes são inimputáveis.\n## Concurso de pessoas (art. 29)\n• Quem concorre para o crime incide nas penas a ele cominadas, na medida de sua culpabilidade (partícipe: induz, instiga ou auxilia).\n## Lei penal no tempo\n• Não há crime sem lei anterior. A lei mais grave não retroage; a mais benéfica retroage.\n• Limite de cumprimento de pena: 40 anos (Pacote Anticrime).",
-"lei":"Desistiu por vontade própria → responde só pelo que já fez. Não consumou por fator externo → tentativa.",
-"pegadinhas":["Inimputabilidade exclui a culpabilidade, não a ilicitude.","Excesso nas excludentes é punível.","O limite de 30 anos mudou para 40."],
-"faceis":[
-{"q":"Quando, iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente, ocorre:","a":["tentativa.","desistência voluntária.","arrependimento eficaz.","crime impossível.","legítima defesa."],"e":"É a definição de TENTATIVA (art. 14, II, do CP)."},
-{"q":"É causa excludente de ilicitude prevista no art. 23 do Código Penal:","a":["a legítima defesa.","a embriaguez voluntária.","a menoridade.","a confissão.","o arrependimento posterior."],"e":"O art. 23 lista estado de necessidade, LEGÍTIMA DEFESA, estrito cumprimento do dever legal e exercício regular de direito."},
-{"q":"Uma lei nova que torna crime uma conduta antes permitida:","a":["não alcança fatos anteriores à sua vigência.","alcança todos os fatos passados.","alcança apenas fatos dos últimos 5 anos.","alcança fatos passados se o réu for reincidente.","alcança fatos passados com pena reduzida."],"e":"Pela anterioridade, a lei penal mais grave não retroage: só alcança fatos posteriores à sua vigência."}
-]},
-{"id":"pc-pen-2","contest":"pcmg","materia":"Direito Penal","titulo":"Crimes em espécie: pessoa, patrimônio, dignidade sexual e Administração","match":{"subjects":["Direito Penal","Noções de Direito"],"re":"homicídio|lesão|furto|roubo|extorsão|apropriação|estelionato|estupro|importunação|assédio|peculato|concussão|corrupção|prevaricação|tráfico de influência|denunciação|comunicação falsa"},
-"resumo":"## Patrimônio\n• FURTO: subtrair sem violência (repouso noturno: +1/3, não se aplica ao furto qualificado – STJ).\n• ROUBO: subtrair com violência ou grave ameaça. Consuma-se com a inversão da posse, mesmo breve (Súmula 582 STJ). Arma branca: aumento de 1/3 até metade.\n• EXTORSÃO: obrigar a vítima a FAZER algo (a colaboração dela é indispensável).\n• APROPRIAÇÃO INDÉBITA: já tinha a posse lícita e se apropria.\n• ESTELIONATO: engana a vítima para obter vantagem.\n## Pessoa\n• Lesão GRAVE: incapacidade para as ocupações habituais por MAIS de 30 dias, entre outras hipóteses. Lesão contra policial no exercício da função: aumento de 1/3 a 2/3.\n• Homicídio contra menor de 14 é qualificado (2022). Feminicídio virou crime autônomo (art. 121-A, 2024).\n## Dignidade sexual\n• IMPORTUNAÇÃO SEXUAL (215-A): ato libidinoso contra alguém sem anuência.\n• ASSÉDIO SEXUAL (216-A): exige superioridade hierárquica.\n• REGISTRO NÃO AUTORIZADO da intimidade sexual (216-B).\n## Contra a Administração\n• PECULATO: o funcionário se apropria ou desvia bem de que tem a posse pelo cargo.\n• CONCUSSÃO: EXIGIR vantagem. CORRUPÇÃO PASSIVA: SOLICITAR ou receber. CORRUPÇÃO ATIVA: particular oferece ou promete.\n• PREVARICAÇÃO: retardar ou deixar de praticar ato por interesse ou sentimento pessoal.\n• TRÁFICO DE INFLUÊNCIA: vantagem a pretexto de influir em funcionário público.\n• DENUNCIAÇÃO CALUNIOSA: dar causa a investigação contra pessoa determinada sabendo-a inocente. COMUNICAÇÃO FALSA de crime: sem apontar autor determinado.",
-"lei":"O verbo decide: exigir = concussão; solicitar = corrupção passiva; oferecer = corrupção ativa.",
-"pegadinhas":["Roubo consumado mesmo com prisão logo depois.","Assédio exige hierarquia; importunação não.","Uma semana de afastamento não é lesão grave."],
-"faceis":[
-{"q":"O funcionário público que EXIGE vantagem indevida em razão da função comete:","a":["concussão.","corrupção passiva.","corrupção ativa.","peculato.","prevaricação."],"e":"EXIGIR é o verbo da CONCUSSÃO (art. 316). Solicitar ou receber é corrupção passiva."},
-{"q":"Subtrair coisa alheia móvel mediante grave ameaça caracteriza:","a":["roubo.","furto.","apropriação indébita.","estelionato.","receptação."],"e":"Subtração com violência ou GRAVE AMEAÇA à pessoa é ROUBO (art. 157)."},
-{"q":"Praticar ato libidinoso contra alguém, sem sua anuência, para satisfazer a própria lascívia, configura:","a":["importunação sexual.","assédio sexual.","violação sexual mediante fraude.","ato obsceno.","constrangimento ilegal."],"e":"É a IMPORTUNAÇÃO SEXUAL (art. 215-A). O assédio exige superioridade hierárquica."}
-]},
-{"id":"pc-pp-1","contest":"pcmg","materia":"Direito Processual Penal","titulo":"Inquérito policial e ação penal","match":{"subjects":["Direito Processual Penal","Noções de Direito"],"re":"inquérito|autoridade policial|arquiv|representação|ação penal|denúncia|notitia"},
-"resumo":"## Inquérito policial\n• Procedimento administrativo, inquisitivo, escrito e sigiloso, presidido pelo DELEGADO.\n• DISPENSÁVEL: se o MP já tiver elementos, pode denunciar sem ele.\n• Prazos (art. 10): 10 dias com o indiciado PRESO; 30 dias SOLTO (prorrogável).\n• A autoridade policial NÃO pode arquivar o inquérito (art. 17).\n• Arquivado por falta de base, a polícia pode fazer novas pesquisas se surgirem outras provas (art. 18).\n• O MP só pede a devolução para diligências imprescindíveis (art. 16).\n• Advogado tem acesso aos elementos JÁ DOCUMENTADOS (SV 14).\n## Primeiras providências (art. 6º)\n• Ir ao local e preservá-lo até a chegada dos PERITOS; apreender objetos APÓS LIBERADOS PELOS PERITOS; ouvir ofendido e indiciado; determinar exame de corpo de delito; colher informações sobre filhos do preso.\n## Ação penal\n• Pública INCONDICIONADA: o MP age sozinho.\n• Pública CONDICIONADA À REPRESENTAÇÃO: depende da vítima. Prazo de 6 meses (decadência), contado de quando ela soube quem é o autor. Irretratável depois de oferecida a denúncia.\n• Se a representação já trouxer elementos, o MP dispensa o inquérito e denuncia em 15 dias.\n• PRIVADA: a vítima propõe por queixa-crime.",
-"lei":"Delegado não arquiva inquérito; preso = 10 dias; solto = 30 dias.",
-"pegadinhas":["Objetos são apreendidos após liberação dos PERITOS, não dos investigadores.","A representação se retrata só até o oferecimento da denúncia.","Inquérito é dispensável."],
-"faceis":[
-{"q":"Segundo o CPP, a autoridade policial:","a":["não poderá mandar arquivar os autos de inquérito.","pode arquivar o inquérito se não houver provas.","pode arquivar com autorização da vítima.","arquiva o inquérito após 30 dias.","decide sozinha sobre a denúncia."],"e":"Art. 17 do CPP: a autoridade policial NÃO poderá mandar arquivar autos de inquérito."},
-{"q":"Estando o indiciado preso, o inquérito deve terminar no prazo de:","a":["10 dias.","30 dias.","60 dias.","90 dias.","5 dias."],"e":"Art. 10 do CPP: 10 dias se preso; 30 dias se solto."},
-{"q":"Na ação penal pública condicionada, o prazo para a vítima oferecer representação é de:","a":["6 meses.","30 dias.","1 ano.","2 anos.","15 dias."],"e":"Art. 38 do CPP: 6 meses, contados do dia em que a vítima souber quem é o autor do crime."}
-]},
-{"id":"pc-pp-2","contest":"pcmg","materia":"Direito Processual Penal","titulo":"Prisões, flagrante e provas","match":{"subjects":["Direito Processual Penal","Noções de Direito"],"re":"prisão|flagrante|preventiva|temporária|prova|perícia|corpo de delito|cadeia de custódia|ilícita|testemunha"},
-"resumo":"## Flagrante (art. 302)\n• Está cometendo, acaba de cometer, é PERSEGUIDO LOGO APÓS ou é ENCONTRADO LOGO DEPOIS com objetos que façam presumir a autoria.\n• Lavratura (art. 304): ouve o condutor (recibo do preso), as testemunhas e interroga o preso, colhendo assinaturas.\n• Comunicação IMEDIATA ao juiz, ao MP e à família; auto ao juiz em até 24 HORAS (cópia à Defensoria se não houver advogado).\n## Preventiva\n• Não pode ser decretada de ofício: só a requerimento do MP, do querelante ou do assistente, ou por representação do delegado.\n• Revisão da necessidade a cada 90 dias.\n## Provas\n• Livre apreciação da prova produzida em contraditório; não pode condenar só com elementos do inquérito, salvo provas cautelares, não repetíveis e antecipadas (art. 155).\n• Provas ilícitas: inadmissíveis, desentranhadas e inutilizadas (art. 157).\n• Infração que deixa vestígios: exame de corpo de delito obrigatório; a confissão não o supre (art. 158).\n• O juiz não fica adstrito ao laudo (art. 182).\n## Cadeia de custódia (art. 158-B)\n• Reconhecimento → isolamento → fixação → coleta → acondicionamento → transporte → recebimento → processamento → armazenamento → descarte.",
-"lei":"Flagrante: comunicação imediata e auto ao juiz em 24 h. Preventiva nunca de ofício.",
-"pegadinhas":["Encontrado dias depois não é flagrante.","Confissão não substitui o exame de corpo de delito.","Fixação = descrição DETALHADA do vestígio."],
-"faceis":[
-{"q":"O auto de prisão em flagrante deve ser encaminhado ao juiz em até:","a":["24 horas.","48 horas.","72 horas.","5 dias.","10 dias."],"e":"Art. 306, §1º, do CPP: em até 24 horas após a prisão."},
-{"q":"Quando a infração deixa vestígios, é indispensável:","a":["o exame de corpo de delito.","a confissão do acusado.","a reconstituição do crime.","o depoimento de 3 testemunhas.","a prisão preventiva."],"e":"Art. 158 do CPP: o exame de corpo de delito é indispensável, e a confissão não pode supri-lo."},
-{"q":"Após o Pacote Anticrime, a prisão preventiva:","a":["não pode ser decretada de ofício pelo juiz.","pode ser decretada pelo delegado.","pode ser decretada de ofício em qualquer fase.","dura no máximo 30 dias.","dispensa fundamentação."],"e":"Art. 311 do CPP: depende de requerimento do MP, do querelante, do assistente ou de representação do delegado."}
-]},
-{"id":"pc-leg-1","contest":"pcmg","materia":"Legislação Extravagante","titulo":"Leis especiais: Maria da Penha, Drogas, Desarmamento, Crime Organizado e Abuso de Autoridade","match":{"subjects":["Legislação Extravagante","Noções de Direito"],"re":"11\\.340|Maria da Penha|11\\.343|drogas|10\\.826|arma|12\\.850|organiza|infiltra|13\\.869|abuso|hediond|8\\.072|tortura|7\\.210|execução penal|saída"},
-"resumo":"## Maria da Penha (Lei 11.340/06)\n• Violência física, psicológica, sexual, patrimonial e moral.\n• Medidas protetivas podem ser concedidas de imediato, sem audiência e sem manifestação prévia do MP, e independem de inquérito ou BO.\n• Delegado pode afastar o agressor do lar onde o município não for sede de comarca.\n• Não se aplica a Lei 9.099 (sem transação). Proibidas cesta básica e multa isolada.\n• Oitiva da vítima sem contato com o agressor e sem revitimização.\n## Drogas (Lei 11.343/06)\n• Consumo pessoal (art. 28): sem prisão; advertência, serviços e medida educativa.\n• Tráfico privilegiado: primário, bons antecedentes, sem dedicação ao crime e SEM integrar organização: redução de 1/6 a 2/3.\n• Laudo de constatação por perito oficial ou UMA pessoa idônea. Destruição pelo delegado em 15 dias.\n## Desarmamento (Lei 10.826/03)\n• POSSE (art. 12): dentro de casa ou no trabalho (sendo titular). PORTE (art. 14): fora disso. Omissão de cautela: menor de 18.\n## Organização criminosa (Lei 12.850/13)\n• 4 ou mais pessoas, estrutura e divisão de tarefas, crimes com pena máxima acima de 4 anos ou transnacionais.\n• Infiltração: autorização judicial; até 6 meses, com renovações.\n## Abuso de autoridade (Lei 13.869/19)\n• Exige finalidade específica: prejudicar, beneficiar ou capricho/satisfação pessoal. Divergência de interpretação não é crime.\n## LEP\n• Permissão de saída (com escolta, autorizada pelo diretor): fechado, semiaberto e provisórios, em morte ou doença grave de familiar. Saída temporária: semiaberto.",
-"lei":"Posse = dentro de casa/trabalho; porte = fora. Organização criminosa = 4+ pessoas.",
-"pegadinhas":["Laudo de constatação: UMA pessoa idônea, não duas.","Medida protetiva não depende de manifestação prévia do MP.","Saída temporária é do semiaberto; permissão de saída vale também para o fechado."],
-"faceis":[
-{"q":"Segundo a Lei 12.850/2013, a organização criminosa exige a associação de, no mínimo:","a":["4 pessoas.","2 pessoas.","3 pessoas.","5 pessoas.","10 pessoas."],"e":"Art. 1º, §1º: 4 ou mais pessoas, estruturalmente ordenadas e com divisão de tarefas."},
-{"q":"Manter arma de fogo de uso permitido dentro de casa, sem registro, configura:","a":["posse irregular de arma de fogo.","porte ilegal de arma de fogo.","disparo de arma de fogo.","tráfico internacional de arma.","omissão de cautela."],"e":"Dentro da residência é POSSE (art. 12). Fora dela é porte (art. 14)."},
-{"q":"Na Lei Maria da Penha, as medidas protetivas de urgência podem ser concedidas:","a":["de imediato, independentemente de audiência das partes.","somente após o fim do processo criminal.","apenas se houver condenação anterior.","somente com prova pericial.","só pelo Tribunal de Justiça."],"e":"Art. 19, §1º: podem ser concedidas de imediato, sem audiência das partes e sem manifestação prévia do MP."}
-]},
-{"id":"pc-dh-1","contest":"pcmg","materia":"Direitos Humanos","titulo":"Direitos humanos: características, sistemas de proteção e história","match":{"subjects":["Direitos Humanos"],"re":"."},
-"resumo":"## Características\n• Universalidade, historicidade, essencialidade, inalienabilidade, irrenunciabilidade, IMPRESCRITIBILIDADE, indivisibilidade e interdependência.\n## Sistema global (ONU)\n• Carta da ONU (1945), DUDH (1948), Pactos de Direitos Civis e Políticos e de Direitos Econômicos, Sociais e Culturais (1966).\n• Alto Comissariado da ONU para os Direitos Humanos (Genebra, criado em 1993).\n## Sistema interamericano (OEA)\n• Convenção Americana (Pacto de São José, 1969). Protocolo de San Salvador (direitos sociais).\n• COMISSÃO (Washington): recebe petições de pessoas e ONGs.\n• CORTE (San José): 7 juízes; só a Comissão e os Estados levam casos; sentenças obrigatórias, sem homologação pelo STJ.\n• Convenção Interamericana contra o Racismo: aprovada com status de EMENDA (rito do art. 5º, §3º), promulgada em 2022.\n## Marcos históricos\n• Magna Carta (1215), Bill of Rights (1689, fim do absolutismo inglês), Declaração francesa (1789, jusnaturalista e universal), Constituição Mexicana (1917, primeira com direitos trabalhistas), Weimar (1919), Tratado de Versalhes (1919, criou a OIT).\n## Uso da força (ONU, 1990)\n• Legalidade, necessidade e proporcionalidade; arma de fogo só contra ameaça iminente de morte ou ferimento grave.",
-"lei":"Indivíduo peticiona à Comissão; a Corte julga casos levados pela Comissão ou pelos Estados.",
-"pegadinhas":["A Corte Internacional de Justiça é da ONU, não do sistema interamericano.","A primeira constituição social foi a Mexicana (1917).","Direitos humanos são imprescritíveis e irrenunciáveis."],
-"faceis":[
-{"q":"No sistema interamericano, a petição de uma pessoa que teve seus direitos violados deve ser dirigida à:","a":["Comissão Interamericana de Direitos Humanos.","Corte Interamericana, diretamente.","Corte Internacional de Justiça.","Assembleia Geral da ONU.","Polícia Federal."],"e":"O indivíduo peticiona à COMISSÃO (art. 44 da Convenção Americana)."},
-{"q":"A característica dos direitos humanos que impede que eles se percam com o passar do tempo é a:","a":["imprescritibilidade.","historicidade.","universalidade.","inalienabilidade.","relatividade."],"e":"IMPRESCRITIBILIDADE: os direitos não se perdem pelo decurso do tempo."},
-{"q":"A Declaração Universal dos Direitos Humanos foi aprovada em:","a":["1948, pela ONU.","1789, na França.","1969, na Costa Rica.","1988, no Brasil.","1215, na Inglaterra."],"e":"A DUDH foi adotada pela Assembleia Geral da ONU em 10 de dezembro de 1948."}
-]},
-{"id":"pc-ml-1","contest":"pcmg","materia":"Medicina Legal","titulo":"Medicina legal: perícia, traumatologia, asfixias e tanatologia","match":{"subjects":["Medicina Legal"],"re":"."},
-"resumo":"## Perícia e documentos\n• Corpo de delito: conjunto de vestígios materiais do crime.\n• Laudo: escrito pelo próprio perito. Parecer: opinião de especialista sobre perícia feita. Atestado: afirmação simples de fato médico.\n• O juiz não fica adstrito ao laudo.\n## Traumatologia (instrumento → lesão)\n• Perfurante (agulha) → punctória. Cortante (bisturi) → incisa. Contundente (soco, pau) → contusa.\n• Perfurocortante (faca) → PERFUROINCISA. Perfurocontundente (projétil) → PERFUROCONTUSA. Cortocontundente (facão, machado) → cortocontusa.\n• Entrada do projétil: orla de escoriação/contusão e enxugo (anel de Fisch), a qualquer distância. Tiro próximo: tatuagem, esfumaçamento e queimadura.\n## Asfixias\n• ENFORCAMENTO: laço + peso do corpo. ESTRANGULAMENTO: laço + força ativa externa. ESGANADURA: mãos.\n• Sufocação direta (boca e nariz) e indireta (compressão do tórax).\n## Tanatologia\n• Período de incerteza: primeiras ~6 horas.\n• Livores (hipóstases): fixam-se em ~8–12 h. Rigidez: começa na face/mandíbula (1–2 h), generaliza em 6–8 h (lei de Nysten).\n• Putrefação: mancha verde abdominal em 18–24 h (fenômeno tardio).\n## Identificação\n• Papiloscopia (no Brasil, 12 pontos coincidentes), odontologia (ante x post mortem), DNA (não é sempre a melhor opção).",
-"lei":"Faca = perfuroincisa; projétil = perfurocontusa. Laço + peso = enforcamento; laço + força = estrangulamento; mãos = esganadura.",
-"pegadinhas":["O anel de Fisch existe em qualquer distância.","Putrefação é fenômeno tardio.","\"DNA sempre é melhor\" está errado."],
-"faceis":[
-{"q":"A lesão produzida por projétil de arma de fogo é classificada como:","a":["perfurocontusa.","incisa.","cortocontusa.","perfuroincisa.","punctória."],"e":"O projétil perfura e contunde ao mesmo tempo: lesão PERFUROCONTUSA."},
-{"q":"A asfixia por constrição do pescoço feita com as mãos chama-se:","a":["esganadura.","enforcamento.","estrangulamento.","afogamento.","sufocação indireta."],"e":"ESGANADURA é a constrição do pescoço pelas mãos."},
-{"q":"A lesão causada por faca, que tem ponta e gume, é chamada:","a":["perfuroincisa.","contusa.","perfurocontusa.","punctória.","escoriação."],"e":"Instrumento perfurocortante (ponta + gume) produz lesão PERFUROINCISA."}
-]},
-{"id":"pc-crim-1","contest":"pcmg","materia":"Criminologia","titulo":"Criminologia: escolas, teorias, vitimologia e prevenção","match":{"subjects":["Criminologia"],"re":"."},
-"resumo":"## Conceito e objeto\n• Ciência EMPÍRICA e INTERDISCIPLINAR. Objetos: o delito, o delinquente, a VÍTIMA e o controle social.\n• Dogmática penal: as normas. Política criminal: as estratégias do Estado para prevenir e reprimir.\n## Escolas\n• CLÁSSICA (Beccaria, Carrara): livre-arbítrio; a pena como resposta ao crime.\n• POSITIVISTA (Lombroso, Ferri, Garofalo): paradigma ETIOLÓGICO (causas); criminoso nato, atavismo (Lombroso).\n• Sociológicas: Escola de Chicago (cidade e desorganização social), ANOMIA (Durkheim e Merton: desvio é normal até certo limite), ASSOCIAÇÃO DIFERENCIAL (Sutherland: o crime se aprende; \"colarinho branco\"), SUBCULTURA (Cohen), ETIQUETAMENTO/labelling (a reação social rotula), CRIMINOLOGIA CRÍTICA (desigualdade estrutural; punir mais os poderosos, menos os pequenos delitos).\n## Política criminal\n• Tolerância Zero (Nova York, anos 90), janelas quebradas (Wilson e Kelling), Direito Penal do Inimigo (Jakobs), Direito Penal Mínimo, política atuarial (estatística de risco).\n## Vitimologia\n• Vitimização primária (o crime), SECUNDÁRIA (o sistema: delegacia, processo) e terciária (família, comunidade).\n## Cifras\n• Negra (não chega ao Estado), dourada (colarinho branco), amarela (abuso de agentes públicos não denunciado), verde (ambientais), cinza.\n## Prevenção\n• Primária (causas sociais), secundária (grupos e áreas de risco, policiamento), terciária (reincidência, ressocialização).\n## Justiça restaurativa\n• Foco na reparação do dano e no diálogo entre vítima, infrator e comunidade, e não só na punição pelo Estado.",
-"lei":"Lombroso = positivista (criminoso nato). Sutherland = associação diferencial. Revitimização pelo sistema = vitimização secundária.",
-"pegadinhas":["Lombroso não é da Escola Clássica.","Direito Penal do Inimigo é de Jakobs, não de Roxin.","Policiamento em área de risco é prevenção secundária."],
-"faceis":[
-{"q":"Cesare Lombroso, autor da ideia do \"criminoso nato\", pertence à Escola:","a":["Positivista.","Clássica.","Crítica.","de Chicago.","Abolicionista."],"e":"Lombroso é o grande nome da Escola POSITIVISTA, que buscava as causas biológicas do crime."},
-{"q":"O sofrimento causado à vítima pelo mau atendimento na delegacia e no processo é chamado de vitimização:","a":["secundária.","primária.","terciária.","quaternária.","dourada."],"e":"VITIMIZAÇÃO SECUNDÁRIA é a causada pelas instâncias formais de controle (polícia, Justiça)."},
-{"q":"Os crimes que nunca chegam ao conhecimento das autoridades formam a chamada cifra:","a":["negra.","dourada.","verde.","amarela.","azul."],"e":"CIFRA NEGRA é a criminalidade oculta, que não aparece nas estatísticas oficiais."}
-]}
+ {
+  "id": "pc-const-1",
+  "contest": "pcmg",
+  "materia": "Direito Constitucional",
+  "titulo": "Direitos fundamentais, provas e remédios constitucionais",
+  "match": {
+   "subjects": [
+    "Direito Constitucional",
+    "Noções de Direito",
+    "Direitos Humanos"
+   ],
+   "re": "art\\. ?5º|direito fundamental|direitos fundamentais|prova|silêncio|escusa|habeas|mandado|igualdade|liberdade"
+  },
+  "resumo": "## Direitos que mais caem para a carreira policial\n• Casa (XI): sem consentimento, só em flagrante, desastre ou socorro (qualquer hora) ou por ordem judicial (durante o dia).\n• Comunicações (XII): interceptação telefônica só com ORDEM JUDICIAL, para investigação criminal ou instrução penal (Lei 9.296/96).\n• Provas obtidas por meios ILÍCITOS são inadmissíveis (LVI).\n• Preso: direito ao SILÊNCIO e a assistência de família e advogado (LXIII). O silêncio não pode ser interpretado contra ele.\n• Ninguém será considerado culpado até o trânsito em julgado da sentença condenatória (LVII).\n• Escusa de consciência (VIII): crença religiosa OU convicção filosófica OU política, com prestação alternativa.\n## Igualdade material\n• Tratar desigualmente os desiguais na medida da desigualdade. Políticas para regiões pobres concretizam o objetivo do art. 3º, III.\n## Remédios constitucionais\n• HC: liberdade de locomoção. HD: dados pessoais em registros públicos (exige recusa administrativa prévia). MS: direito líquido e certo. MI: falta de norma. Ação popular: qualquer cidadão, contra lesão ao patrimônio público.\n## Status dos tratados de direitos humanos\n• Aprovados em 2 turnos por 3/5 em cada Casa: equivalentes a EMENDA (art. 5º, §3º). Os demais: SUPRALEGAIS.",
+  "lei": "Prova ilícita é inadmissível e o silêncio do investigado nunca pode pesar contra ele.",
+  "pegadinhas": [
+   "A escusa de consciência vale também para convicção POLÍTICA.",
+   "Uma lei não pode transformar o silêncio em indício de culpa.",
+   "Tratado de direitos humanos fora do rito especial é supralegal, não constitucional."
+  ],
+  "faceis": [
+   {
+    "q": "Segundo a Constituição Federal, as provas obtidas por meios ilícitos são:",
+    "a": [
+     "inadmissíveis no processo.",
+     "válidas se o crime for grave.",
+     "válidas se confirmadas pelo delegado.",
+     "admissíveis só na fase de inquérito.",
+     "admissíveis se o réu confessar."
+    ],
+    "e": "Art. 5º, LVI: são inadmissíveis, no processo, as provas obtidas por meios ilícitos."
+   },
+   {
+    "q": "A interceptação telefônica para investigação criminal depende de:",
+    "a": [
+     "ordem judicial.",
+     "autorização do delegado.",
+     "requisição do Ministério Público, apenas.",
+     "autorização da operadora.",
+     "consentimento da vítima."
+    ],
+    "e": "Art. 5º, XII, e Lei 9.296/96: só com ORDEM JUDICIAL, para investigação criminal ou instrução processual penal."
+   },
+   {
+    "q": "O direito do preso de permanecer calado está previsto:",
+    "a": [
+     "na Constituição Federal, art. 5º.",
+     "apenas no Código Penal.",
+     "somente em tratados internacionais.",
+     "apenas em resolução da polícia.",
+     "em nenhuma norma, sendo costume."
+    ],
+    "e": "Art. 5º, LXIII, da CF: o preso será informado de seus direitos, entre os quais o de permanecer calado."
+   }
+  ]
+ },
+ {
+  "id": "pc-const-2",
+  "contest": "pcmg",
+  "materia": "Direito Constitucional",
+  "titulo": "Organização do Estado, intervenção e segurança pública",
+  "match": {
+   "subjects": [
+    "Direito Constitucional",
+    "Noções de Direito"
+   ],
+   "re": "intervenção|competência|União|Estado|Município|art\\. ?144|polícia|segurança pública|Constituição do Estado|objetivo|fundamental"
+  },
+  "resumo": "## Federação\n• Entes: União, Estados, DF e Municípios, todos autônomos.\n• Competência PRIVATIVA da União para legislar (art. 22, I): direito civil, comercial, PENAL, PROCESSUAL, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho (CAPACETE PM).\n## Intervenção\n• A UNIÃO intervém nos ESTADOS e no DF (art. 34) e nos municípios localizados em TERRITÓRIO federal.\n• Os ESTADOS intervêm nos seus MUNICÍPIOS (art. 35).\n• Quem decreta é o chefe do Executivo (Presidente ou Governador). Algumas hipóteses dependem de requisição do Judiciário ou de representação do PGR.\n## Segurança pública (art. 144)\n• POLÍCIA CIVIL: dirigida por DELEGADO de carreira; polícia judiciária e apuração de infrações penais, RESSALVADA a competência da União e EXCETO as militares.\n• POLÍCIA PENAL: vinculada ao órgão administrador do sistema penal; segurança dos estabelecimentos penais.\n• PM: polícia ostensiva e preservação da ordem pública. PRF: rodovias federais. PF: polícia judiciária da União com exclusividade.\n• Polícias civis, PM, CBM e polícias penais estaduais subordinam-se aos GOVERNADORES.",
+  "lei": "União não intervém em município de Estado; quem intervém é o Estado.",
+  "pegadinhas": [
+   "Polícia civil não apura crimes militares.",
+   "Estados e municípios não criam crimes.",
+   "Polícia penal é comandada pelo órgão do sistema penal, não pela PM."
+  ],
+  "faceis": [
+   {
+    "q": "Legislar sobre direito penal é competência:",
+    "a": [
+     "privativa da União.",
+     "dos Estados.",
+     "dos Municípios.",
+     "concorrente de todos os entes.",
+     "exclusiva do Poder Judiciário."
+    ],
+    "e": "Art. 22, I, da CF: compete PRIVATIVAMENTE à União legislar sobre direito penal e processual."
+   },
+   {
+    "q": "Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem:",
+    "a": [
+     "as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.",
+     "a polícia ostensiva e a preservação da ordem pública.",
+     "o patrulhamento das rodovias federais.",
+     "a segurança dos presídios.",
+     "a defesa civil."
+    ],
+    "e": "Art. 144, §4º, com a ressalva da competência da União e a exceção das infrações militares."
+   },
+   {
+    "q": "A intervenção em um Município localizado no Estado de Minas Gerais pode ser decretada:",
+    "a": [
+     "pelo Estado de Minas Gerais.",
+     "pela União, diretamente.",
+     "pelo Supremo Tribunal Federal.",
+     "por outro Município.",
+     "pela Polícia Civil."
+    ],
+    "e": "Município dentro de Estado só sofre intervenção ESTADUAL (art. 35). A União só intervém em municípios de Território Federal."
+   }
+  ]
+ },
+ {
+  "id": "pc-adm-1",
+  "contest": "pcmg",
+  "materia": "Direito Administrativo",
+  "titulo": "Organização administrativa, princípios, poderes e atos",
+  "match": {
+   "subjects": [
+    "Direito Administrativo",
+    "Noções de Direito"
+   ],
+   "re": "órgão|autarquia|direta|indireta|desconcentra|descentraliza|poder|regulamentar|disciplinar|polícia|ato|princípio|impessoalidade|moralidade"
+  },
+  "resumo": "## Organização\n• ADMINISTRAÇÃO DIRETA: os próprios entes e seus ÓRGÃOS (sem personalidade jurídica). A Polícia Civil é ÓRGÃO do Estado.\n• DESCONCENTRAÇÃO: distribuição interna, que cria órgãos.\n• DESCENTRALIZAÇÃO: passa a atividade para outra pessoa jurídica, a ADMINISTRAÇÃO INDIRETA: autarquias e fundações públicas (direito público), empresas públicas e sociedades de economia mista (direito privado).\n## Princípios (LIMPE + implícitos)\n• Legalidade, impessoalidade, moralidade, publicidade, eficiência. Também supremacia e indisponibilidade do interesse público, razoabilidade e proporcionalidade.\n• Nepotismo (SV 13) viola impessoalidade e moralidade.\n## Poderes\n• HIERÁRQUICO: organizar, dar ordens, rever atos dos subordinados.\n• DISCIPLINAR: punir servidores e quem tem vínculo especial.\n• REGULAMENTAR: decretos para a fiel execução das leis.\n• DE POLÍCIA: limitar liberdade e propriedade dos PARTICULARES em favor do interesse público.\n• Abuso de poder: EXCESSO (fora da competência) ou DESVIO DE FINALIDADE (fim diferente do público).\n## Atributos do ato (PATI)\n• Presunção de legitimidade, Autoexecutoriedade, Tipicidade e Imperatividade.",
+  "lei": "Órgão = sem personalidade, Administração Direta, desconcentração. Autarquia = pessoa de direito público, Indireta, descentralização.",
+  "pegadinhas": [
+   "Punir servidor é poder DISCIPLINAR, não poder de polícia.",
+   "Desvio de finalidade torna o ato nulo mesmo que a sanção exista em lei.",
+   "Decreto que detalha lei = poder regulamentar."
+  ],
+  "faceis": [
+   {
+    "q": "A Polícia Civil de Minas Gerais é:",
+    "a": [
+     "um órgão da Administração Direta do Estado.",
+     "uma autarquia estadual.",
+     "uma empresa pública.",
+     "uma fundação privada.",
+     "uma entidade da Administração Indireta federal."
+    ],
+    "e": "A PCMG não tem personalidade jurídica própria: é ÓRGÃO do Estado, da Administração Direta, criado por desconcentração."
+   },
+   {
+    "q": "A aplicação de suspensão a um servidor que cometeu falta é manifestação do poder:",
+    "a": [
+     "disciplinar.",
+     "de polícia.",
+     "regulamentar.",
+     "normativo do Legislativo.",
+     "jurisdicional."
+    ],
+    "e": "Punir servidores por infrações funcionais é o PODER DISCIPLINAR."
+   },
+   {
+    "q": "O atributo que permite à Administração executar suas decisões sem ordem judicial é a:",
+    "a": [
+     "autoexecutoriedade.",
+     "tipicidade.",
+     "publicidade.",
+     "motivação.",
+     "discricionariedade."
+    ],
+    "e": "AUTOEXECUTORIEDADE: a Administração executa diretamente seus atos, como numa interdição."
+   }
+  ]
+ },
+ {
+  "id": "pc-adm-2",
+  "contest": "pcmg",
+  "materia": "Direito Administrativo",
+  "titulo": "Agentes públicos, responsabilidade civil e improbidade",
+  "match": {
+   "subjects": [
+    "Direito Administrativo",
+    "Noções de Direito"
+   ],
+   "re": "servidor|agente|estatutário|cargo|responsabilidade|indeniz|improbidade|8\\.429|enriquecimento"
+  },
+  "resumo": "## Agentes públicos\n• Servidor ESTATUTÁRIO ocupa CARGO público (regido por estatuto). Empregado público (CLT) ocupa EMPREGO.\n• Agente DE DIREITO: investidura regular. Agente DE FATO: investidura irregular ou em emergência.\n• Estabilidade (art. 41): 3 anos de efetivo exercício + avaliação especial de desempenho. Perde o cargo por sentença transitada em julgado, processo administrativo ou avaliação periódica insuficiente.\n## Responsabilidade civil do Estado (art. 37, §6º)\n• OBJETIVA: basta conduta, dano e nexo causal; não precisa provar culpa.\n• O agente responde perante o Estado em AÇÃO REGRESSIVA, se agiu com dolo ou culpa (responsabilidade SUBJETIVA).\n• STF (dupla garantia): a vítima processa o Estado, não o agente diretamente.\n• Morte de preso sob custódia: responsabilidade objetiva do Estado.\n## Improbidade (Lei 8.429/92, reforma de 2021)\n• Só há improbidade com DOLO.\n• Espécies: enriquecimento ilícito (art. 9º), lesão ao erário (art. 10) e atentado aos princípios (art. 11, rol taxativo).\n• O réu tem direito a ser interrogado; o silêncio não é confissão. Não há reexame necessário da sentença.\n• Sanções de outras esferas são compensadas.",
+  "lei": "Estado responde objetivamente; o agente responde em regresso, com dolo ou culpa. Improbidade exige dolo.",
+  "pegadinhas": [
+   "A responsabilidade do Estado não é subsidiária.",
+   "Improbidade culposa foi extinta em 2021.",
+   "Cargo é do estatutário; emprego é do celetista."
+  ],
+  "faceis": [
+   {
+    "q": "A responsabilidade civil do Estado por danos causados por seus agentes a terceiros é, em regra:",
+    "a": [
+     "objetiva.",
+     "subjetiva, exigindo prova de culpa.",
+     "inexistente.",
+     "subsidiária.",
+     "exclusiva do agente."
+    ],
+    "e": "Art. 37, §6º: o Estado responde OBJETIVAMENTE, bastando conduta, dano e nexo causal."
+   },
+   {
+    "q": "Após a reforma de 2021, o ato de improbidade administrativa exige:",
+    "a": [
+     "dolo.",
+     "apenas culpa leve.",
+     "apenas dano ao erário.",
+     "apenas ilegalidade.",
+     "condenação criminal prévia."
+    ],
+    "e": "A Lei 14.230/2021 deixou claro que só o DOLO configura improbidade."
+   },
+   {
+    "q": "A estabilidade do servidor público é adquirida após:",
+    "a": [
+     "3 anos de efetivo exercício e avaliação especial de desempenho.",
+     "a posse.",
+     "2 anos de exercício.",
+     "5 anos de exercício, sem avaliação.",
+     "a aprovação no concurso."
+    ],
+    "e": "Art. 41 da CF: 3 anos de efetivo exercício + avaliação especial de desempenho."
+   }
+  ]
+ },
+ {
+  "id": "pc-pen-1",
+  "contest": "pcmg",
+  "materia": "Direito Penal",
+  "titulo": "Teoria do crime: tentativa, erro, excludentes e concurso de pessoas",
+  "match": {
+   "subjects": [
+    "Direito Penal",
+    "Noções de Direito"
+   ],
+   "re": "tentativa|desist|arrepend|erro|legítima defesa|estado de necessidade|excludente|ilicitude|culpabilidade|partícipe|concurso|lei penal|retroag|imputabil"
+  },
+  "resumo": "## Crime: fato típico, ilícito e culpável\n• TENTATIVA (art. 14, II): iniciada a execução, não se consuma por circunstâncias ALHEIAS à vontade do agente. Pena reduzida de 1/3 a 2/3.\n• DESISTÊNCIA VOLUNTÁRIA e ARREPENDIMENTO EFICAZ (art. 15): o agente responde só pelos atos já praticados.\n• CRIME IMPOSSÍVEL (art. 17): ineficácia absoluta do meio ou impropriedade absoluta do objeto; não se pune.\n• ERRO NA EXECUÇÃO (art. 73): responde como se tivesse atingido a vítima pretendida.\n## Excludentes de ILICITUDE (art. 23)\n• Estado de necessidade (perigo atual não provocado), legítima defesa (agressão injusta, atual ou iminente), estrito cumprimento do dever legal e exercício regular de direito. Responde pelo excesso doloso ou culposo.\n## CULPABILIDADE\n• Menores de 18 e doentes mentais inteiramente incapazes são inimputáveis.\n## Concurso de pessoas (art. 29)\n• Quem concorre para o crime incide nas penas a ele cominadas, na medida de sua culpabilidade (partícipe: induz, instiga ou auxilia).\n## Lei penal no tempo\n• Não há crime sem lei anterior. A lei mais grave não retroage; a mais benéfica retroage.\n• Limite de cumprimento de pena: 40 anos (Pacote Anticrime).",
+  "lei": "Desistiu por vontade própria → responde só pelo que já fez. Não consumou por fator externo → tentativa.",
+  "pegadinhas": [
+   "Inimputabilidade exclui a culpabilidade, não a ilicitude.",
+   "Excesso nas excludentes é punível.",
+   "O limite de 30 anos mudou para 40."
+  ],
+  "faceis": [
+   {
+    "q": "Quando, iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente, ocorre:",
+    "a": [
+     "tentativa.",
+     "desistência voluntária.",
+     "arrependimento eficaz.",
+     "crime impossível.",
+     "legítima defesa."
+    ],
+    "e": "É a definição de TENTATIVA (art. 14, II, do CP)."
+   },
+   {
+    "q": "É causa excludente de ilicitude prevista no art. 23 do Código Penal:",
+    "a": [
+     "a legítima defesa.",
+     "a embriaguez voluntária.",
+     "a menoridade.",
+     "a confissão.",
+     "o arrependimento posterior."
+    ],
+    "e": "O art. 23 lista estado de necessidade, LEGÍTIMA DEFESA, estrito cumprimento do dever legal e exercício regular de direito."
+   },
+   {
+    "q": "Uma lei nova que torna crime uma conduta antes permitida:",
+    "a": [
+     "não alcança fatos anteriores à sua vigência.",
+     "alcança todos os fatos passados.",
+     "alcança apenas fatos dos últimos 5 anos.",
+     "alcança fatos passados se o réu for reincidente.",
+     "alcança fatos passados com pena reduzida."
+    ],
+    "e": "Pela anterioridade, a lei penal mais grave não retroage: só alcança fatos posteriores à sua vigência."
+   }
+  ]
+ },
+ {
+  "id": "pc-pen-2",
+  "contest": "pcmg",
+  "materia": "Direito Penal",
+  "titulo": "Crimes em espécie: pessoa, patrimônio, dignidade sexual e Administração",
+  "match": {
+   "subjects": [
+    "Direito Penal",
+    "Noções de Direito"
+   ],
+   "re": "homicídio|lesão|furto|roubo|extorsão|apropriação|estelionato|estupro|importunação|assédio|peculato|concussão|corrupção|prevaricação|tráfico de influência|denunciação|comunicação falsa"
+  },
+  "resumo": "## Patrimônio\n• FURTO: subtrair sem violência (repouso noturno: +1/3, não se aplica ao furto qualificado – STJ).\n• ROUBO: subtrair com violência ou grave ameaça. Consuma-se com a inversão da posse, mesmo breve (Súmula 582 STJ). Arma branca: aumento de 1/3 até metade.\n• EXTORSÃO: obrigar a vítima a FAZER algo (a colaboração dela é indispensável).\n• APROPRIAÇÃO INDÉBITA: já tinha a posse lícita e se apropria.\n• ESTELIONATO: engana a vítima para obter vantagem.\n## Pessoa\n• Lesão GRAVE: incapacidade para as ocupações habituais por MAIS de 30 dias, entre outras hipóteses. Lesão contra policial no exercício da função: aumento de 1/3 a 2/3.\n• Homicídio contra menor de 14 é qualificado (2022). Feminicídio virou crime autônomo (art. 121-A, 2024).\n## Dignidade sexual\n• IMPORTUNAÇÃO SEXUAL (215-A): ato libidinoso contra alguém sem anuência.\n• ASSÉDIO SEXUAL (216-A): exige superioridade hierárquica.\n• REGISTRO NÃO AUTORIZADO da intimidade sexual (216-B).\n## Contra a Administração\n• PECULATO: o funcionário se apropria ou desvia bem de que tem a posse pelo cargo.\n• CONCUSSÃO: EXIGIR vantagem. CORRUPÇÃO PASSIVA: SOLICITAR ou receber. CORRUPÇÃO ATIVA: particular oferece ou promete.\n• PREVARICAÇÃO: retardar ou deixar de praticar ato por interesse ou sentimento pessoal.\n• TRÁFICO DE INFLUÊNCIA: vantagem a pretexto de influir em funcionário público.\n• DENUNCIAÇÃO CALUNIOSA: dar causa a investigação contra pessoa determinada sabendo-a inocente. COMUNICAÇÃO FALSA de crime: sem apontar autor determinado.",
+  "lei": "O verbo decide: exigir = concussão; solicitar = corrupção passiva; oferecer = corrupção ativa.",
+  "pegadinhas": [
+   "Roubo consumado mesmo com prisão logo depois.",
+   "Assédio exige hierarquia; importunação não.",
+   "Uma semana de afastamento não é lesão grave."
+  ],
+  "faceis": [
+   {
+    "q": "O funcionário público que EXIGE vantagem indevida em razão da função comete:",
+    "a": [
+     "concussão.",
+     "corrupção passiva.",
+     "corrupção ativa.",
+     "peculato.",
+     "prevaricação."
+    ],
+    "e": "EXIGIR é o verbo da CONCUSSÃO (art. 316). Solicitar ou receber é corrupção passiva."
+   },
+   {
+    "q": "Subtrair coisa alheia móvel mediante grave ameaça caracteriza:",
+    "a": [
+     "roubo.",
+     "furto.",
+     "apropriação indébita.",
+     "estelionato.",
+     "receptação."
+    ],
+    "e": "Subtração com violência ou GRAVE AMEAÇA à pessoa é ROUBO (art. 157)."
+   },
+   {
+    "q": "Praticar ato libidinoso contra alguém, sem sua anuência, para satisfazer a própria lascívia, configura:",
+    "a": [
+     "importunação sexual.",
+     "assédio sexual.",
+     "violação sexual mediante fraude.",
+     "ato obsceno.",
+     "constrangimento ilegal."
+    ],
+    "e": "É a IMPORTUNAÇÃO SEXUAL (art. 215-A). O assédio exige superioridade hierárquica."
+   }
+  ]
+ },
+ {
+  "id": "pc-pp-1",
+  "contest": "pcmg",
+  "materia": "Direito Processual Penal",
+  "titulo": "Inquérito policial e ação penal",
+  "match": {
+   "subjects": [
+    "Direito Processual Penal",
+    "Noções de Direito"
+   ],
+   "re": "inquérito|autoridade policial|arquiv|representação|ação penal|denúncia|notitia"
+  },
+  "resumo": "## Inquérito policial\n• Procedimento administrativo, inquisitivo, escrito e sigiloso, presidido pelo DELEGADO.\n• DISPENSÁVEL: se o MP já tiver elementos, pode denunciar sem ele.\n• Prazos (art. 10): 10 dias com o indiciado PRESO; 30 dias SOLTO (prorrogável).\n• A autoridade policial NÃO pode arquivar o inquérito (art. 17).\n• Arquivado por falta de base, a polícia pode fazer novas pesquisas se surgirem outras provas (art. 18).\n• O MP só pede a devolução para diligências imprescindíveis (art. 16).\n• Advogado tem acesso aos elementos JÁ DOCUMENTADOS (SV 14).\n## Primeiras providências (art. 6º)\n• Ir ao local e preservá-lo até a chegada dos PERITOS; apreender objetos APÓS LIBERADOS PELOS PERITOS; ouvir ofendido e indiciado; determinar exame de corpo de delito; colher informações sobre filhos do preso.\n## Ação penal\n• Pública INCONDICIONADA: o MP age sozinho.\n• Pública CONDICIONADA À REPRESENTAÇÃO: depende da vítima. Prazo de 6 meses (decadência), contado de quando ela soube quem é o autor. Irretratável depois de oferecida a denúncia.\n• Se a representação já trouxer elementos, o MP dispensa o inquérito e denuncia em 15 dias.\n• PRIVADA: a vítima propõe por queixa-crime.",
+  "lei": "Delegado não arquiva inquérito; preso = 10 dias; solto = 30 dias.",
+  "pegadinhas": [
+   "Objetos são apreendidos após liberação dos PERITOS, não dos investigadores.",
+   "A representação se retrata só até o oferecimento da denúncia.",
+   "Inquérito é dispensável."
+  ],
+  "faceis": [
+   {
+    "q": "Segundo o CPP, a autoridade policial:",
+    "a": [
+     "não poderá mandar arquivar os autos de inquérito.",
+     "pode arquivar o inquérito se não houver provas.",
+     "pode arquivar com autorização da vítima.",
+     "arquiva o inquérito após 30 dias.",
+     "decide sozinha sobre a denúncia."
+    ],
+    "e": "Art. 17 do CPP: a autoridade policial NÃO poderá mandar arquivar autos de inquérito."
+   },
+   {
+    "q": "Estando o indiciado preso, o inquérito deve terminar no prazo de:",
+    "a": [
+     "10 dias.",
+     "30 dias.",
+     "60 dias.",
+     "90 dias.",
+     "5 dias."
+    ],
+    "e": "Art. 10 do CPP: 10 dias se preso; 30 dias se solto."
+   },
+   {
+    "q": "Na ação penal pública condicionada, o prazo para a vítima oferecer representação é de:",
+    "a": [
+     "6 meses.",
+     "30 dias.",
+     "1 ano.",
+     "2 anos.",
+     "15 dias."
+    ],
+    "e": "Art. 38 do CPP: 6 meses, contados do dia em que a vítima souber quem é o autor do crime."
+   }
+  ]
+ },
+ {
+  "id": "pc-pp-2",
+  "contest": "pcmg",
+  "materia": "Direito Processual Penal",
+  "titulo": "Prisões, flagrante e provas",
+  "match": {
+   "subjects": [
+    "Direito Processual Penal",
+    "Noções de Direito"
+   ],
+   "re": "prisão|flagrante|preventiva|temporária|prova|perícia|corpo de delito|cadeia de custódia|ilícita|testemunha"
+  },
+  "resumo": "## Flagrante (art. 302)\n• Está cometendo, acaba de cometer, é PERSEGUIDO LOGO APÓS ou é ENCONTRADO LOGO DEPOIS com objetos que façam presumir a autoria.\n• Lavratura (art. 304): ouve o condutor (recibo do preso), as testemunhas e interroga o preso, colhendo assinaturas.\n• Comunicação IMEDIATA ao juiz, ao MP e à família; auto ao juiz em até 24 HORAS (cópia à Defensoria se não houver advogado).\n## Preventiva\n• Não pode ser decretada de ofício: só a requerimento do MP, do querelante ou do assistente, ou por representação do delegado.\n• Revisão da necessidade a cada 90 dias.\n## Provas\n• Livre apreciação da prova produzida em contraditório; não pode condenar só com elementos do inquérito, salvo provas cautelares, não repetíveis e antecipadas (art. 155).\n• Provas ilícitas: inadmissíveis, desentranhadas e inutilizadas (art. 157).\n• Infração que deixa vestígios: exame de corpo de delito obrigatório; a confissão não o supre (art. 158).\n• O juiz não fica adstrito ao laudo (art. 182).\n## Cadeia de custódia (art. 158-B)\n• Reconhecimento → isolamento → fixação → coleta → acondicionamento → transporte → recebimento → processamento → armazenamento → descarte.",
+  "lei": "Flagrante: comunicação imediata e auto ao juiz em 24 h. Preventiva nunca de ofício.",
+  "pegadinhas": [
+   "Encontrado dias depois não é flagrante.",
+   "Confissão não substitui o exame de corpo de delito.",
+   "Fixação = descrição DETALHADA do vestígio."
+  ],
+  "faceis": [
+   {
+    "q": "O auto de prisão em flagrante deve ser encaminhado ao juiz em até:",
+    "a": [
+     "24 horas.",
+     "48 horas.",
+     "72 horas.",
+     "5 dias.",
+     "10 dias."
+    ],
+    "e": "Art. 306, §1º, do CPP: em até 24 horas após a prisão."
+   },
+   {
+    "q": "Quando a infração deixa vestígios, é indispensável:",
+    "a": [
+     "o exame de corpo de delito.",
+     "a confissão do acusado.",
+     "a reconstituição do crime.",
+     "o depoimento de 3 testemunhas.",
+     "a prisão preventiva."
+    ],
+    "e": "Art. 158 do CPP: o exame de corpo de delito é indispensável, e a confissão não pode supri-lo."
+   },
+   {
+    "q": "Após o Pacote Anticrime, a prisão preventiva:",
+    "a": [
+     "não pode ser decretada de ofício pelo juiz.",
+     "pode ser decretada pelo delegado.",
+     "pode ser decretada de ofício em qualquer fase.",
+     "dura no máximo 30 dias.",
+     "dispensa fundamentação."
+    ],
+    "e": "Art. 311 do CPP: depende de requerimento do MP, do querelante, do assistente ou de representação do delegado."
+   }
+  ]
+ },
+ {
+  "id": "pc-leg-1",
+  "contest": "pcmg",
+  "materia": "Legislação Extravagante",
+  "titulo": "Leis especiais: Maria da Penha, Drogas, Desarmamento, Crime Organizado e Abuso de Autoridade",
+  "match": {
+   "subjects": [
+    "Legislação Extravagante",
+    "Noções de Direito"
+   ],
+   "re": "11\\.340|Maria da Penha|11\\.343|drogas|10\\.826|arma|12\\.850|organiza|infiltra|13\\.869|abuso|hediond|8\\.072|tortura|7\\.210|execução penal|saída"
+  },
+  "resumo": "## Maria da Penha (Lei 11.340/06)\n• Violência física, psicológica, sexual, patrimonial e moral.\n• Medidas protetivas podem ser concedidas de imediato, sem audiência e sem manifestação prévia do MP, e independem de inquérito ou BO.\n• Delegado pode afastar o agressor do lar onde o município não for sede de comarca.\n• Não se aplica a Lei 9.099 (sem transação). Proibidas cesta básica e multa isolada.\n• Oitiva da vítima sem contato com o agressor e sem revitimização.\n## Drogas (Lei 11.343/06)\n• Consumo pessoal (art. 28): sem prisão; advertência, serviços e medida educativa.\n• Tráfico privilegiado: primário, bons antecedentes, sem dedicação ao crime e SEM integrar organização: redução de 1/6 a 2/3.\n• Laudo de constatação por perito oficial ou UMA pessoa idônea. Destruição pelo delegado em 15 dias.\n## Desarmamento (Lei 10.826/03)\n• POSSE (art. 12): dentro de casa ou no trabalho (sendo titular). PORTE (art. 14): fora disso. Omissão de cautela: menor de 18.\n## Organização criminosa (Lei 12.850/13)\n• 4 ou mais pessoas, estrutura e divisão de tarefas, crimes com pena máxima acima de 4 anos ou transnacionais.\n• Infiltração: autorização judicial; até 6 meses, com renovações.\n## Abuso de autoridade (Lei 13.869/19)\n• Exige finalidade específica: prejudicar, beneficiar ou capricho/satisfação pessoal. Divergência de interpretação não é crime.\n## LEP\n• Permissão de saída (com escolta, autorizada pelo diretor): fechado, semiaberto e provisórios, em morte ou doença grave de familiar. Saída temporária: semiaberto.",
+  "lei": "Posse = dentro de casa/trabalho; porte = fora. Organização criminosa = 4+ pessoas.",
+  "pegadinhas": [
+   "Laudo de constatação: UMA pessoa idônea, não duas.",
+   "Medida protetiva não depende de manifestação prévia do MP.",
+   "Saída temporária é do semiaberto; permissão de saída vale também para o fechado."
+  ],
+  "faceis": [
+   {
+    "q": "Segundo a Lei 12.850/2013, a organização criminosa exige a associação de, no mínimo:",
+    "a": [
+     "4 pessoas.",
+     "2 pessoas.",
+     "3 pessoas.",
+     "5 pessoas.",
+     "10 pessoas."
+    ],
+    "e": "Art. 1º, §1º: 4 ou mais pessoas, estruturalmente ordenadas e com divisão de tarefas."
+   },
+   {
+    "q": "Manter arma de fogo de uso permitido dentro de casa, sem registro, configura:",
+    "a": [
+     "posse irregular de arma de fogo.",
+     "porte ilegal de arma de fogo.",
+     "disparo de arma de fogo.",
+     "tráfico internacional de arma.",
+     "omissão de cautela."
+    ],
+    "e": "Dentro da residência é POSSE (art. 12). Fora dela é porte (art. 14)."
+   },
+   {
+    "q": "Na Lei Maria da Penha, as medidas protetivas de urgência podem ser concedidas:",
+    "a": [
+     "de imediato, independentemente de audiência das partes.",
+     "somente após o fim do processo criminal.",
+     "apenas se houver condenação anterior.",
+     "somente com prova pericial.",
+     "só pelo Tribunal de Justiça."
+    ],
+    "e": "Art. 19, §1º: podem ser concedidas de imediato, sem audiência das partes e sem manifestação prévia do MP."
+   }
+  ]
+ },
+ {
+  "id": "pc-dh-1",
+  "contest": "pcmg",
+  "materia": "Direitos Humanos",
+  "titulo": "Direitos humanos: características, sistemas de proteção e história",
+  "match": {
+   "subjects": [
+    "Direitos Humanos"
+   ],
+   "re": "."
+  },
+  "resumo": "## Características\n• Universalidade, historicidade, essencialidade, inalienabilidade, irrenunciabilidade, IMPRESCRITIBILIDADE, indivisibilidade e interdependência.\n## Sistema global (ONU)\n• Carta da ONU (1945), DUDH (1948), Pactos de Direitos Civis e Políticos e de Direitos Econômicos, Sociais e Culturais (1966).\n• Alto Comissariado da ONU para os Direitos Humanos (Genebra, criado em 1993).\n## Sistema interamericano (OEA)\n• Convenção Americana (Pacto de São José, 1969). Protocolo de San Salvador (direitos sociais).\n• COMISSÃO (Washington): recebe petições de pessoas e ONGs.\n• CORTE (San José): 7 juízes; só a Comissão e os Estados levam casos; sentenças obrigatórias, sem homologação pelo STJ.\n• Convenção Interamericana contra o Racismo: aprovada com status de EMENDA (rito do art. 5º, §3º), promulgada em 2022.\n## Marcos históricos\n• Magna Carta (1215), Bill of Rights (1689, fim do absolutismo inglês), Declaração francesa (1789, jusnaturalista e universal), Constituição Mexicana (1917, primeira com direitos trabalhistas), Weimar (1919), Tratado de Versalhes (1919, criou a OIT).\n## Uso da força (ONU, 1990)\n• Legalidade, necessidade e proporcionalidade; arma de fogo só contra ameaça iminente de morte ou ferimento grave.",
+  "lei": "Indivíduo peticiona à Comissão; a Corte julga casos levados pela Comissão ou pelos Estados.",
+  "pegadinhas": [
+   "A Corte Internacional de Justiça é da ONU, não do sistema interamericano.",
+   "A primeira constituição social foi a Mexicana (1917).",
+   "Direitos humanos são imprescritíveis e irrenunciáveis."
+  ],
+  "faceis": [
+   {
+    "q": "No sistema interamericano, a petição de uma pessoa que teve seus direitos violados deve ser dirigida à:",
+    "a": [
+     "Comissão Interamericana de Direitos Humanos.",
+     "Corte Interamericana, diretamente.",
+     "Corte Internacional de Justiça.",
+     "Assembleia Geral da ONU.",
+     "Polícia Federal."
+    ],
+    "e": "O indivíduo peticiona à COMISSÃO (art. 44 da Convenção Americana)."
+   },
+   {
+    "q": "A característica dos direitos humanos que impede que eles se percam com o passar do tempo é a:",
+    "a": [
+     "imprescritibilidade.",
+     "historicidade.",
+     "universalidade.",
+     "inalienabilidade.",
+     "relatividade."
+    ],
+    "e": "IMPRESCRITIBILIDADE: os direitos não se perdem pelo decurso do tempo."
+   },
+   {
+    "q": "A Declaração Universal dos Direitos Humanos foi aprovada em:",
+    "a": [
+     "1948, pela ONU.",
+     "1789, na França.",
+     "1969, na Costa Rica.",
+     "1988, no Brasil.",
+     "1215, na Inglaterra."
+    ],
+    "e": "A DUDH foi adotada pela Assembleia Geral da ONU em 10 de dezembro de 1948."
+   }
+  ]
+ },
+ {
+  "id": "pc-ml-1",
+  "contest": "pcmg",
+  "materia": "Medicina Legal",
+  "titulo": "Medicina legal: perícia, traumatologia, asfixias e tanatologia",
+  "match": {
+   "subjects": [
+    "Medicina Legal"
+   ],
+   "re": "."
+  },
+  "resumo": "## Perícia e documentos\n• Corpo de delito: conjunto de vestígios materiais do crime.\n• Laudo: escrito pelo próprio perito. Parecer: opinião de especialista sobre perícia feita. Atestado: afirmação simples de fato médico.\n• O juiz não fica adstrito ao laudo.\n## Traumatologia (instrumento → lesão)\n• Perfurante (agulha) → punctória. Cortante (bisturi) → incisa. Contundente (soco, pau) → contusa.\n• Perfurocortante (faca) → PERFUROINCISA. Perfurocontundente (projétil) → PERFUROCONTUSA. Cortocontundente (facão, machado) → cortocontusa.\n• Entrada do projétil: orla de escoriação/contusão e enxugo (anel de Fisch), a qualquer distância. Tiro próximo: tatuagem, esfumaçamento e queimadura.\n## Asfixias\n• ENFORCAMENTO: laço + peso do corpo. ESTRANGULAMENTO: laço + força ativa externa. ESGANADURA: mãos.\n• Sufocação direta (boca e nariz) e indireta (compressão do tórax).\n## Tanatologia\n• Período de incerteza: primeiras ~6 horas.\n• Livores (hipóstases): fixam-se em ~8–12 h. Rigidez: começa na face/mandíbula (1–2 h), generaliza em 6–8 h (lei de Nysten).\n• Putrefação: mancha verde abdominal em 18–24 h (fenômeno tardio).\n## Identificação\n• Papiloscopia (no Brasil, 12 pontos coincidentes), odontologia (ante x post mortem), DNA (não é sempre a melhor opção).",
+  "lei": "Faca = perfuroincisa; projétil = perfurocontusa. Laço + peso = enforcamento; laço + força = estrangulamento; mãos = esganadura.",
+  "pegadinhas": [
+   "O anel de Fisch existe em qualquer distância.",
+   "Putrefação é fenômeno tardio.",
+   "\"DNA sempre é melhor\" está errado."
+  ],
+  "faceis": [
+   {
+    "q": "A lesão produzida por projétil de arma de fogo é classificada como:",
+    "a": [
+     "perfurocontusa.",
+     "incisa.",
+     "cortocontusa.",
+     "perfuroincisa.",
+     "punctória."
+    ],
+    "e": "O projétil perfura e contunde ao mesmo tempo: lesão PERFUROCONTUSA."
+   },
+   {
+    "q": "A asfixia por constrição do pescoço feita com as mãos chama-se:",
+    "a": [
+     "esganadura.",
+     "enforcamento.",
+     "estrangulamento.",
+     "afogamento.",
+     "sufocação indireta."
+    ],
+    "e": "ESGANADURA é a constrição do pescoço pelas mãos."
+   },
+   {
+    "q": "A lesão causada por faca, que tem ponta e gume, é chamada:",
+    "a": [
+     "perfuroincisa.",
+     "contusa.",
+     "perfurocontusa.",
+     "punctória.",
+     "escoriação."
+    ],
+    "e": "Instrumento perfurocortante (ponta + gume) produz lesão PERFUROINCISA."
+   }
+  ]
+ },
+ {
+  "id": "pc-crim-1",
+  "contest": "pcmg",
+  "materia": "Criminologia",
+  "titulo": "Criminologia: escolas, teorias, vitimologia e prevenção",
+  "match": {
+   "subjects": [
+    "Criminologia"
+   ],
+   "re": "."
+  },
+  "resumo": "## Conceito e objeto\n• Ciência EMPÍRICA e INTERDISCIPLINAR. Objetos: o delito, o delinquente, a VÍTIMA e o controle social.\n• Dogmática penal: as normas. Política criminal: as estratégias do Estado para prevenir e reprimir.\n## Escolas\n• CLÁSSICA (Beccaria, Carrara): livre-arbítrio; a pena como resposta ao crime.\n• POSITIVISTA (Lombroso, Ferri, Garofalo): paradigma ETIOLÓGICO (causas); criminoso nato, atavismo (Lombroso).\n• Sociológicas: Escola de Chicago (cidade e desorganização social), ANOMIA (Durkheim e Merton: desvio é normal até certo limite), ASSOCIAÇÃO DIFERENCIAL (Sutherland: o crime se aprende; \"colarinho branco\"), SUBCULTURA (Cohen), ETIQUETAMENTO/labelling (a reação social rotula), CRIMINOLOGIA CRÍTICA (desigualdade estrutural; punir mais os poderosos, menos os pequenos delitos).\n## Política criminal\n• Tolerância Zero (Nova York, anos 90), janelas quebradas (Wilson e Kelling), Direito Penal do Inimigo (Jakobs), Direito Penal Mínimo, política atuarial (estatística de risco).\n## Vitimologia\n• Vitimização primária (o crime), SECUNDÁRIA (o sistema: delegacia, processo) e terciária (família, comunidade).\n## Cifras\n• Negra (não chega ao Estado), dourada (colarinho branco), amarela (abuso de agentes públicos não denunciado), verde (ambientais), cinza.\n## Prevenção\n• Primária (causas sociais), secundária (grupos e áreas de risco, policiamento), terciária (reincidência, ressocialização).\n## Justiça restaurativa\n• Foco na reparação do dano e no diálogo entre vítima, infrator e comunidade, e não só na punição pelo Estado.",
+  "lei": "Lombroso = positivista (criminoso nato). Sutherland = associação diferencial. Revitimização pelo sistema = vitimização secundária.",
+  "pegadinhas": [
+   "Lombroso não é da Escola Clássica.",
+   "Direito Penal do Inimigo é de Jakobs, não de Roxin.",
+   "Policiamento em área de risco é prevenção secundária."
+  ],
+  "faceis": [
+   {
+    "q": "Cesare Lombroso, autor da ideia do \"criminoso nato\", pertence à Escola:",
+    "a": [
+     "Positivista.",
+     "Clássica.",
+     "Crítica.",
+     "de Chicago.",
+     "Abolicionista."
+    ],
+    "e": "Lombroso é o grande nome da Escola POSITIVISTA, que buscava as causas biológicas do crime."
+   },
+   {
+    "q": "O sofrimento causado à vítima pelo mau atendimento na delegacia e no processo é chamado de vitimização:",
+    "a": [
+     "secundária.",
+     "primária.",
+     "terciária.",
+     "quaternária.",
+     "dourada."
+    ],
+    "e": "VITIMIZAÇÃO SECUNDÁRIA é a causada pelas instâncias formais de controle (polícia, Justiça)."
+   },
+   {
+    "q": "Os crimes que nunca chegam ao conhecimento das autoridades formam a chamada cifra:",
+    "a": [
+     "negra.",
+     "dourada.",
+     "verde.",
+     "amarela.",
+     "azul."
+    ],
+    "e": "CIFRA NEGRA é a criminalidade oculta, que não aparece nas estatísticas oficiais."
+   }
+  ]
+ }
 ]

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "pc-port-red",
+  "contest": "pcmg",
+  "materia": "Português",
+  "titulo": "Redação oficial (Manual de Redação da Presidência)",
+  "match": {
+   "subjects": [
+    "Português"
+   ],
+   "re": "Manual de Redação|redação oficial|comunicação oficial|Vossa|concisão|impessoalidade|precisão|clareza|formalidade"
+  },
+  "resumo": "## Para que serve\n• A FGV cobra os atributos da redação oficial a partir do Manual de Redação da Presidência da República (3ª edição, 2018).\n## Atributos da redação oficial\n• CLAREZA E PRECISÃO: o texto deve ser entendido de imediato e sem duplo sentido. Precisão = evitar ambiguidade.\n• OBJETIVIDADE: ir direto ao assunto, sem rodeios.\n• CONCISÃO: o máximo de informação com o mínimo de palavras, sem cortar o que é necessário.\n• COESÃO E COERÊNCIA: ideias bem ligadas e sem contradição.\n• IMPESSOALIDADE: o texto fala em nome do serviço público, sem opiniões e impressões pessoais.\n• FORMALIDADE E PADRONIZAÇÃO: linguagem formal, norma-padrão e padrão gráfico uniforme.\n• USO DA NORMA-PADRÃO: gramática correta, sem gírias nem jargões desnecessários.\n## Pronomes de tratamento\n• Concordam na 3ª PESSOA: \"Vossa Excelência receberá seu relatório\".\n• VOSSA (falando COM a pessoa) x SUA (falando SOBRE a pessoa): \"Sua Excelência, o Governador, chegou\".\n• Adjetivos concordam com o sexo da pessoa: \"Vossa Excelência está cansado\" (para homem).\n• Vossa Excelência: chefes de Poder, ministros, governadores, juízes, deputados etc. Vossa Senhoria: demais autoridades e particulares.\n## Padrão ofício\n• Desde a 3ª edição, ofício, memorando e aviso foram unificados no padrão OFÍCIO.\n• Fechos: \"Respeitosamente\" (para autoridade superior) e \"Atenciosamente\" (mesma hierarquia ou inferior).",
+  "lei": "Precisão = sem duplo sentido. Concisão = máximo de informação com mínimo de palavras. Pronome de tratamento = verbo na 3ª pessoa.",
+  "pegadinhas": [
+   "Concisão não é cortar ideias; é cortar palavras inúteis.",
+   "\"Vossa Excelência\" leva o verbo para a 3ª pessoa, não para a 2ª.",
+   "\"Respeitosamente\" é para superior; \"Atenciosamente\", para igual ou inferior."
+  ],
+  "faceis": [
+   {
+    "q": "Na redação oficial, o pronome \"Vossa Excelência\" leva o verbo para a:",
+    "a": [
+     "terceira pessoa.",
+     "segunda pessoa do singular.",
+     "segunda pessoa do plural.",
+     "primeira pessoa do plural.",
+     "pessoa que o autor preferir."
+    ],
+    "e": "Pronomes de tratamento concordam na 3ª pessoa: \"Vossa Excelência receberá\"."
+   },
+   {
+    "q": "Segundo o Manual de Redação, o fecho \"Respeitosamente\" é usado em comunicações dirigidas a:",
+    "a": [
+     "autoridades de hierarquia superior.",
+     "autoridades de mesma hierarquia.",
+     "servidores de hierarquia inferior.",
+     "particulares, apenas.",
+     "qualquer destinatário, indistintamente."
+    ],
+    "e": "\"Respeitosamente\" é para autoridade superior; \"Atenciosamente\", para mesma hierarquia ou inferior."
+   },
+   {
+    "q": "Na redação oficial, para falar SOBRE uma autoridade (e não diretamente com ela), usa-se:",
+    "a": [
+     "Sua Excelência.",
+     "Vossa Excelência.",
+     "Vossa Mercê.",
+     "Tu.",
+     "Vós."
+    ],
+    "e": "VOSSA é usado quando se fala COM a autoridade; SUA, quando se fala SOBRE ela: \"Sua Excelência, o Governador, chegou\"."
+   }
+  ]
+ }
+]

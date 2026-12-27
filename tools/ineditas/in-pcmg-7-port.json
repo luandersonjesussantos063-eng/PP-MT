@@ -1,0 +1,353 @@
+[
+{
+"s": "Português",
+"t": "Interpretação de texto – ideia central",
+"q": "Texto: \"A tecnologia mudou a investigação criminal, mas não substituiu o trabalho de campo. Câmeras e bancos de dados apontam caminhos; quem confirma os fatos ainda é o investigador que ouve, observa e confronta versões.\"\nA ideia central do texto é que:",
+"a": [
+"a tecnologia ajuda, mas não dispensa o trabalho humano de campo.",
+"as câmeras tornaram o investigador desnecessário nas ruas e nas delegacias.",
+"os bancos de dados confirmam os fatos sem ajuda humana.",
+"o trabalho de campo ficou ultrapassado com a tecnologia.",
+"a investigação criminal não sofreu mudança alguma."
+],
+"e": "O \"mas\" introduz a ideia principal: a tecnologia mudou a investigação, MAS não substituiu o trabalho de campo. As demais opções contradizem o texto ou exageram."
+},
+{
+"s": "Português",
+"t": "Interpretação de texto – inferência",
+"q": "Texto: \"Na delegacia, o atendimento à vítima começou a ser feito em sala reservada. Desde então, aumentou o número de mulheres que concluem o registro da ocorrência.\"\nInfere-se corretamente do texto que:",
+"a": [
+"a privacidade do atendimento parece ter favorecido a conclusão dos registros.",
+"antes da mudança nenhuma mulher registrava ocorrências na delegacia.",
+"a sala reservada foi criada para reduzir o trabalho dos policiais de plantão na delegacia.",
+"o número de crimes contra mulheres aumentou depois da mudança.",
+"as vítimas passaram a ser atendidas apenas por policiais mulheres."
+],
+"e": "O texto relaciona a sala reservada ao aumento de registros CONCLUÍDOS; a inferência segura é que a privacidade ajudou. \"Nenhuma\" extrapola; o aumento é de registros concluídos, não de crimes; o sexo do atendente não é citado."
+},
+{
+"s": "Português",
+"t": "Interpretação de texto – sentido de palavra",
+"q": "Texto: \"O depoimento, embora longo, foi lacônico nos pontos que interessavam à investigação.\"\nNo contexto, \"lacônico\" significa:",
+"a": [
+"breve, com poucas palavras.",
+"contraditório e confuso.",
+"detalhado, minucioso e extenso.",
+"emocionado e exagerado.",
+"falso e enganoso."
+],
+"e": "LACÔNICO é quem fala pouco, de forma breve. O \"embora longo\" marca justamente o contraste: no geral o depoimento foi longo, mas curto nos pontos importantes."
+},
+{
+"s": "Português",
+"t": "Interpretação de texto – função do conectivo",
+"q": "Texto: \"A perícia não encontrou digitais na arma; logo, a autoria precisará ser demonstrada por outras provas.\"\nO conectivo \"logo\" introduz, em relação ao trecho anterior, uma:",
+"a": [
+"conclusão.",
+"oposição.",
+"condição.",
+"explicação.",
+"concessão."
+],
+"e": "LOGO é conjunção conclusiva: como não há digitais, conclui-se que serão necessárias outras provas."
+},
+{
+"s": "Português",
+"t": "Interpretação de texto – reescritura",
+"q": "Assinale a reescritura que mantém o sentido original de \"Apesar de cansados, os agentes concluíram a diligência\".",
+"a": [
+"Embora estivessem cansados, os agentes concluíram a diligência.",
+"Porque estavam cansados, os agentes concluíram a diligência.",
+"Se estivessem cansados, os agentes concluiriam a diligência.",
+"Os agentes concluíram a diligência para que ficassem cansados.",
+"Os agentes, como estavam cansados, não concluíram a diligência."
+],
+"e": "\"Apesar de\" tem valor CONCESSIVO, assim como \"embora\". As outras opções mudam o sentido para causa, condição, finalidade ou negação."
+},
+{
+"s": "Português",
+"t": "Interpretação de texto – tipologia",
+"q": "Texto: \"Ao chegar ao local, isole a área, impeça a entrada de curiosos e aguarde a equipe de perícia.\"\nO trecho tem predominância do tipo textual:",
+"a": [
+"injuntivo.",
+"narrativo.",
+"descritivo.",
+"argumentativo.",
+"expositivo."
+],
+"e": "Os verbos no imperativo (isole, impeça, aguarde) dão instruções: tipo INJUNTIVO."
+},
+{
+"s": "Português",
+"t": "Redação oficial – atributos",
+"q": "Segundo o Manual de Redação da Presidência da República, a característica da comunicação oficial que exige evitar ambiguidades e duplo sentido é a:",
+"a": [
+"precisão.",
+"impessoalidade.",
+"formalidade.",
+"padronização.",
+"concisão."
+],
+"e": "A PRECISÃO evita ambiguidade e duplo sentido. Concisão é dizer o máximo com o mínimo de palavras; impessoalidade é não usar marcas pessoais; formalidade e padronização dizem respeito ao padrão do texto oficial."
+},
+{
+"s": "Português",
+"t": "Redação oficial – pronomes de tratamento",
+"q": "De acordo com o Manual de Redação da Presidência da República, ao usar pronomes de tratamento como \"Vossa Excelência\", a concordância verbal deve ser feita na:",
+"a": [
+"terceira pessoa.",
+"segunda pessoa do singular.",
+"segunda pessoa do plural.",
+"primeira pessoa do plural.",
+"pessoa escolhida pelo autor."
+],
+"e": "Embora se dirijam à segunda pessoa, os pronomes de tratamento levam o verbo e os possessivos à TERCEIRA pessoa: \"Vossa Excelência receberá seu relatório\"."
+},
+{
+"s": "Português",
+"t": "Redação oficial – concisão",
+"q": "Segundo o Manual de Redação da Presidência da República, a concisão consiste em:",
+"a": [
+"transmitir o máximo de informação com o mínimo de palavras.",
+"usar sempre frases curtas, mesmo que a ideia fique incompleta.",
+"escrever com vocabulário técnico para impressionar o leitor.",
+"repetir as informações principais para garantir a compreensão.",
+"evitar qualquer adjetivo, ainda que necessário ao sentido."
+],
+"e": "Concisão é eliminar palavras desnecessárias sem cortar informação: o máximo de conteúdo com o mínimo de palavras. Não significa cortar ideias nem usar jargão."
+},
+{
+"s": "Português",
+"t": "Redação oficial – impessoalidade",
+"q": "Na redação oficial, o atributo da impessoalidade significa que o texto:",
+"a": [
+"deve evitar impressões individuais de quem o assina.",
+"deve ser escrito sempre na primeira pessoa do singular.",
+"pode conter opiniões pessoais, desde que educadas.",
+"dispensa a identificação do órgão que o expede.",
+"deve usar gírias para aproximar-se do cidadão."
+],
+"e": "A comunicação oficial é feita em nome do serviço público; por isso, evita marcas pessoais e opiniões do redator."
+},
+{
+"s": "Português",
+"t": "Crase – locuções e horas",
+"q": "Assinale a frase em que o acento grave está corretamente empregado em todas as ocorrências.",
+"a": [
+"A equipe saiu às pressas e chegou à delegacia às 23h.",
+"A equipe saiu às pressas e chegou à delegacia à partir das 23h.",
+"A equipe saiu as pressas e chegou à delegacia às 23h.",
+"A equipe saiu às pressas e chegou a delegacia as 23h.",
+"A equipe saiu à pressas e chegou à delegacia às 23h."
+],
+"e": "Locução feminina (às pressas), \"chegar a + a delegacia\" e hora definida (às 23h) levam crase. \"A partir\" não tem crase, pois \"partir\" é verbo."
+},
+{
+"s": "Português",
+"t": "Crase – facultativa",
+"q": "Em qual das frases o uso do acento grave é FACULTATIVO?",
+"a": [
+"Entreguei o relatório à minha chefe.",
+"Fui à delegacia de plantão.",
+"Cheguei às oito horas.",
+"Saí à noite para a ronda.",
+"Refiro-me à testemunha principal do processo."
+],
+"e": "Antes de pronome possessivo feminino singular, o artigo é opcional; por isso a crase é FACULTATIVA (à minha chefe ou a minha chefe). Nas demais, a crase é obrigatória."
+},
+{
+"s": "Português",
+"t": "Crase – casos proibidos",
+"q": "Assinale a opção em que o uso do acento grave está INCORRETO.",
+"a": [
+"O agente referiu-se à alguém que não estava presente.",
+"O agente referiu-se à vítima que estava presente.",
+"O agente dirigiu-se à sala de reconhecimento.",
+"O agente voltou à cena do crime logo após a perícia técnica.",
+"O agente entregou o laudo à perita responsável."
+],
+"e": "Não há crase antes de pronome indefinido como ALGUÉM, que não aceita artigo. Nas demais, há preposição \"a\" + artigo \"a\" antes de palavra feminina."
+},
+{
+"s": "Português",
+"t": "Concordância verbal – pronome relativo",
+"q": "Assinale a frase que respeita a concordância verbal da norma-padrão.",
+"a": [
+"Fui eu que encontrei as provas.",
+"Fui eu que encontrou as provas.",
+"Foi eu quem encontrei as provas.",
+"Fomos nós que encontrou as provas.",
+"Foram eles que encontrou as provas."
+],
+"e": "Com o pronome relativo QUE, o verbo concorda com o antecedente (eu → encontrei). Com QUEM, admite-se também a 3ª pessoa, mas o verbo SER concorda com o pronome: \"fui eu quem\"."
+},
+{
+"s": "Português",
+"t": "Concordância verbal – voz passiva sintética",
+"q": "Assinale a frase em que a concordância está correta.",
+"a": [
+"Apuram-se, nesta delegacia, crimes contra o patrimônio.",
+"Apura-se, nesta delegacia, crimes contra o patrimônio.",
+"Precisam-se de investigadores experientes nesta equipe.",
+"Vende-se casas apreendidas em leilão judicial.",
+"Aluga-se salas comerciais próximas ao fórum."
+],
+"e": "Na voz passiva sintética (verbo transitivo direto + SE), o verbo concorda com o sujeito: crimes são apurados → apuram-se crimes. Com verbo que pede preposição (precisar DE), o SE é índice de indeterminação e o verbo fica no singular: precisa-se de."
+},
+{
+"s": "Português",
+"t": "Concordância nominal – é necessário",
+"q": "Assinale a frase correta quanto à concordância nominal.",
+"a": [
+"É necessário cautela na abordagem de suspeitos armados.",
+"É necessária cautela na abordagem de suspeitos armados, como sempre foi necessário a técnica.",
+"É proibido a entrada de celulares na sala de audiência.",
+"Bastantes cuidado foram tomados durante a diligência.",
+"As provas seguem anexo ao relatório final."
+],
+"e": "Sem artigo, \"é necessário\" fica invariável (é necessário cautela). Com artigo, concorda: é proibida A entrada. \"Bastantes cuidados\" e \"seguem anexas\" exigem concordância."
+},
+{
+"s": "Português",
+"t": "Regência verbal – aspirar, implicar, proceder",
+"q": "Assinale a frase que obedece à regência da norma-padrão.",
+"a": [
+"O candidato aspira ao cargo de investigador.",
+"O candidato aspira o cargo de investigador.",
+"A falta de provas implicou no arquivamento do inquérito.",
+"O delegado procedeu o interrogatório do suspeito.",
+"O policial namorava com a escrivã do cartório."
+],
+"e": "ASPIRAR (desejar) pede A. IMPLICAR (acarretar) é direto: implicou o arquivamento. PROCEDER (realizar) pede A: procedeu ao interrogatório. NAMORAR é direto: namorava a escrivã."
+},
+{
+"s": "Português",
+"t": "Regência – pronome relativo com preposição",
+"q": "Assinale a frase em que a regência do verbo está corretamente indicada pelo pronome relativo.",
+"a": [
+"Este é o procedimento a que o manual se refere.",
+"Este é o procedimento que o manual se refere.",
+"Este é o procedimento em que o manual se refere.",
+"Este é o procedimento cujo o manual se refere.",
+"Este é o procedimento onde o manual se refere."
+],
+"e": "Quem se refere, refere-se A algo: \"o procedimento A QUE o manual se refere\". A preposição exigida pelo verbo vem antes do relativo."
+},
+{
+"s": "Português",
+"t": "Regência verbal – obedecer e assistir",
+"q": "\"Os novos agentes ___ ao comandante e ___ ao treinamento de tiro.\" Considerando a norma-padrão, preenchem corretamente as lacunas:",
+"a": [
+"obedeceram / assistiram",
+"obedeceram-lhe / assistiram-no",
+"obedeceram o / assistiram o",
+"obedeceram-o / assistiram-lhe",
+"obedeceram lhe / assistiram no"
+],
+"e": "OBEDECER e ASSISTIR (ver) pedem a preposição A: obedeceram ao comandante e assistiram ao treinamento."
+},
+{
+"s": "Português",
+"t": "Colocação pronominal – próclise",
+"q": "Assinale a frase em que a colocação do pronome está correta.",
+"a": [
+"Ninguém se apresentou como testemunha do fato.",
+"Ninguém apresentou-se como testemunha do fato.",
+"Apresentou-se-lhe ninguém como testemunha.",
+"Se apresentaram três testemunhas do fato.",
+"Talvez apresente-se alguma testemunha amanhã."
+],
+"e": "Pronomes indefinidos (ninguém) e advérbios como TALVEZ atraem o pronome: próclise. Não se inicia frase com pronome oblíquo."
+},
+{
+"s": "Português",
+"t": "Pronomes – substituição",
+"q": "Na frase \"O delegado entregou o laudo ao promotor\", a substituição dos complementos por pronomes, de acordo com a norma-padrão, é:",
+"a": [
+"O delegado entregou-o a ele.",
+"O delegado entregou-lhe a ele o laudo.",
+"O delegado lhe entregou ele.",
+"O delegado entregou ele ao promotor.",
+"O delegado o entregou-lhe."
+],
+"e": "\"O laudo\" é objeto direto → O; \"ao promotor\" é objeto indireto → LHE ou \"a ele\". Correto: \"entregou-o a ele\" (ou \"entregou-lho\", hoje raro). \"Entregou ele\" usa pronome reto como objeto."
+},
+{
+"s": "Português",
+"t": "Pronomes – este, esse, aquele",
+"q": "Assinale a frase em que o pronome demonstrativo está empregado corretamente.",
+"a": [
+"Guarde bem isto: nenhuma prova deve sair da sala sem registro.",
+"Guarde bem isso: nenhuma prova deve sair da sala sem registro.",
+"Esta caneta que está aí na sua mão é da delegacia.",
+"Naquela época que estamos vivendo, o crime cresceu.",
+"Nesse documento que tenho aqui em mãos, há erros."
+],
+"e": "ISTO anuncia o que ainda será dito (\"guarde isto:\"). ESSA/ESSE indica o que está perto do ouvinte (\"essa caneta aí\"); ESTE indica o que está com quem fala (\"este documento aqui\")."
+},
+{
+"s": "Português",
+"t": "Ortografia – grafia correta",
+"q": "Assinale a opção em que todas as palavras estão grafadas corretamente.",
+"a": [
+"obsessão, extensão, análise, cortesia, hesitar",
+"obseção, extenção, análize, cortezia, hezitar",
+"obsessão, extenção, análise, cortezia, hesitar",
+"obseção, extensão, análize, cortesia, hezitar",
+"obsessão, extensão, análize, cortesia, hezitar"
+],
+"e": "As formas corretas são obsessão, extensão (de estender, mas com S), análise, cortesia e hesitar."
+},
+{
+"s": "Português",
+"t": "Acentuação gráfica – hiatos e ditongos",
+"q": "Assinale a opção em que todas as palavras estão acentuadas corretamente.",
+"a": [
+"saída, baú, juíza, feiura, Piauí",
+"saida, baú, juiza, feiúra, Piaui",
+"saída, bau, juíza, feiúra, Piauí",
+"saída, baú, juíza, feiúra, Piaui",
+"saida, bau, juiza, feiura, Piauí"
+],
+"e": "I e U tônicos do hiato são acentuados (saída, baú, juíza, Piauí). Após ditongo, em paroxítona, o acento caiu: FEIURA."
+},
+{
+"s": "Português",
+"t": "Hífen – palavras compostas",
+"q": "Assinale a opção em que todas as palavras estão grafadas de acordo com a ortografia vigente.",
+"a": [
+"pós-graduação, ex-diretor, vice-presidente, recém-chegado",
+"pósgraduação, ex diretor, vicepresidente, recém chegado",
+"pós-graduação, exdiretor, vice presidente, recém-chegado",
+"pós graduação, ex-diretor, vice-presidente, recemchegado",
+"pós-graduação, ex-diretor, vicepresidente, recém chegado"
+],
+"e": "Os prefixos PÓS-, EX- (no sentido de anterior), VICE- e RECÉM- sempre levam hífen."
+},
+{
+"s": "Português",
+"t": "Período composto – oração adjetiva e vírgula",
+"q": "\"O suspeito, que tinha passagem pela polícia, foi liberado após o depoimento.\" A oração entre vírgulas é:",
+"a": [
+"subordinada adjetiva explicativa.",
+"subordinada adjetiva restritiva.",
+"subordinada substantiva objetiva direta.",
+"coordenada sindética explicativa.",
+"subordinada adverbial causal."
+],
+"e": "Introduzida pelo pronome relativo QUE e isolada por vírgulas, acrescenta uma explicação sobre \"o suspeito\": oração subordinada adjetiva EXPLICATIVA."
+},
+{
+"s": "Português",
+"t": "Pontuação – vírgula e sentido",
+"q": "Assinale a frase em que a retirada da vírgula alteraria o sentido.",
+"a": [
+"Os policiais, que estavam armados, entraram no prédio.",
+"Ontem, os policiais entraram no prédio.",
+"No prédio, os policiais entraram ontem.",
+"Depois da ordem do delegado de plantão, os policiais entraram no prédio.",
+"Às 22h, os policiais entraram no prédio."
+],
+"e": "Sem vírgulas, a oração adjetiva passa a ser RESTRITIVA: só os policiais armados entraram. Nas demais, a vírgula isola adjunto adverbial deslocado e pode ser retirada sem mudar o sentido."
+}
+]

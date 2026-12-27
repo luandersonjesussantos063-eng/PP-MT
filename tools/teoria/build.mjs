@@ -11,7 +11,7 @@ const ids=new Set();for(const m of modulos){if(ids.has(m.id))throw new Error('id
 for(const m of modulos)m.contests=m.contest?[m.contest]:(/^pm-(port|rlm)-/.test(m.id)?['pmmg','pcmg']:['pmmg']);
 // ordem da trilha: alterna as matérias (rodízio) para não cansar
 function trilha(contest,ordemMaterias){
- const filas=ordemMaterias.map(mat=>modulos.filter(m=>m.contests.includes(contest)&&m.materia===mat));
+ const filas=ordemMaterias.map(mat=>modulos.filter(m=>m.contests.includes(contest)&&m.materia===mat).sort((a,b)=>(a.contests.length>1?0:1)-(b.contests.length>1?0:1)));
  const out=[];while(filas.some(f=>f.length))for(const f of filas)if(f.length)out.push(f.shift().id);return out;
 }
 const trilhas={

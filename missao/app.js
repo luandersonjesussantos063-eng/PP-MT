@@ -487,8 +487,8 @@ function renderQuestion(){
  if(q.annulled){add(f,"strong","","Anulada no gabarito definitivo");add(f,"p","","Não conta como acerto nem erro. Continue estudando as demais questões.");}
  else if(!q.key){add(f,"strong","","Resposta registrada");add(f,"p","","Ainda não há gabarito definitivo conferido nesta versão. Sua escolha não será contada como erro nem acerto.");}
  else {
- add(f,"strong","",chosen===q.key?"✓ Você acertou!":(info.original?"Resposta certa: alternativa ":"Gabarito oficial: alternativa ")+q.key);
- add(f,'p','correct-answer',(info.original?'Resposta: ':'Resposta do gabarito: ')+q.key+'. '+q.options[q.key]);
+ add(f,"strong","",chosen===q.key?"✓ Você acertou!":chosen?"✗ Você errou esta":"Resposta em branco");
+ add(f,'p','correct-answer',(info.original?'Resposta certa: ':'Gabarito oficial: ')+q.key+'. '+q.options[q.key]);
  if(chosen&&chosen!==q.key)add(f,'p','chosen-answer','Você marcou: '+chosen+'. '+q.options[chosen]);
  const cm=commentOf(q);
  if(cm){const box=add(f,'div','comment-box');add(box,'strong','','Por que é a letra '+q.key);for(const par of cm.split(/\n+/))add(box,'p','',par);}
