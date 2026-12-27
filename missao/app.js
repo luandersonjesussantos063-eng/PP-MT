@@ -218,7 +218,7 @@ function moduleQuestions(m,contest){
  const real=pool.filter(q=>!q.original&&fits(q)).sort((a,b)=>rank(a)-rank(b));
  const ined=pool.filter(q=>q.original&&fits(q)).sort((a,b)=>rank(a)-rank(b));
  const out=[...easy,...real.slice(0,5)];for(const q of ined){if(out.length>=10)break;out.push(q)}for(const q of real.slice(5)){if(out.length>=10)break;out.push(q)}
- if(out.length<10){const extra=pool.filter(q=>!q.module&&m.match.subjects.includes(q.subject)&&!out.includes(q)).sort((a,b)=>rank(a)-rank(b));for(const q of extra){if(out.length>=10)break;out.push(q)}}
+ if(out.length<6){const extra=pool.filter(q=>!q.module&&m.match.subjects.includes(q.subject)&&!out.includes(q)).sort((a,b)=>rank(a)-rank(b));for(const q of extra){if(out.length>=6)break;out.push(q)}}
  return out.map(q=>q.id);
 }
 function startModule(m,contest){
@@ -276,9 +276,9 @@ function renderZeroHome(){
  if(!(TE.modulos||[]).length){box.hidden=true;return;}
  const contest=zeroContest(),cur=zeroCurrent(contest),list=zeroList(contest),done=list.filter(m=>zeroRec(m.id)?.done).length;
  box.hidden=false;
- const tx=add(box,'div');add(tx,'small','eyebrow','TRILHA DO ZERO · '+done+'/'+list.length);
+ const tx=add(box,'div');add(tx,'small','eyebrow','TRILHA DO ZERO · '+(contest==='pcmg'?'PCMG':'PMMG')+' · '+done+'/'+list.length+' MÓDULOS');
  add(tx,'strong','',cur?'Próximo: '+cur.m.titulo:'Trilha concluída! Agora foque em simulados e revisões.');
- if(cur)box.appendChild(button(done?'Continuar a trilha':'Começar do zero','outline',()=>{zeroOpen=cur.m.id;show('path');$('zero-path').scrollIntoView?.({block:'start'});}));
+ if(cur)box.appendChild(button(done?'Continuar a trilha':'Começar do zero','primary',()=>{zeroOpen=cur.m.id;show('path');$('zero-path').scrollIntoView?.({block:'start'});}));
 }
 function zeroResultBanner(area,s,result){
  const m=MODULE.get(s.module);if(!m)return;const pct=result.valid?percent(result.correct,result.valid):0,contest=s.contest||zeroContest();
@@ -423,11 +423,11 @@ function renderQuestion(){
  s.index=Math.max(0,Math.min(items.length-1,Number(s.index)||0));
  const q=items[s.index],info=DB.exams[q.exam],chosen=s.picks[q.id]||"",graded=!!s.checked[q.id]&&s.grading==="practice"||!!s.finished;
  const moved=area.dataset.question!==q.id;area.dataset.question=q.id;
- $("question-chip").textContent=info.original?(info.contest||"PMMG")+" · QUESTÃO INÉDITA":(info.contest||"PMMG")+" "+info.year+" · "+(info.complementary?'Treino complementar':info.board);$("question-chip").classList.toggle('inedita',!!info.original);
+ $("question-chip").textContent=q.module?"TRILHA DO ZERO · QUESTÃO FÁCIL":info.original?(info.contest||"PMMG")+" · QUESTÃO INÉDITA":(info.contest||"PMMG")+" "+info.year+" · "+(info.complementary?'Treino complementar':info.board);$("question-chip").classList.toggle('inedita',!!info.original);
  $("question-counter").textContent=(s.reviewIds&&s.reviewing?'Erros · ':'')+(s.index+1)+" / "+items.length;
- $("question-meta").textContent=info.original?C.subjectGroup(q)+(q.topic?" · "+q.topic:"")+" · "+info.type:C.subjectGroup(q)+" · questão original nº "+q.number+" · "+(info.type||"caderno original");
+ $("question-meta").textContent=q.module?C.subjectGroup(q)+" · "+q.topic+" · questão de aquecimento, feita pela NovaByte":info.original?C.subjectGroup(q)+(q.topic?" · "+q.topic:"")+" · "+info.type:C.subjectGroup(q)+" · questão original nº "+q.number+" · "+(info.type||"caderno original");
  meter("quiz-meter",percent(items.filter(x=>s.checked[x.id]).length,items.length));
- const title=add(area,"h2","question-title",(info.original?"Inédita "+q.number:"Questão "+q.number)+" — "+C.subjectGroup(q));
+ const title=add(area,"h2","question-title",(q.module?"Aquecimento":info.original?"Inédita "+q.number:"Questão "+q.number)+" — "+C.subjectGroup(q));
  title.tabIndex=-1;
  add(area,"p","actual-question",q.text||"Enunciado em revisão.");
  function sourceImages(paths,label,opened){
