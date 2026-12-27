@@ -6,18 +6,18 @@
 <meta name="robots" content="noindex,follow">
 <link rel="icon" type="image/svg+xml" href="./icon.svg">
 
-<link rel="stylesheet" href="./ui.css?v=3.5.3">
+<link rel="stylesheet" href="./ui.css?v=3.5.4">
 <title>Missão Farda | Do zero à prova da PMMG</title>
-<script src="./banco-transcrito.js?v=3.5.3" defer=""></script>
-<script src="./pcmg-bank.js?v=3.5.3" defer=""></script>
-<script src="./ineditas.js?v=3.5.3" defer=""></script>
-<script src="./comentarios.js?v=3.5.3" defer=""></script>
-<script src="./teoria.js?v=3.5.3" defer=""></script>
-<script src="./core.js?v=3.5.3" defer=""></script>
-<script src="./sync.js?v=3.5.3" defer=""></script>
-<script src="./account-bridge.js?v=3.5.3" defer=""></script>
-<script src="./strike.js?v=3.5.3" defer=""></script>
-<script src="./app.js?v=3.5.3" defer=""></script>
+<script src="./banco-transcrito.js?v=3.5.4" defer=""></script>
+<script src="./pcmg-bank.js?v=3.5.4" defer=""></script>
+<script src="./ineditas.js?v=3.5.4" defer=""></script>
+<script src="./comentarios.js?v=3.5.4" defer=""></script>
+<script src="./teoria.js?v=3.5.4" defer=""></script>
+<script src="./core.js?v=3.5.4" defer=""></script>
+<script src="./sync.js?v=3.5.4" defer=""></script>
+<script src="./account-bridge.js?v=3.5.4" defer=""></script>
+<script src="./strike.js?v=3.5.4" defer=""></script>
+<script src="./app.js?v=3.5.4" defer=""></script>
 </head>
 <body>
 <a class="skip" href="#main">Pular para o conteúdo</a>
@@ -89,6 +89,14 @@
 </div><div class="registration-bar" id="registration-bar"><div><strong id="registration-title">Seu foco agora é Soldado da PMMG.</strong><span id="registration-subtitle">214 questões reais: acervo principal de 2018, 2021, 2023 e 2024, mais 34 selecionadas de 2015 e 2017. Consulte o próximo edital no CRS/PMMG.</span></div><a href="https://www.policiamilitar.mg.gov.br/site/crs" target="_blank" rel="noopener noreferrer">Concurso atual ↗</a></div></details></details></section>
 <section id="view-train" class="view" hidden="">
 <div class="training-layout">
+<section class="panel quick-actions" aria-label="Atalhos de estudo"><p class="eyebrow">ATALHOS</p><div class="quick-grid">
+<button type="button" data-quick="mistakes"><span aria-hidden="true">↺</span>Revisar meus erros</button>
+<button type="button" data-quick="favorites"><span aria-hidden="true">★</span>Minhas favoritas</button>
+<button type="button" data-quick="new"><span aria-hidden="true">✚</span>Questões que nunca fiz</button>
+<button type="button" data-quick="full"><span aria-hidden="true">▣</span>Prova anterior completa</button>
+<button type="button" data-legacy-tool="simulados"><span aria-hidden="true">⏱</span>Simulado com tempo</button>
+<button type="button" data-legacy-tool="videoaulas"><span aria-hidden="true">▶</span>Videoaulas</button>
+</div></section>
 <details class="panel config" id="training-config" open=""><summary>Escolher treino</summary><div class="config-body"><div class="field"><label for="subject">Disciplina</label><select id="subject"><option value="all">Todas as disciplinas</option></select></div><details class="training-options" id="training-options"><summary>Personalizar treino</summary><div class="field"><label for="exam">Edição da PMMG</label><select id="exam"><option value="pmmg2024">2024 · CFSd 2025 · 50 questões</option><option value="pmmg2023">2023 · CFSd 2023 · 50 questões</option><option value="pmmg2021">2021 · CFSd 2022 · 40 questões</option><option value="pmmg2018">2018 · CFSd 2019 · 40 questões · Tipo A</option><option value="pmmg2017">2017 · CFSd 2017 · 14 selecionadas · complementar</option><option value="pmmg2015">2015 · CFSd 2016 · 20 selecionadas · complementar</option></select><p id="exam-selection-note" hidden="" class="support-note small"></p></div><div class="field"><label for="mode">Tipo de treino</label><select id="mode">
 <option value="daily">Treino guiado</option><option value="diagnostic">Diagnóstico de nível</option><option value="review">Revisar questões erradas ou vencidas</option><option value="new">Questões ainda não respondidas</option><option value="full">Prova completa</option><option value="mistakes">Rever meus erros agora</option></select></div><div class="field"><label for="quantity">Quantidade</label><select id="quantity"><option value="2">2 questões · dia difícil</option><option value="5" selected="">5 questões · treino leve</option><option value="10">10 questões · foco</option><option value="20">20 questões · sessão longa</option></select></div><div class="field"><label for="grading">Correção</label><select id="grading"><option value="practice">Ver resposta após confirmar</option><option value="exam">Revelar respostas só ao finalizar</option></select></div><div class="field"><label for="timer-setting">Cronômetro opcional</label><select id="timer-setting"><option value="off">Desligado — sem pressão</option><option value="10">10 minutos</option><option value="25">25 minutos</option></select></div></details><button id="create-session" type="button" class="primary full">Iniciar treino</button><details class="training-options"><summary>Prova e gabarito original</summary><div class="source-side"><h3>Origem do material</h3><p id="exam-note" class="dim small">Somente questões reais da PMMG.</p><a id="paper-link" href="https://www.policiamilitar.mg.gov.br/site/crs" target="_blank" rel="noopener noreferrer">Prova original ↗</a><a id="key-link" href="https://www.policiamilitar.mg.gov.br/site/crs" target="_blank" rel="noopener noreferrer">Gabarito oficial ↗</a></div></details></div></details>
 <div class="panel question-panel"><div id="timer-box" class="timer-box" hidden=""><span id="timer-display">10:00</span><button id="timer-toggle" class="small-button" type="button">Pausar</button><button id="timer-reset" class="small-button" type="button">Reiniciar</button></div>
@@ -101,7 +109,8 @@
 </div>
 </div>
 <details class="panel section-card"><summary>Favoritos e ferramentas de estudo</summary><div class="legacy-tool-links"><button id="train-favorites" type="button">Estudar minhas favoritas</button><button type="button" data-legacy-tool="rotina">Minha rotina</button><button type="button" data-legacy-tool="simulados">Simulado configurável</button><button type="button" data-legacy-tool="videoaulas">Videoaulas</button></div></details></section>
-<section id="view-path" class="view" hidden=""><section id="zero-path" class="panel section-card zero-path" aria-label="Trilha do zero"></section><section class="panel section-card path-next"><p class="eyebrow">UMA ETAPA DE CADA VEZ</p><h2 id="path-next-title">Seu próximo passo</h2><p id="path-next-copy" class="dim"></p><div class="source-links"><button id="path-study" class="outline" type="button">Estudar este conteúdo</button><button id="path-practice" class="primary" type="button">Praticar 2 questões</button></div></section><details class="panel section-card quiet-details" id="path-full-plan"><summary>Ver plano completo e assuntos</summary><div class="path-heading panel section-card">
+<section id="view-path" class="view" hidden=""><section id="zero-path" class="panel section-card zero-path" aria-label="Trilha do zero"></section>
+<details class="panel path-more" id="path-more"><summary>Mais ferramentas: plano por matéria, checklist do edital e aulas de base</summary><div class="path-more-body"><section class="panel section-card path-next"><p class="eyebrow">UMA ETAPA DE CADA VEZ</p><h2 id="path-next-title">Seu próximo passo</h2><p id="path-next-copy" class="dim"></p><div class="source-links"><button id="path-study" class="outline" type="button">Estudar este conteúdo</button><button id="path-practice" class="primary" type="button">Praticar 2 questões</button></div></section><details class="panel section-card quiet-details" id="path-full-plan"><summary>Ver plano completo e assuntos</summary><div class="path-heading panel section-card">
 <p class="eyebrow">DO PRIMEIRO DIA ATÉ A PROVA</p><h2 id="path-title">Trilha de preparação para Soldado</h2>
 <p class="dim">Um mapa flexível baseado nos cadernos da PMMG enviados para estudo. Marque apenas o que você realmente revisou: não há cobrança por dias perdidos.</p>
 <div class="path-meters"><div><strong id="topics-complete">0/0</strong><span>Tópicos revisados</span></div><div><strong id="path-days">—</strong><span>Próxima prova</span></div></div>
@@ -144,8 +153,9 @@
 <div class="step"><span>04</span><div><strong>Investigação social e documentos</strong><p>Guarde os comprovantes e acompanhe as convocações oficiais.</p></div></div>
 <p class="fine">Este aplicativo ajuda nos estudos e não substitui editais, acompanhamento médico ou preparação física profissional.</p>
 </details></div>
-</section>
-<section id="view-insights" class="view" hidden=""><section class="performance-dashboard">
+</div></details></section>
+<section id="view-insights" class="view" hidden="">
+<section id="zero-insights" class="panel zero-insights" aria-label="Progresso na Trilha do zero" hidden></section><section class="performance-dashboard">
 <div class="performance-heading"><p class="eyebrow">SEUS ESTUDOS EM NÚMEROS</p><h1>Desempenho</h1><p id="performance-profile" class="dim"></p></div>
 <div class="performance-tabs" role="tablist" aria-label="Visualização do desempenho"><button type="button" role="tab" id="performance-general-tab" aria-controls="performance-general" aria-selected="true">Geral</button><button type="button" role="tab" id="performance-saved-tab" aria-controls="performance-saved" aria-selected="false">Filtros salvos <span id="performance-saved-count">0</span></button></div>
 <div id="performance-general" role="tabpanel" aria-labelledby="performance-general-tab">

@@ -227,3 +227,17 @@ body{padding-bottom:calc(var(--mf-bottom-nav) + var(--mf-safe-bottom,env(safe-ar
 .zero-result.good{background:#2fbf7122;border:1px solid #2fbf7155}
 .zero-result.bad{background:#f9731622;border:1px solid #f9731655}
 .zero-result p{margin:0}
+/* Atalhos do Estudar e ferramentas extras da Trilha */
+.quick-actions{display:grid;gap:10px;margin-bottom:14px}
+.quick-actions .eyebrow{margin:0}
+.quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:700px){.quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.quick-grid button{display:flex;align-items:center;gap:8px;min-height:52px;padding:10px 12px;border-radius:12px;border:1px solid #ffffff22;background:#ffffff0d;color:inherit;font:inherit;font-weight:600;text-align:left;cursor:pointer}
+.quick-grid button span{font-size:1.15rem;color:#f6c445;flex:0 0 auto}
+.path-more{margin-top:14px}
+.path-more>summary{cursor:pointer;font-weight:700;padding:4px 0}
+.path-more-body{display:grid;gap:14px;margin-top:14px}
+.zero-more{width:100%}
+.zero-insights{display:grid;gap:12px;margin-bottom:14px}.zero-insights .eyebrow{margin:0}
+.quick-actions,.zero-insights,.path-more{padding:16px 18px;border-radius:18px;box-sizing:border-box}.zero-insights .meter{height:8px}
+@media(min-width:700px){.zero-home{max-width:900px;margin-left:auto;margin-right:auto}}

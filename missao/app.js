@@ -247,7 +247,11 @@ function renderZeroModule(target,m,contest){
  if(unlocked){
   act.appendChild(button(rec?.done?'Refazer as questões deste módulo':'Fazer as questões deste módulo','primary',()=>startModule(m,contest)));
   add(act,'p','fine','São até 10 questões: primeiro as fáceis, depois as de prova. Acerte '+PASS+'% ou mais para liberar o próximo módulo.'+(rec?.tries?' Sua melhor nota aqui: '+rec.best+'%.':''));
- }else add(act,'p','support-note','🔒 As questões deste módulo liberam quando você acertar '+PASS+'% no módulo anterior. Pode ler o resumo à vontade.');
+ }else{
+  add(act,'p','support-note','🔒 Este módulo libera quando você acertar '+PASS+'% no módulo anterior. Pode ler o resumo à vontade.');
+  act.appendChild(button('Já sei este assunto: fazer o teste','outline',()=>startModule(m,contest)));
+  add(act,'p','fine','Se acertar '+PASS+'% ou mais, este módulo conta como concluído e libera o seguinte.');
+ }
 }
 function renderZeroPath(){
  const target=$('zero-path');if(!target)return;target.replaceChildren();
@@ -261,7 +265,9 @@ function renderZeroPath(){
  if(zeroContests().length>1){const sw=add(target,'div','zero-switch');for(const c of zeroContests()){const b=button(c==='pcmg'?'Polícia Civil':'Polícia Militar',c===contest?'primary small-button':'outline small-button',()=>{state.settings.zeroContest=c;zeroOpen=null;save();renderZeroPath();renderZeroHome();});b.setAttribute('aria-pressed',String(c===contest));sw.appendChild(b);}}
  const prog=add(target,'div','zero-progress');add(prog,'strong','',done+' de '+list.length+' módulos concluídos');const mt=add(prog,'div','meter');const fill=add(mt,'span');fill.style.width=percent(done,list.length)+'%';
  const ol=add(target,'ol','zero-modules');
+ const curIdx=list.findIndex(m=>!zeroRec(m.id)?.done);const showAll=!!state.settings.zeroShowAll;
  list.forEach((m,i)=>{
+  if(!showAll&&curIdx>=0&&(i<curIdx-2||i>curIdx+3))return;
   const rec=zeroRec(m.id),unlocked=zeroUnlocked(list,i),cur=unlocked&&!rec?.done;
   const li=add(ol,'li','zero-item'+(rec?.done?' is-done':cur?' is-current':' is-locked'));
   const b=el('button','zero-open');b.type='button';
@@ -270,14 +276,29 @@ function renderZeroPath(){
   b.addEventListener('click',()=>{zeroOpen=m.id;renderZeroPath();$('zero-path').scrollIntoView?.({block:'start'});});
   li.appendChild(b);
  });
+ if(curIdx>=0&&list.length>6){const more=button(showAll?'Mostrar só os próximos módulos':'Ver todos os '+list.length+' módulos','outline zero-more',()=>{state.settings.zeroShowAll=!showAll;save();renderZeroPath();});target.appendChild(more);}
+}
+function renderZeroInsights(){
+ const box=$('zero-insights');if(!box)return;box.replaceChildren();
+ if(!(TE.modulos||[]).length){box.hidden=true;return;}box.hidden=false;
+ add(box,'p','eyebrow','TRILHA DO ZERO');
+ for(const c of zeroContests()){
+  const list=zeroList(c),done=list.filter(m=>zeroRec(m.id)?.done).length,tried=list.filter(m=>zeroRec(m.id)?.tries);
+  const row=add(box,'div','zero-progress');add(row,'strong','',(c==='pcmg'?'PCMG':'PMMG')+': '+done+' de '+list.length+' módulos concluídos');
+  const mt=add(row,'div','meter');const fill=add(mt,'span');fill.style.width=percent(done,list.length)+'%';
+  const weak=tried.filter(m=>!zeroRec(m.id).done).slice(0,3);
+  if(weak.length)add(row,'small','dim','Para refazer: '+weak.map(m=>m.titulo+' ('+zeroRec(m.id).best+'%)').join(' · '));
+ }
 }
 function renderZeroHome(){
+ renderZeroInsights();
  const box=$('zero-home');if(!box)return;box.replaceChildren();
  if(!(TE.modulos||[]).length){box.hidden=true;return;}
  const contest=zeroContest(),cur=zeroCurrent(contest),list=zeroList(contest),done=list.filter(m=>zeroRec(m.id)?.done).length;
  box.hidden=false;
  const tx=add(box,'div');add(tx,'small','eyebrow','TRILHA DO ZERO · '+(contest==='pcmg'?'PCMG':'PMMG')+' · '+done+'/'+list.length+' MÓDULOS');
  add(tx,'strong','',cur?'Próximo: '+cur.m.titulo:'Trilha concluída! Agora foque em simulados e revisões.');
+ if(!done)add(tx,'small','dim','Para quem está começando: resumo do assunto + questões, um passo de cada vez.');
  if(cur)box.appendChild(button(done?'Continuar a trilha':'Começar do zero','primary',()=>{zeroOpen=cur.m.id;show('path');$('zero-path').scrollIntoView?.({block:'start'});}));
 }
 function zeroResultBanner(area,s,result){
@@ -754,6 +775,13 @@ function initEvents(){
  $("review-shortcut").addEventListener("click",()=>outstandingMistakes().length?reviewNow():sessionNew({kind:"review",exam:"all",subject:"all",count:5,grading:"practice"}));
  $("exam").addEventListener("change",()=>{fillSubjects();renderSources();});
  $("create-session").addEventListener("click",()=>sessionNew());
+document.querySelectorAll('[data-quick]').forEach(btn=>btn.addEventListener('click',()=>{
+ const k=btn.dataset.quick;
+ if(k==='favorites'){if(!(state.settings.favorites||[]).length){toast('Você ainda não salvou favoritas. Use ☆ Salvar nas questões.');return;}$('train-favorites').click();return;}
+ if(k==='mistakes'){if(!outstandingMistakes().length){toast('Nenhum erro para revisar agora. Ótimo sinal!');return;}sessionNew({kind:'mistakes',exam:'all',subject:'all',count:10,grading:'practice'});return;}
+ if(k==='new'){sessionNew({kind:'new',exam:'all',subject:$('subject').value||'all',count:Number($('quantity').value||10),grading:'practice'});return;}
+ if(k==='full'){const o=$('training-options');if(o)o.open=true;$('mode').value='full';$('mode').dispatchEvent(new Event('change'));$('exam')?.scrollIntoView?.({block:'center'});toast('Escolha a edição da prova e toque em Iniciar treino.');}
+}));
  $("mode").addEventListener("change",()=>{const mode=$("mode").value;if(mode==="full"||mode==="diagnostic")$("grading").value="exam";});
  $("check").addEventListener("click",checkClick);
  $("previous").addEventListener("click",()=>{if(!currentSession()||currentSession().index<=0)return;state.session.index--;save();renderAll();});
