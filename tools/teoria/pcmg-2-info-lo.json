@@ -1,38 +1,218 @@
 [
-{"id":"pc-info-1","contest":"pcmg","materia":"Informática","titulo":"Segurança da informação, malwares e criptografia","match":{"subjects":["Informática"],"re":"malware|vírus|worm|cavalo|phishing|pharming|ransomware|spyware|criptogra|chave|assinatura|certificado|PGP|segurança|backup|senha|ataque"},
-"resumo":"## Pilares\n• CONFIDENCIALIDADE (só quem pode acessa), INTEGRIDADE (sem alteração indevida), DISPONIBILIDADE (acessível quando necessário), AUTENTICIDADE (origem e autoria) e IRRETRATABILIDADE (não repúdio).\n## Malwares e golpes\n• VÍRUS: precisa de um hospedeiro e de execução. WORM: se replica SOZINHO pela rede. CAVALO DE TROIA: disfarçado de programa legítimo, o usuário instala.\n• SPYWARE (espiona), KEYLOGGER (registra teclas), RANSOMWARE (sequestra dados e pede resgate), ADWARE (propaganda), BOTNET (rede de máquinas zumbis).\n• PHISHING: mensagem falsa que leva a vítima a entregar dados. PHARMING: envenena o DNS e redireciona o endereço correto para um site falso. ENGENHARIA SOCIAL: manipula a pessoa.\n• DoS/DDoS: derruba serviços por sobrecarga.\n## Criptografia\n• SIMÉTRICA: a mesma chave cifra e decifra (rápida).\n• ASSIMÉTRICA: par de chaves. SIGILO: cifra com a chave PÚBLICA do destinatário. ASSINATURA: o remetente cifra com a sua chave PRIVADA.\n• PGP: sistema híbrido, comprime os dados; a chave pública é distribuída.\n• ICP-Brasil: certificados com validade jurídica.\n## Backup\n• Completo (tudo). Incremental (o que mudou desde o último backup de qualquer tipo; marca os arquivos). Diferencial (o que mudou desde o último COMPLETO; não marca).",
-"lei":"Sigilo → chave pública do destinatário. Assinatura → chave privada do remetente.",
-"pegadinhas":["Worm não precisa de hospedeiro nem de ação do usuário.","Pharming x phishing: no pharming o endereço digitado é o correto.","A chave pública deve ser distribuída."],
-"faceis":[
-{"q":"O malware que se replica sozinho e se espalha pela rede, sem precisar de um arquivo hospedeiro, é o:","a":["worm.","cavalo de Troia.","adware.","keylogger.","spyware."],"e":"WORM se propaga automaticamente explorando falhas, sem hospedeiro."},
-{"q":"Um e-mail falso, imitando o banco, que leva o usuário a digitar a senha em página falsa, é um golpe de:","a":["phishing.","DDoS.","backup.","firewall.","spam legítimo."],"e":"PHISHING é o golpe da \"isca\": mensagem fraudulenta para capturar dados."},
-{"q":"Para enviar uma mensagem que só o destinatário consiga ler, na criptografia assimétrica, cifra-se com a:","a":["chave pública do destinatário.","chave privada do remetente.","chave privada do destinatário.","senha do e-mail.","chave pública do remetente."],"e":"Para garantir sigilo, cifra-se com a chave PÚBLICA de quem vai receber; só a chave PRIVADA dele decifra."}
-]},
-{"id":"pc-info-2","contest":"pcmg","materia":"Informática","titulo":"Redes, internet e navegadores","match":{"subjects":["Informática"],"re":"rede|IP|DHCP|protocolo|HTTP|FTP|SMTP|POP|IMAP|navegador|internet|Wi-Fi|Ethernet|topologia|Marco Civil|nuvem"},
-"resumo":"## Protocolos\n• HTTP/HTTPS (páginas; o S indica criptografia), FTP (transferência de arquivos), SMTP (ENVIO de e-mail), POP3 e IMAP (RECEBIMENTO; o IMAP sincroniza), DNS (traduz nomes em IPs), DHCP (distribui IPs automaticamente; com relay atende outras redes).\n• HTML é linguagem de marcação, NÃO é protocolo.\n## Endereçamento\n• IPv4: 32 bits. IPv6: 128 bits, com IPsec e mobilidade nativos e cabeçalho simplificado.\n## Topologias\n• Barramento (um cabo principal), estrela (switch central), anel (cada host liga ao próximo e o último ao primeiro), malha (todos ligados a todos).\n## Com fio x sem fio\n• Cabo: mais estabilidade, banda e menor latência. Wi-Fi: mobilidade; sofre interferência; opera em 2,4, 5 e 6 GHz.\n## Navegação\n• Privativa/anônima: o navegador não guarda histórico nem cookies depois de fechar. Provedor, empresa e sites continuam vendo o acesso.\n## Nuvem\n• SaaS (software pronto: webmail), PaaS (plataforma de desenvolvimento), IaaS (infraestrutura).\n## Marco Civil da Internet (Lei 12.965/14)\n• Princípios: liberdade de expressão, privacidade, proteção de dados pessoais, NEUTRALIDADE da rede.",
-"lei":"SMTP envia; POP3/IMAP recebem. HTML não é protocolo.",
-"pegadinhas":["O Marco Civil fala em NEUTRALIDADE, não em parcialidade.","Navegação anônima não esconde nada do provedor.","Anel x malha: não troque as definições."],
-"faceis":[
-{"q":"O protocolo usado para ENVIAR e-mails é o:","a":["SMTP.","POP3.","IMAP.","FTP.","DHCP."],"e":"SMTP envia mensagens. POP3 e IMAP servem para receber."},
-{"q":"O serviço que atribui automaticamente endereços IP aos computadores de uma rede é o:","a":["DHCP.","DNS.","HTML.","SMTP.","PDF."],"e":"DHCP = configuração dinâmica de hosts: distribui os IPs automaticamente."},
-{"q":"NÃO é um protocolo de comunicação:","a":["HTML.","HTTP.","HTTPS.","FTP.","SMTP."],"e":"HTML é a LINGUAGEM de marcação das páginas. Os outros são protocolos."}
-]},
-{"id":"pc-info-3","contest":"pcmg","materia":"Informática","titulo":"Windows, Word/Writer e Excel/Calc","match":{"subjects":["Informática"],"re":"Windows|Word|Writer|Excel|Calc|planilha|fórmula|função|PowerPoint|slide|atalho|texto|tabela|macro|licença|GPL|BSD"},
-"resumo":"## Windows\n• Win + L: bloquear. Win + D: área de trabalho. Win + E: Explorador. Alt + F4: fechar. Ctrl + Shift + Esc: Gerenciador de Tarefas.\n• Configurações > Privacidade: define quais APLICATIVOS usam câmera, localização, contatos.\n## Word e Writer\n• Recursos comuns: tabelas, estilos, mala direta, exportar para PDF. Coautoria em tempo real é recurso do Word com OneDrive/365.\n## Excel e Calc\n• =SOMA(), =MÉDIA(), =MÁXIMO(), =MÍNIMO(), =SE(teste;verdadeiro;falso), =CONT.SE(), =PROCV().\n• Intervalo: A1:A3 (de A1 até A3). Referência absoluta: $A$1 (não muda ao copiar).\n• AGORA() = data e hora; HOJE() = só a data. ARRED(número;casas). CONCAT junta textos e aceita intervalos.\n• Macros: VBA no Excel; Basic e Python no Calc.\n## PowerPoint\n• Do Começo (F5), Do Slide Atual (Shift + F5), Apresentar Online, Personalizada.\n## Licenças\n• GPL: copyleft (derivados ficam GPL); a GPLv3 trata de DRM e patentes. BSD: permissiva (permite uso proprietário).",
-"lei":"Em fórmula, calcule de dentro para fora e confira se o intervalo inclui todas as células.",
-"pegadinhas":["AGORA() traz data E hora.","Copiar fórmula com $ mantém a referência fixa.","BSD permite software proprietário; GPL não."],
-"faceis":[
-{"q":"No Excel, se A1 = 4 e A2 = 6, o resultado de =SOMA(A1:A2) é:","a":["10","24","2","46","5"],"e":"SOMA de A1 até A2: 4 + 6 = 10."},
-{"q":"No Windows, o atalho que bloqueia a sessão do usuário é:","a":["Win + L","Win + D","Alt + Tab","Ctrl + C","Ctrl + Z"],"e":"Win + L (Lock) bloqueia o computador."},
-{"q":"No Excel, a função =MÉDIA(B1:B4) retorna:","a":["a média aritmética dos valores de B1 a B4.","o maior valor de B1 a B4.","a soma de B1 e B4 apenas.","a quantidade de células preenchidas.","o menor valor do intervalo."],"e":"MÉDIA calcula a média aritmética do intervalo indicado."}
-]},
-{"id":"pc-lo-1","contest":"pcmg","materia":"Lei Orgânica da PCMG","titulo":"Lei Orgânica da PCMG (LC 129/2013) e Estatuto (Lei 5.406/69): pontos que já caíram","match":{"subjects":["Lei Orgânica da PCMG"],"re":"."},
-"resumo":"## Como estudar\n• Leia a LC 129/2013 e a Lei 5.406/69 no site da ALMG (texto atualizado). As questões cobram a letra da lei: prazos, órgãos e listas.\n## Estrutura (LC 129/2013) – o que já caiu\n• Os Departamentos de Polícia Civil, a Divisão de Polícia Interestadual e a Casa de Custódia ficam sob a SUPERINTENDÊNCIA DE INVESTIGAÇÃO E POLÍCIA JUDICIÁRIA (que também trata de remoção por permuta de investigadores dentro do Departamento).\n• Instituto de Criminalística e IML: SUPERINTENDÊNCIA DE POLÍCIA TÉCNICO-CIENTÍFICA.\n• Superintendência de Informações e Inteligência Policial: estatística, telecomunicações, informática e informações para investigações.\n• A PCMG apura infrações penais E ATOS INFRACIONAIS.\n## Direitos e vantagens\n• Indenização de vestimenta: 40% do vencimento básico do nível I de Investigador, paga em abril.\n• Auxílio-natalidade (uma só percepção se pai e mãe forem da PCMG) e translado do policial ferido ou morto em serviço.\n• NÃO há auxílio-moradia.\n• Regime de trabalho: jornadas normais e excepcionais, plantões e convocações a qualquer hora; o tempo em trânsito para diligências conta como trabalho, no Estado e fora dele.\n## Disciplina (Lei 5.406/69)\n• Demissão: ausência injustificada por mais de 45 dias interpolados em 1 ano; atividade remunerada durante licença-saúde; procedimento irregular grave; ineficiência, SE impossível a readaptação.\n• Suspensão de até 90 dias (pode ser convertida em multa).\n• Causa justificante: força maior comprovada. Confissão, bom comportamento e serviços relevantes são ATENUANTES.\n• Revisão do processo a qualquer tempo, sem agravar a pena; o cônjuge pode pedir em caso de morte.\n• Registrar depoimentos sob inquirição do Delegado é atribuição do ESCRIVÃO, não do Investigador.",
-"lei":"45 dias interpolados = demissão. Suspensão até 90 dias, conversível em multa.",
-"pegadinhas":["30 dias interpolados está errado: são 45.","Biblioteca especializada é da Academia, não da Inteligência.","Não existe auxílio-moradia na LC 129."],
-"faceis":[
-{"q":"Pela Lei 5.406/69, a pena de suspensão do policial civil NÃO pode exceder:","a":["90 dias.","30 dias.","15 dias.","180 dias.","1 ano."],"e":"A suspensão não excede 90 dias e pode ser convertida em multa."},
-{"q":"Segundo a LC 129/2013, os Departamentos de Polícia Civil subordinam-se à Superintendência de:","a":["Investigação e Polícia Judiciária.","Polícia Técnico-Científica.","Planejamento, Gestão e Finanças.","Informações e Inteligência Policial.","Trânsito."],"e":"Departamentos, Divisão Interestadual e Casa de Custódia ficam sob a Superintendência de Investigação e Polícia Judiciária."},
-{"q":"Pela Lei 5.406/69, a ausência injustificada ao serviço que leva à demissão é de mais de:","a":["45 dias interpolados em um ano.","10 dias interpolados em um ano.","30 dias interpolados em um ano.","5 dias consecutivos.","60 dias interpolados em dois anos."],"e":"A demissão por ausência intercalada exige mais de 45 dias, interpoladamente, durante um ano."}
-]}
+ {
+  "id": "pc-info-1",
+  "contest": "pcmg",
+  "materia": "Informática",
+  "titulo": "Segurança da informação, malwares e criptografia",
+  "match": {
+   "subjects": [
+    "Informática"
+   ],
+   "re": "malware|vírus|worm|cavalo|phishing|pharming|ransomware|spyware|criptogra|chave|assinatura|certificado|PGP|segurança|backup|senha|ataque"
+  },
+  "resumo": "## Pilares\n• CONFIDENCIALIDADE (só quem pode acessa), INTEGRIDADE (sem alteração indevida), DISPONIBILIDADE (acessível quando necessário), AUTENTICIDADE (origem e autoria) e IRRETRATABILIDADE (não repúdio).\n## Malwares e golpes\n• VÍRUS: precisa de um hospedeiro e de execução. WORM: se replica SOZINHO pela rede. CAVALO DE TROIA: disfarçado de programa legítimo, o usuário instala.\n• SPYWARE (espiona), KEYLOGGER (registra teclas), RANSOMWARE (sequestra dados e pede resgate), ADWARE (propaganda), BOTNET (rede de máquinas zumbis).\n• PHISHING: mensagem falsa que leva a vítima a entregar dados. PHARMING: envenena o DNS e redireciona o endereço correto para um site falso. ENGENHARIA SOCIAL: manipula a pessoa.\n• DoS/DDoS: derruba serviços por sobrecarga.\n## Criptografia\n• SIMÉTRICA: a mesma chave cifra e decifra (rápida).\n• ASSIMÉTRICA: par de chaves. SIGILO: cifra com a chave PÚBLICA do destinatário. ASSINATURA: o remetente cifra com a sua chave PRIVADA.\n• PGP: sistema híbrido, comprime os dados; a chave pública é distribuída.\n• ICP-Brasil: certificados com validade jurídica.\n## Backup\n• Completo (tudo). Incremental (o que mudou desde o último backup de qualquer tipo; marca os arquivos). Diferencial (o que mudou desde o último COMPLETO; não marca).",
+  "lei": "Sigilo → chave pública do destinatário. Assinatura → chave privada do remetente.",
+  "pegadinhas": [
+   "Worm não precisa de hospedeiro nem de ação do usuário.",
+   "Pharming x phishing: no pharming o endereço digitado é o correto.",
+   "A chave pública deve ser distribuída."
+  ],
+  "faceis": [
+   {
+    "q": "O malware que se replica sozinho e se espalha pela rede, sem precisar de um arquivo hospedeiro, é o:",
+    "a": [
+     "worm.",
+     "cavalo de Troia.",
+     "adware.",
+     "keylogger.",
+     "spyware."
+    ],
+    "e": "WORM se propaga automaticamente explorando falhas, sem hospedeiro."
+   },
+   {
+    "q": "Um e-mail falso, imitando o banco, que leva o usuário a digitar a senha em página falsa, é um golpe de:",
+    "a": [
+     "phishing.",
+     "DDoS.",
+     "backup.",
+     "firewall.",
+     "spam legítimo."
+    ],
+    "e": "PHISHING é o golpe da \"isca\": mensagem fraudulenta para capturar dados."
+   },
+   {
+    "q": "Para enviar uma mensagem que só o destinatário consiga ler, na criptografia assimétrica, cifra-se com a:",
+    "a": [
+     "chave pública do destinatário.",
+     "chave privada do remetente.",
+     "chave privada do destinatário.",
+     "senha do e-mail.",
+     "chave pública do remetente."
+    ],
+    "e": "Para garantir sigilo, cifra-se com a chave PÚBLICA de quem vai receber; só a chave PRIVADA dele decifra."
+   }
+  ]
+ },
+ {
+  "id": "pc-info-2",
+  "contest": "pcmg",
+  "materia": "Informática",
+  "titulo": "Redes, internet e navegadores",
+  "match": {
+   "subjects": [
+    "Informática"
+   ],
+   "re": "rede|IP|DHCP|protocolo|HTTP|FTP|SMTP|POP|IMAP|navegador|internet|Wi-Fi|Ethernet|topologia|Marco Civil|nuvem"
+  },
+  "resumo": "## Protocolos\n• HTTP/HTTPS (páginas; o S indica criptografia), FTP (transferência de arquivos), SMTP (ENVIO de e-mail), POP3 e IMAP (RECEBIMENTO; o IMAP sincroniza), DNS (traduz nomes em IPs), DHCP (distribui IPs automaticamente; com relay atende outras redes).\n• HTML é linguagem de marcação, NÃO é protocolo.\n## Endereçamento\n• IPv4: 32 bits. IPv6: 128 bits, com IPsec e mobilidade nativos e cabeçalho simplificado.\n## Topologias\n• Barramento (um cabo principal), estrela (switch central), anel (cada host liga ao próximo e o último ao primeiro), malha (todos ligados a todos).\n## Com fio x sem fio\n• Cabo: mais estabilidade, banda e menor latência. Wi-Fi: mobilidade; sofre interferência; opera em 2,4, 5 e 6 GHz.\n## Navegação\n• Privativa/anônima: o navegador não guarda histórico nem cookies depois de fechar. Provedor, empresa e sites continuam vendo o acesso.\n## Nuvem\n• SaaS (software pronto: webmail), PaaS (plataforma de desenvolvimento), IaaS (infraestrutura).\n## Marco Civil da Internet (Lei 12.965/14)\n• Princípios: liberdade de expressão, privacidade, proteção de dados pessoais, NEUTRALIDADE da rede.",
+  "lei": "SMTP envia; POP3/IMAP recebem. HTML não é protocolo.",
+  "pegadinhas": [
+   "O Marco Civil fala em NEUTRALIDADE, não em parcialidade.",
+   "Navegação anônima não esconde nada do provedor.",
+   "Anel x malha: não troque as definições."
+  ],
+  "faceis": [
+   {
+    "q": "O protocolo usado para ENVIAR e-mails é o:",
+    "a": [
+     "SMTP.",
+     "POP3.",
+     "IMAP.",
+     "FTP.",
+     "DHCP."
+    ],
+    "e": "SMTP envia mensagens. POP3 e IMAP servem para receber."
+   },
+   {
+    "q": "O serviço que atribui automaticamente endereços IP aos computadores de uma rede é o:",
+    "a": [
+     "DHCP.",
+     "DNS.",
+     "HTML.",
+     "SMTP.",
+     "PDF."
+    ],
+    "e": "DHCP = configuração dinâmica de hosts: distribui os IPs automaticamente."
+   },
+   {
+    "q": "NÃO é um protocolo de comunicação:",
+    "a": [
+     "HTML.",
+     "HTTP.",
+     "HTTPS.",
+     "FTP.",
+     "SMTP."
+    ],
+    "e": "HTML é a LINGUAGEM de marcação das páginas. Os outros são protocolos."
+   }
+  ]
+ },
+ {
+  "id": "pc-info-3",
+  "contest": "pcmg",
+  "materia": "Informática",
+  "titulo": "Windows, Word/Writer e Excel/Calc",
+  "match": {
+   "subjects": [
+    "Informática"
+   ],
+   "re": "Windows|Word|Writer|Excel|Calc|planilha|fórmula|função|PowerPoint|slide|atalho|texto|tabela|macro|licença|GPL|BSD"
+  },
+  "resumo": "## Windows\n• Win + L: bloquear. Win + D: área de trabalho. Win + E: Explorador. Alt + F4: fechar. Ctrl + Shift + Esc: Gerenciador de Tarefas.\n• Configurações > Privacidade: define quais APLICATIVOS usam câmera, localização, contatos.\n## Word e Writer\n• Recursos comuns: tabelas, estilos, mala direta, exportar para PDF. Coautoria em tempo real é recurso do Word com OneDrive/365.\n## Excel e Calc\n• =SOMA(), =MÉDIA(), =MÁXIMO(), =MÍNIMO(), =SE(teste;verdadeiro;falso), =CONT.SE(), =PROCV().\n• Intervalo: A1:A3 (de A1 até A3). Referência absoluta: $A$1 (não muda ao copiar).\n• AGORA() = data e hora; HOJE() = só a data. ARRED(número;casas). CONCAT junta textos e aceita intervalos.\n• Macros: VBA no Excel; Basic e Python no Calc.\n## PowerPoint\n• Do Começo (F5), Do Slide Atual (Shift + F5), Apresentar Online, Personalizada.\n## Licenças\n• GPL: copyleft (derivados ficam GPL); a GPLv3 trata de DRM e patentes. BSD: permissiva (permite uso proprietário).",
+  "lei": "Em fórmula, calcule de dentro para fora e confira se o intervalo inclui todas as células.",
+  "pegadinhas": [
+   "AGORA() traz data E hora.",
+   "Copiar fórmula com $ mantém a referência fixa.",
+   "BSD permite software proprietário; GPL não."
+  ],
+  "faceis": [
+   {
+    "q": "No Excel, se A1 = 4 e A2 = 6, o resultado de =SOMA(A1:A2) é:",
+    "a": [
+     "10",
+     "24",
+     "2",
+     "46",
+     "5"
+    ],
+    "e": "SOMA de A1 até A2: 4 + 6 = 10."
+   },
+   {
+    "q": "No Windows, o atalho que bloqueia a sessão do usuário é:",
+    "a": [
+     "Win + L",
+     "Win + D",
+     "Alt + Tab",
+     "Ctrl + C",
+     "Ctrl + Z"
+    ],
+    "e": "Win + L (Lock) bloqueia o computador."
+   },
+   {
+    "q": "No Excel, a função =MÉDIA(B1:B4) retorna:",
+    "a": [
+     "a média aritmética dos valores de B1 a B4.",
+     "o maior valor de B1 a B4.",
+     "a soma de B1 e B4 apenas.",
+     "a quantidade de células preenchidas.",
+     "o menor valor do intervalo."
+    ],
+    "e": "MÉDIA calcula a média aritmética do intervalo indicado."
+   }
+  ]
+ },
+ {
+  "id": "pc-lo-1",
+  "contest": "pcmg",
+  "materia": "Lei Orgânica da PCMG",
+  "titulo": "Lei Orgânica da PCMG (LC 129/2013) e Estatuto (Lei 5.406/69): pontos que já caíram",
+  "match": {
+   "subjects": [
+    "Lei Orgânica da PCMG"
+   ],
+   "re": "."
+  },
+  "resumo": "## Como estudar\n• Leia a LC 129/2013 (texto atualizado) e os arts. 142 a 205 da Lei 5.406/69 no site da ALMG. A FGV cobra a letra da lei: prazos, órgãos, percentuais e listas.\n## Natureza e direção (LC 129/2013)\n• A PCMG é órgão autônomo, essencial à segurança pública (art. 2º); apura infrações penais e atos infracionais.\n• Tem autonomia administrativa e financeira (art. 5º).\n• Direção da polícia judiciária: Delegados de carreira, nos limites das circunscrições, com fiscalização do Corregedor-Geral (art. 11).\n• Órgão permanente dirigido por Delegado de carreira (art. 14) e subordinado DIRETAMENTE ao GOVERNADOR (art. 15).\n• Chefe da Polícia Civil: exige-se, entre outros requisitos, 20 anos de efetivo serviço policial (art. 18).\n## Estrutura – o que já caiu\n• Departamentos de Polícia Civil, Divisão de Polícia Interestadual e Casa de Custódia: SUPERINTENDÊNCIA DE INVESTIGAÇÃO E POLÍCIA JUDICIÁRIA (art. 38).\n• Instituto de Criminalística e IML: SUPERINTENDÊNCIA DE POLÍCIA TÉCNICO-CIENTÍFICA, com direção alternada entre Médico-Legista e Perito Criminal, exigidos 15 anos de exercício (art. 41).\n• Superintendência de Informações e Inteligência Policial: estatística, telecomunicações, informática e informações para investigações (arts. 39 e 40).\n• Corregedoria: afastamento preliminar de até 90 dias (art. 33, X).\n## Direitos e vantagens\n• Prerrogativas (art. 45): na primeira designação, recebe munições, colete balístico, arma de fogo, algemas e distintivo.\n• Verbas (art. 49): auxílio-funeral de até um mês de vencimento; indenização securitária de 20 vezes a remuneração, com teto em Ufemg; auxílio-natalidade pago uma só vez se pai e mãe forem da PCMG.\n• Vestimenta (art. 50): 40% do vencimento básico do nível I de Investigador, paga em abril. NÃO há auxílio-moradia.\n• Jornada: 40 horas semanais, com plantões e convocações (arts. 58 e 82).\n• Estágio probatório: 3 anos (arts. 87 a 91).\n## Disciplina (Lei 5.406/69)\n• A LC 129 revogou quase toda a Lei 5.406/69 (art. 123, I), mas mantém os arts. 142 a 205 (regime disciplinar) até sair o novo estatuto disciplinar (art. 116).\n• Demissão: ausência injustificada por mais de 45 dias interpolados em 1 ano; atividade remunerada durante licença-saúde; procedimento irregular grave; ineficiência, SE impossível a readaptação.\n• Suspensão de até 90 dias (pode ser convertida em multa).\n• Causa justificante: força maior comprovada. Confissão, bom comportamento e serviços relevantes são ATENUANTES.\n• Revisão do processo a qualquer tempo, sem agravar a pena; o cônjuge pode pedir em caso de morte.\n• Registrar depoimentos sob inquirição do Delegado é atribuição do ESCRIVÃO, não do Investigador.",
+  "lei": "45 dias interpolados = demissão. Suspensão até 90 dias, conversível em multa.",
+  "pegadinhas": [
+   "30 dias interpolados está errado: são 45.",
+   "Biblioteca especializada é da Academia, não da Inteligência.",
+   "Não existe auxílio-moradia na LC 129."
+  ],
+  "faceis": [
+   {
+    "q": "Pela Lei 5.406/69, a pena de suspensão do policial civil NÃO pode exceder:",
+    "a": [
+     "90 dias.",
+     "30 dias.",
+     "15 dias.",
+     "180 dias.",
+     "1 ano."
+    ],
+    "e": "A suspensão não excede 90 dias e pode ser convertida em multa."
+   },
+   {
+    "q": "Segundo a LC 129/2013, os Departamentos de Polícia Civil subordinam-se à Superintendência de:",
+    "a": [
+     "Investigação e Polícia Judiciária.",
+     "Polícia Técnico-Científica.",
+     "Planejamento, Gestão e Finanças.",
+     "Informações e Inteligência Policial.",
+     "Trânsito."
+    ],
+    "e": "Departamentos, Divisão Interestadual e Casa de Custódia ficam sob a Superintendência de Investigação e Polícia Judiciária."
+   },
+   {
+    "q": "Pela Lei 5.406/69, a ausência injustificada ao serviço que leva à demissão é de mais de:",
+    "a": [
+     "45 dias interpolados em um ano.",
+     "10 dias interpolados em um ano.",
+     "30 dias interpolados em um ano.",
+     "5 dias consecutivos.",
+     "60 dias interpolados em dois anos."
+    ],
+    "e": "A demissão por ausência intercalada exige mais de 45 dias, interpoladamente, durante um ano."
+   }
+  ]
+ }
 ]

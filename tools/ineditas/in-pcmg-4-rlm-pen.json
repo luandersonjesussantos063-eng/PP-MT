@@ -1,0 +1,457 @@
+[
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Lógica – negação",
+"q": "A negação lógica da afirmação \"Todo investigador é atento\" é:",
+"a": [
+"Algum investigador não é atento.",
+"Nenhum investigador é atento.",
+"Todo investigador é desatento.",
+"Algum investigador é atento.",
+"Nenhum desatento é investigador."
+],
+"e": "A negação de \"todo A é B\" é \"algum A não é B\". Basta um investigador desatento para a afirmação original ser falsa."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Lógica – negação da condicional",
+"q": "Considere a proposição: \"Se chove, então a operação é adiada.\" A sua negação é:",
+"a": [
+"Chove e a operação não é adiada.",
+"Se não chove, então a operação não é adiada.",
+"Não chove ou a operação é adiada.",
+"Não chove e a operação é adiada.",
+"Se a operação é adiada, então chove."
+],
+"e": "A negação de \"se p, então q\" é \"p e não q\": a condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Lógica – proposição equivalente",
+"q": "Uma proposição logicamente equivalente a \"Se o suspeito fugiu, então ele é culpado\" é:",
+"a": [
+"Se o suspeito não é culpado, então ele não fugiu.",
+"Se o suspeito é culpado, então ele fugiu.",
+"Se o suspeito não fugiu, então ele não é culpado.",
+"O suspeito fugiu e não é culpado.",
+"O suspeito fugiu ou é culpado."
+],
+"e": "A contrapositiva (se não q, então não p) é equivalente à condicional. Também seria equivalente \"o suspeito não fugiu ou é culpado\", que não aparece nas opções."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Lógica – negação da conjunção",
+"q": "A negação de \"João é escrivão e Maria é perita\" é:",
+"a": [
+"João não é escrivão ou Maria não é perita.",
+"João não é escrivão e Maria também não é perita.",
+"João é escrivão ou Maria é perita.",
+"Se João é escrivão, então Maria é perita.",
+"João não é escrivão e Maria é perita."
+],
+"e": "Pelas leis de De Morgan, a negação de \"p e q\" é \"não p ou não q\"."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Lógica – valor lógico",
+"q": "Sabe-se que a proposição P: \"O laudo foi entregue\" é verdadeira e que Q: \"O réu foi ouvido\" é falsa. É verdadeira a proposição:",
+"a": [
+"O laudo foi entregue ou o réu foi ouvido.",
+"O laudo foi entregue e o réu foi ouvido.",
+"Se o laudo foi entregue, então o réu foi ouvido.",
+"O laudo não foi entregue.",
+"O laudo foi entregue se e somente se o réu foi ouvido."
+],
+"e": "A disjunção (ou) é verdadeira quando pelo menos uma parte é verdadeira. A conjunção exige as duas; a condicional V→F é falsa; a bicondicional exige valores iguais."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Lógica – argumento válido",
+"q": "Considere as premissas: \"Nenhum perito é descuidado\" e \"Algum investigador é descuidado\". Pode-se concluir corretamente que:",
+"a": [
+"algum investigador não é perito.",
+"nenhum investigador é perito.",
+"todo investigador é descuidado.",
+"algum perito é também investigador.",
+"todo perito é investigador."
+],
+"e": "O investigador descuidado não pode ser perito, pois nenhum perito é descuidado. Logo, existe pelo menos um investigador que não é perito. As outras conclusões não decorrem necessariamente das premissas."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Sequências – progressão aritmética",
+"q": "Na sequência 3, 7, 11, 15, ..., o 20º termo é:",
+"a": [
+"79",
+"83",
+"75",
+"80",
+"76"
+],
+"e": "Cada termo aumenta 4, então é uma PA de razão 4. Termo geral: an = a1 + (n − 1)r. a20 = 3 + 19 × 4 = 3 + 76 = 79."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Sequências – progressão geométrica",
+"q": "Na progressão geométrica 2, 6, 18, ..., o 6º termo é:",
+"a": [
+"486",
+"162",
+"1.458",
+"243",
+"324"
+],
+"e": "Cada termo é o anterior vezes 3 (razão 3). Termo geral da PG: an = a1 × q^(n − 1). a6 = 2 × 3⁵ = 2 × 243 = 486."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Sequências – padrão de letras",
+"q": "Considere a sequência de letras A, C, F, J, O, ... (alfabeto de 26 letras). O próximo termo da sequência é:",
+"a": [
+"U",
+"T",
+"V",
+"S",
+"X"
+],
+"e": "As posições são 1, 3, 6, 10, 15: os saltos aumentam de 1 em 1 (+2, +3, +4, +5). O próximo salto é +6: posição 21, a letra U."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Sequências – soma de PA",
+"q": "A soma dos 10 primeiros termos da progressão aritmética 5, 8, 11, ... é:",
+"a": [
+"185",
+"170",
+"200",
+"155",
+"320"
+],
+"e": "Razão 3. Último termo: a10 = 5 + 9 × 3 = 32. Soma da PA = (primeiro + último) × n ÷ 2 = (5 + 32) × 10 ÷ 2 = 185."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Sequências – dobro a cada dia",
+"q": "Em um tanque, a área coberta por algas fica o dobro a cada dia. No 10º dia, o tanque ficou totalmente coberto. O tanque estava com metade da área coberta no:",
+"a": [
+"9º dia.",
+"5º dia.",
+"8º dia.",
+"2º dia.",
+"7º dia."
+],
+"e": "Se a área dobra a cada dia e no 10º dia está cheia, no dia anterior (9º) estava na metade."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Sequências – termo de recorrência",
+"q": "Na sequência 1, 1, 2, 3, 5, 8, 13, ..., cada termo, a partir do terceiro, é a soma dos dois anteriores. O 9º termo é:",
+"a": [
+"34",
+"21",
+"55",
+"29",
+"42"
+],
+"e": "Continuando: 13 + 8 = 21 (8º termo) e 21 + 13 = 34 (9º termo)."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Estatística – média, moda e mediana",
+"q": "As notas de um candidato em cinco simulados foram 6, 8, 8, 9 e 10. A média, a moda e a mediana dessas notas são, respectivamente:",
+"a": [
+"8,2; 8; 8",
+"8; 8; 8,2",
+"8,2; 8; 9",
+"8; 9; 8",
+"8,5; 8; 8"
+],
+"e": "Média = 41 ÷ 5 = 8,2. Moda = valor mais frequente (8). Mediana = valor central da lista ordenada (8)."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Estatística – média",
+"q": "A média aritmética de quatro números é 15. Acrescentando-se um quinto número, a média passa a ser 16. O quinto número é:",
+"a": [
+"20",
+"16",
+"17",
+"19",
+"31"
+],
+"e": "Soma inicial = 4 × 15 = 60. Nova soma = 5 × 16 = 80. O quinto número é 80 − 60 = 20."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Estatística – mediana",
+"q": "A mediana do conjunto de dados 3, 9, 1, 7, 5, 11 é:",
+"a": [
+"6",
+"5",
+"7",
+"6,5",
+"9"
+],
+"e": "Ordenando: 1, 3, 5, 7, 9, 11. Com quantidade par de dados, a mediana é a média dos dois centrais: (5 + 7) ÷ 2 = 6."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Estatística – tabela de frequência",
+"q": "Uma delegacia registrou, em 10 dias, a seguinte frequência de ocorrências diárias: 0 ocorrência em 2 dias; 1 ocorrência em 3 dias; 2 ocorrências em 4 dias; 3 ocorrências em 1 dia. A média diária de ocorrências nesse período foi:",
+"a": [
+"1,4",
+"1,5",
+"2,0",
+"1,2",
+"1,6"
+],
+"e": "Total de ocorrências = 0×2 + 1×3 + 2×4 + 3×1 = 14. Média = 14 ÷ 10 = 1,4."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Estatística – tipos de variável",
+"q": "Em uma pesquisa sobre ocorrências, foram registradas as variáveis: tipo de crime, número de envolvidos, horário e bairro. É uma variável qualitativa:",
+"a": [
+"o tipo de crime.",
+"o número de envolvidos.",
+"a idade das vítimas.",
+"o valor do prejuízo.",
+"a quantidade de viaturas enviadas."
+],
+"e": "Variável QUALITATIVA expressa categoria ou atributo (tipo de crime, bairro). As outras opções são quantitativas (números)."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Estatística – desvio padrão",
+"q": "Se somarmos 5 a todos os valores de um conjunto de dados, então:",
+"a": [
+"a média aumenta 5 e o desvio padrão não se altera.",
+"a média e o desvio padrão aumentam 5.",
+"a média não se altera e o desvio padrão aumenta 5.",
+"a média aumenta 5 e o desvio padrão aumenta 25.",
+"a média e o desvio padrão ficam multiplicados por 5."
+],
+"e": "Somar uma constante desloca todos os valores igualmente: a média aumenta 5, mas a dispersão (desvio padrão) continua igual."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Geometria – área do retângulo",
+"q": "Um terreno retangular mede 12 metros de frente por 25 metros de fundo. A área desse terreno é:",
+"a": [
+"300 m²",
+"74 m²",
+"150 m²",
+"37 m²",
+"250 m²"
+],
+"e": "Área do retângulo = base × altura = 12 × 25 = 300 m². (74 m é o perímetro.)"
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Geometria – quadrado",
+"q": "Um quadrado tem perímetro de 36 metros. A área desse quadrado é:",
+"a": [
+"81 m²",
+"36 m²",
+"144 m²",
+"72 m²",
+"1.296 m²"
+],
+"e": "O quadrado tem 4 lados iguais: lado = 36 ÷ 4 = 9 m. Área = lado × lado = 9 × 9 = 81 m². Cuidado: 36 é o perímetro, não a área."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Geometria – volume do paralelepípedo",
+"q": "Uma caixa-d'água em forma de paralelepípedo mede 2 m de comprimento, 1,5 m de largura e 0,8 m de altura. Sua capacidade, em litros, é:",
+"a": [
+"2.400",
+"240",
+"4,3",
+"24.000",
+"3.000"
+],
+"e": "Volume = 2 × 1,5 × 0,8 = 2,4 m³. Como 1 m³ = 1.000 litros, a capacidade é 2.400 litros."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Equação do 1º grau",
+"q": "O triplo da idade de um jovem, diminuído de 7 anos, é igual ao dobro da sua idade aumentado de 5 anos. A idade desse jovem é:",
+"a": [
+"12 anos",
+"2 anos",
+"10 anos",
+"15 anos",
+"8 anos"
+],
+"e": "Montando a equação: 3x − 7 = 2x + 5 → 3x − 2x = 5 + 7 → x = 12 anos."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Geometria – triângulo retângulo",
+"q": "Uma escada está apoiada em uma parede vertical, formando um triângulo retângulo com o chão. O pé da escada está a 6 m da parede e o topo toca a parede a 8 m do chão. O comprimento da escada é:",
+"a": [
+"10 m",
+"14 m",
+"12 m",
+"9 m",
+"48 m"
+],
+"e": "Pelo teorema de Pitágoras: c² = 6² + 8² = 36 + 64 = 100, logo c = 10 m."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Sistema de equações",
+"q": "Um pátio tem 20 veículos, entre carros e motos, com um total de 64 rodas. O número de carros no pátio é:",
+"a": [
+"12",
+"8",
+"10",
+"16",
+"14"
+],
+"e": "c + m = 20 e 4c + 2m = 64. Multiplicando a primeira por 2: 2c + 2m = 40. Subtraindo: 2c = 24, c = 12 carros (e 8 motos)."
+},
+{
+"s": "Raciocínio Lógico-Matemático",
+"t": "Geometria – área do círculo",
+"q": "Uma praça circular tem raio de 10 metros. Considerando π = 3,14, a área da praça é:",
+"a": [
+"314 m²",
+"62,8 m²",
+"31,4 m²",
+"628 m²",
+"100 m²"
+],
+"e": "Área do círculo = π × r² = 3,14 × 100 = 314 m². (62,8 m é o comprimento da circunferência.)"
+},
+{
+"s": "Direito Penal",
+"t": "Arrependimento posterior",
+"q": "Nos crimes cometidos sem violência ou grave ameaça à pessoa, se o agente repara o dano ou restitui a coisa, por ato voluntário, até o recebimento da denúncia ou da queixa, ocorre:",
+"a": [
+"arrependimento posterior, com redução da pena de um a dois terços.",
+"desistência voluntária, com exclusão da tipicidade da conduta já praticada.",
+"arrependimento eficaz, com extinção da punibilidade.",
+"crime impossível, sem aplicação de pena.",
+"perdão judicial obrigatório."
+],
+"e": "É o ARREPENDIMENTO POSTERIOR (art. 16 do CP): o crime já se consumou, mas a reparação voluntária até o recebimento da denúncia reduz a pena de 1/3 a 2/3."
+},
+{
+"s": "Direito Penal",
+"t": "Legítima defesa – agente de segurança",
+"q": "Segundo o Código Penal, com a redação do Pacote Anticrime, o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes age em:",
+"a": [
+"legítima defesa.",
+"estado de necessidade.",
+"estrito cumprimento do dever legal, apenas.",
+"exercício regular de direito.",
+"erro de proibição."
+],
+"e": "O parágrafo único do art. 25 do CP considera em LEGÍTIMA DEFESA o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém, observados os requisitos do caput."
+},
+{
+"s": "Direito Penal",
+"t": "Erro de tipo",
+"q": "O erro sobre elemento constitutivo do tipo legal de crime, quando INEVITÁVEL (escusável):",
+"a": [
+"exclui o dolo e a culpa.",
+"exclui apenas a culpa, permanecendo o dolo.",
+"diminui a pena de um sexto a um terço.",
+"exclui a culpabilidade, mas mantém o crime doloso.",
+"não produz nenhum efeito penal."
+],
+"e": "Art. 20 do CP: o erro de tipo exclui o dolo. Se for inevitável, também não há culpa. Se for evitável, o agente pode responder por culpa, se o crime admitir forma culposa."
+},
+{
+"s": "Direito Penal",
+"t": "Concurso de pessoas – participação de menor importância",
+"q": "No concurso de pessoas, se a participação de um dos agentes for de menor importância, a pena:",
+"a": [
+"pode ser diminuída de um sexto a um terço.",
+"é sempre a mesma dos demais coautores.",
+"é reduzida pela metade obrigatoriamente.",
+"é excluída, por falta de culpabilidade do partícipe.",
+"é aumentada até a metade."
+],
+"e": "Art. 29, § 1º, do CP: se a participação for de menor importância, a pena pode ser diminuída de 1/6 a 1/3."
+},
+{
+"s": "Direito Penal",
+"t": "Crime impossível",
+"q": "Um agente aperta o gatilho de um revólver contra a vítima, mas a arma estava completamente desmuniciada, fato que ele desconhecia. Pela teoria adotada pelo Código Penal, há:",
+"a": [
+"crime impossível, por absoluta ineficácia do meio, sem punição da tentativa.",
+"tentativa de homicídio, com a pena do crime consumado reduzida de um a dois terços.",
+"homicídio consumado, por equiparação.",
+"desistência voluntária, respondendo pelos atos praticados.",
+"arrependimento eficaz, com redução da pena."
+],
+"e": "Art. 17 do CP: não se pune a tentativa quando, por ineficácia ABSOLUTA do meio, é impossível consumar o crime. Arma totalmente desmuniciada é o exemplo clássico."
+},
+{
+"s": "Direito Penal",
+"t": "Peculato culposo",
+"q": "No peculato CULPOSO, a reparação do dano pelo funcionário público:",
+"a": [
+"extingue a punibilidade se anterior à sentença irrecorrível; se posterior, reduz a pena pela metade.",
+"não produz nenhum efeito penal.",
+"sempre extingue a punibilidade, em qualquer momento, mesmo após o trânsito em julgado da condenação.",
+"apenas atenua a pena, como circunstância genérica.",
+"transforma o crime em peculato doloso."
+],
+"e": "Art. 312, § 3º, do CP: no peculato culposo, a reparação antes da sentença irrecorrível extingue a punibilidade; depois dela, reduz de metade a pena imposta."
+},
+{
+"s": "Direito Penal",
+"t": "Crimes contra o patrimônio – furto, roubo e receptação",
+"q": "Aquele que adquire, em proveito próprio, um celular que sabe ser produto de roubo comete o crime de:",
+"a": [
+"receptação.",
+"furto.",
+"roubo, como partícipe.",
+"favorecimento real.",
+"estelionato."
+],
+"e": "Adquirir coisa que sabe ser produto de crime configura RECEPTAÇÃO (art. 180 do CP). O favorecimento real é auxiliar o autor do crime a tornar seguro o proveito, sem ser em proveito próprio."
+},
+{
+"s": "Direito Penal",
+"t": "Extorsão – sequestro relâmpago",
+"q": "O agente que restringe a liberdade da vítima, obrigando-a a sacar dinheiro em caixas eletrônicos para entregá-lo a ele, comete, segundo o Código Penal:",
+"a": [
+"extorsão com restrição da liberdade da vítima (sequestro relâmpago).",
+"furto qualificado mediante fraude, pois a vítima não percebe que está sendo lesada.",
+"roubo simples.",
+"apropriação indébita.",
+"estelionato."
+],
+"e": "O \"sequestro relâmpago\" está no art. 158, § 3º, do CP: extorsão cometida mediante restrição da liberdade, quando essa condição é necessária para obter a vantagem econômica. A colaboração da vítima (sacar) é indispensável."
+},
+{
+"s": "Direito Penal",
+"t": "Corrupção passiva – consumação",
+"q": "O funcionário público que SOLICITA vantagem indevida, em razão da função, e não chega a recebê-la:",
+"a": [
+"comete corrupção passiva consumada.",
+"comete apenas tentativa de corrupção passiva.",
+"não comete crime, pois não recebeu a vantagem.",
+"comete concussão.",
+"comete corrupção ativa."
+],
+"e": "Corrupção passiva é crime FORMAL: consuma-se com a simples solicitação, ainda que a vantagem não seja recebida."
+},
+{
+"s": "Direito Penal",
+"t": "Crimes contra a Administração – prevaricação e condescendência",
+"q": "O chefe que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo comete:",
+"a": [
+"condescendência criminosa.",
+"prevaricação, por interesse pessoal.",
+"corrupção passiva.",
+"advocacia administrativa.",
+"concussão."
+],
+"e": "Art. 320 do CP: CONDESCENDÊNCIA CRIMINOSA é deixar, por indulgência, de responsabilizar subordinado. Na prevaricação, o motivo é satisfazer interesse ou sentimento pessoal."
+}
+]

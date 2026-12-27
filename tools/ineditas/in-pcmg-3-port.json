@@ -1,0 +1,405 @@
+[
+{
+"s": "Português",
+"t": "Acentuação gráfica",
+"q": "Assinale a opção em que TODAS as palavras estão corretamente acentuadas, segundo a ortografia vigente.",
+"a": [
+"ideia, heroico, voo, pôde (passado), papéis",
+"idéia, heróico, vôo, pôde (passado), papéis",
+"ideia, heroico, vôo, pode (passado), papeis",
+"idéia, heroico, voo, pôde (passado), papeis",
+"ideia, heróico, voo, pode (passado), papéis"
+],
+"e": "Após o Acordo Ortográfico, caiu o acento dos ditongos abertos ÉI/ÓI em paroxítonas (ideia, heroico) e do hiato OO (voo). Continuam acentuados o diferencial PÔDE (passado) e o ditongo aberto em oxítona (papéis)."
+},
+{
+"s": "Português",
+"t": "Acentuação gráfica – regras",
+"q": "As palavras \"caráter\", \"hífen\" e \"órfã\" são acentuadas pela mesma regra. Essa regra também justifica o acento em:",
+"a": [
+"tórax",
+"café",
+"lâmpada",
+"país",
+"também"
+],
+"e": "Caráter, hífen e órfã são PAROXÍTONAS terminadas em r, n e ã. Tórax é paroxítona terminada em x. Café e também são oxítonas; lâmpada é proparoxítona; país leva acento pela regra do hiato."
+},
+{
+"s": "Português",
+"t": "Hífen com prefixos",
+"q": "Considerando as regras de uso do hífen, assinale a opção em que todas as palavras estão grafadas corretamente.",
+"a": [
+"anti-inflamatório, autoescola, antissocial, super-homem, micro-ônibus",
+"antiinflamatório, auto-escola, anti-social, super-homem, micro-ônibus",
+"anti-inflamatório, auto-escola, antissocial, superhomem, microônibus",
+"antinflamatório, autoescola, anti-social, super homem, micro-ônibus",
+"anti-inflamatório, autoescola, anti-social, superhomem, micro ônibus"
+],
+"e": "Vogal igual pede hífen (anti-inflamatório, micro-ônibus); vogais diferentes juntam (autoescola); prefixo em vogal + S dobra a letra (antissocial); antes de H, hífen (super-homem)."
+},
+{
+"s": "Português",
+"t": "Ortografia – por que/porque",
+"q": "Assinale a frase em que o termo destacado está grafado de acordo com a norma-padrão.",
+"a": [
+"O delegado não explicou POR QUE o inquérito foi devolvido.",
+"O investigador saiu mais cedo da delegacia POR QUE tinha uma diligência.",
+"Ninguém entendeu o PORQUE da demora.",
+"Você faltou à audiência PORQUÊ?",
+"Ela não sabia o caminho PORQUE o suspeito fugiu."
+],
+"e": "POR QUE separado e sem acento é usado em pergunta direta ou indireta (= por que motivo). Causa é PORQUE; substantivo é O PORQUÊ; fim de frase é POR QUÊ. Na última opção, o sentido pede \"por onde\"."
+},
+{
+"s": "Português",
+"t": "Ortografia – mal/mau, onde/aonde",
+"q": "Assinale a opção em que a grafia das palavras destacadas está correta.",
+"a": [
+"O suspeito agiu MAL e foi considerado um MAU exemplo; ninguém sabe AONDE ele foi.",
+"O suspeito agiu MAU e foi considerado um MAL exemplo; ninguém sabe ONDE ele foi.",
+"O suspeito agiu MAL e foi considerado um MAL exemplo; ninguém sabe AONDE ele foi.",
+"O suspeito agiu MAU e foi considerado um MAU exemplo; ninguém sabe ONDE ele foi.",
+"O suspeito agiu MAL e foi considerado um MAU exemplo; ninguém sabe AONDE ele estava."
+],
+"e": "MAL opõe-se a BEM (agiu mal); MAU opõe-se a BOM (mau exemplo). AONDE indica movimento (ir a algum lugar); com \"estava\" (sem movimento) o certo é ONDE."
+},
+{
+"s": "Português",
+"t": "Ortografia – grafia de palavras",
+"q": "Assinale a opção em que todas as palavras estão grafadas corretamente.",
+"a": [
+"exceção, privilégio, paralisar, pesquisar, ascensão",
+"excessão, previlégio, paralizar, pesquizar, ascenção",
+"exceção, previlégio, paralisar, pesquizar, ascensão",
+"excessão, privilégio, paralizar, pesquisar, ascenção",
+"exceção, privilégio, paralizar, pesquisar, ascenção"
+],
+"e": "As grafias corretas são exceção, privilégio, paralisar (de análise/paralisia), pesquisar (de pesquisa) e ascensão. São palavras muito cobradas em provas de ortografia."
+},
+{
+"s": "Português",
+"t": "Concordância verbal",
+"q": "Assinale a frase que respeita as regras de concordância verbal da norma-padrão.",
+"a": [
+"Havia muitos boletins de ocorrência sobre a mesa.",
+"Haviam muitos boletins de ocorrência sobre a mesa.",
+"Fazem dois anos que o caso foi arquivado.",
+"Devem haver novas testemunhas no processo.",
+"Existe, segundo o relatório, várias falhas na perícia."
+],
+"e": "HAVER no sentido de existir é impessoal e fica no singular, inclusive na locução (deve haver). FAZER indicando tempo também é impessoal (faz dois anos). EXISTIR é pessoal: existem várias falhas."
+},
+{
+"s": "Português",
+"t": "Concordância verbal – sujeito posposto",
+"q": "Na frase \"___ ao delegado os laudos que os peritos ___ na semana passada\", as lacunas são preenchidas corretamente, de acordo com a concordância, por:",
+"a": [
+"Foram entregues / elaboraram",
+"Foi entregue / elaborou",
+"Foram entregues / elaborou-se",
+"Foi entregue / elaboraram",
+"Foi entregues / elaboraram"
+],
+"e": "O sujeito de \"foram entregues\" é \"os laudos\" (posposto, plural). O sujeito de \"elaboraram\" é \"os peritos\" (plural)."
+},
+{
+"s": "Português",
+"t": "Concordância nominal",
+"q": "Assinale a opção em que a concordância nominal está correta.",
+"a": [
+"Seguem anexas as cópias do inquérito.",
+"Seguem anexo as cópias do inquérito.",
+"É proibida entrada de pessoas estranhas.",
+"As testemunhas estavam meias nervosas.",
+"Havia menas viaturas disponíveis."
+],
+"e": "ANEXO concorda com o substantivo (anexas as cópias). \"É proibido entrada\" (sem artigo) fica no masculino. MEIO (= um pouco) é invariável: meio nervosas. MENAS não existe."
+},
+{
+"s": "Português",
+"t": "Concordância verbal – expressões partitivas",
+"q": "\"A maioria dos candidatos ___ a prova objetiva; nenhum dos aprovados ___ ainda o resultado final.\" Preenchem corretamente as lacunas:",
+"a": [
+"concluiu / recebeu",
+"concluiu / receberam",
+"concluíram / receberam",
+"concluíram / receberão",
+"concluímos / recebeu"
+],
+"e": "Com \"a maioria de + plural\", o verbo pode ficar no singular ou no plural (concluiu/concluíram). Com \"nenhum de\", o verbo fica no SINGULAR (nenhum recebeu). Só a primeira opção acerta a segunda lacuna com forma aceita na primeira."
+},
+{
+"s": "Português",
+"t": "Concordância – verbo ser",
+"q": "Assinale a frase em que a concordância está de acordo com a norma-padrão.",
+"a": [
+"Eram duas horas da madrugada quando a viatura chegou.",
+"Era duas horas da madrugada quando a viatura chegou.",
+"Faziam duas horas que a viatura esperava.",
+"As agentes agradeceram a ajuda e disseram: muito obrigado.",
+"Sobrava, depois da operação, poucos coletes no depósito."
+],
+"e": "Indicando horas, SER concorda com o numeral (eram duas horas). FAZER indicando tempo é impessoal (fazia). OBRIGADO concorda com quem fala (as agentes: muito obrigadas). Com sujeito posposto: sobravam poucos coletes."
+},
+{
+"s": "Português",
+"t": "Regência verbal",
+"q": "Assinale a frase que obedece à regência verbal da norma-padrão.",
+"a": [
+"O investigador assistiu ao depoimento e obedeceu às ordens do delegado.",
+"O investigador assistiu o depoimento e depois obedeceu as ordens do delegado.",
+"O investigador prefere mais o plantão do que o expediente.",
+"O investigador chegou no local e visou o cargo de chefia.",
+"O investigador esqueceu do horário e implicou em atraso."
+],
+"e": "ASSISTIR (ver) e OBEDECER pedem a preposição A. PREFERIR não aceita \"mais\" nem \"do que\". CHEGAR pede A (chegou ao local). VISAR (objetivo) pede A. ESQUECER-SE DE ou esquecer algo; IMPLICAR (acarretar) é direto."
+},
+{
+"s": "Português",
+"t": "Crase",
+"q": "Assinale a opção em que o acento indicativo de crase está empregado corretamente.",
+"a": [
+"A reunião começará às 14h, e os agentes devem ir à delegacia regional.",
+"A reunião começará às 14h, e os agentes devem ir à pé até a delegacia.",
+"Os agentes começaram à investigar o caso à tarde.",
+"O relatório foi entregue à Vossa Excelência ontem.",
+"Ficaram frente à frente com o suspeito durante a ação."
+],
+"e": "Há crase em horas definidas (às 14h) e em \"ir a + a delegacia\". Não há crase antes de palavra masculina (a pé), verbo (a investigar), pronome de tratamento (a Vossa Excelência) e palavras repetidas (frente a frente)."
+},
+{
+"s": "Português",
+"t": "Crase – nomes de lugar",
+"q": "Assinale a frase correta quanto ao uso do acento grave.",
+"a": [
+"A equipe viajou à Bahia e depois a Curitiba.",
+"A equipe viajou a Bahia e depois à Curitiba.",
+"A equipe viajou à Bahia e depois à Curitiba.",
+"A equipe viajou a Bahia e depois a Curitiba.",
+"A equipe viajou à Bahia e depois à Belo Horizonte."
+],
+"e": "Teste: \"venho DA Bahia\" → vou À Bahia; \"venho DE Curitiba\" → vou A Curitiba. O mesmo vale para Belo Horizonte (venho de Belo Horizonte): sem crase."
+},
+{
+"s": "Português",
+"t": "Regência nominal e crase",
+"q": "Em \"O policial manteve-se fiel ___ normas e atento ___ ocorrências da região\", as lacunas são preenchidas corretamente por:",
+"a": [
+"às / às",
+"as / as",
+"às / as",
+"as / às",
+"a / a"
+],
+"e": "FIEL e ATENTO pedem a preposição A. Diante do artigo feminino plural AS (as normas, as ocorrências), forma-se a crase: às normas, às ocorrências."
+},
+{
+"s": "Português",
+"t": "Pontuação – vírgula",
+"q": "Assinale a frase em que a vírgula está empregada de acordo com a norma-padrão.",
+"a": [
+"Ontem à noite, os investigadores localizaram o veículo roubado.",
+"Os investigadores, localizaram o veículo roubado ontem à noite.",
+"Os investigadores localizaram, o veículo roubado ontem à noite.",
+"O chefe da equipe de investigação, determinou nova diligência.",
+"A testemunha disse, que não viu o rosto do autor."
+],
+"e": "A vírgula isola o adjunto adverbial deslocado para o início (Ontem à noite,). Nas demais, a vírgula separa indevidamente sujeito e verbo ou verbo e complemento."
+},
+{
+"s": "Português",
+"t": "Pontuação – oração adjetiva",
+"q": "Compare: (1) \"Os agentes que estavam de plantão foram convocados.\" (2) \"Os agentes, que estavam de plantão, foram convocados.\" Sobre essas frases, é correto afirmar que:",
+"a": [
+"em (1), apenas parte dos agentes foi convocada; em (2), todos os agentes estavam de plantão.",
+"as duas frases têm exatamente o mesmo sentido, mudando apenas a pontuação.",
+"em (1), todos os agentes estavam de plantão e foram chamados; em (2), só alguns deles estavam de plantão.",
+"a frase (1) está errada, pois a oração adjetiva sempre exige vírgulas.",
+"a frase (2) está errada, pois não se usa vírgula antes do pronome que."
+],
+"e": "Sem vírgulas, a oração é RESTRITIVA: limita o grupo (só os que estavam de plantão). Com vírgulas, é EXPLICATIVA: informa algo sobre todos os agentes."
+},
+{
+"s": "Português",
+"t": "Pontuação – vocativo e aposto",
+"q": "Assinale a opção em que a pontuação está correta.",
+"a": [
+"Senhor delegado, Belo Horizonte, capital mineira, terá reforço no policiamento.",
+"Senhor delegado Belo Horizonte, capital mineira terá reforço no policiamento.",
+"Senhor delegado, Belo Horizonte capital mineira, terá reforço no policiamento.",
+"Senhor, delegado Belo Horizonte, capital mineira terá, reforço no policiamento.",
+"Senhor delegado Belo Horizonte capital mineira, terá reforço, no policiamento."
+],
+"e": "O VOCATIVO (Senhor delegado) é separado por vírgula, e o APOSTO explicativo (capital mineira) fica entre vírgulas."
+},
+{
+"s": "Português",
+"t": "Pontuação – vírgula antes de e",
+"q": "Assinale a frase em que a vírgula antes da conjunção \"e\" está corretamente empregada.",
+"a": [
+"O escrivão registrou o depoimento, e o delegado assinou o auto.",
+"O escrivão registrou o depoimento inteiro, e assinou o termo logo em seguida.",
+"Comprei canetas, e papel para o cartório.",
+"O investigador, e o escrivão chegaram juntos.",
+"Ele leu o laudo atentamente, e com calma."
+],
+"e": "Admite-se vírgula antes de \"e\" quando as orações têm SUJEITOS DIFERENTES (o escrivão / o delegado). Nos demais casos, o \"e\" liga termos com o mesmo sujeito ou da mesma função, sem vírgula."
+},
+{
+"s": "Português",
+"t": "Pontuação – dois-pontos e ponto e vírgula",
+"q": "Assinale a opção em que os sinais de pontuação estão empregados corretamente.",
+"a": [
+"Foram apreendidos três itens: uma arma, um celular e um caderno.",
+"Foram apreendidos três itens, uma arma: um celular e um caderno.",
+"Foram apreendidos; três itens, uma arma, um celular e um caderno.",
+"Foram: apreendidos três itens; uma arma, um celular e um caderno.",
+"Foram apreendidos três itens uma arma; um celular: e um caderno."
+],
+"e": "Os DOIS-PONTOS introduzem uma enumeração que explica \"três itens\". Os demais empregos quebram a estrutura da frase."
+},
+{
+"s": "Português",
+"t": "Colocação pronominal",
+"q": "Assinale a frase em que a colocação do pronome oblíquo está de acordo com a norma-padrão.",
+"a": [
+"Não me informaram o horário da audiência.",
+"Não informaram-me o horário da audiência.",
+"Me informaram o horário da audiência.",
+"Informarão-me o horário da audiência amanhã.",
+"Quando informaram-me o horário, já era tarde."
+],
+"e": "A palavra NÃO (negação) e conjunções como QUANDO atraem o pronome (próclise). Não se inicia frase com pronome oblíquo. No futuro do presente sem atração, usa-se mesóclise (informar-me-ão)."
+},
+{
+"s": "Português",
+"t": "Colocação pronominal – mesóclise",
+"q": "Assinale a opção que apresenta colocação pronominal correta.",
+"a": [
+"Far-se-á a perícia no local assim que possível.",
+"Fará-se a perícia no local assim que possível.",
+"Se fará a perícia no local assim que possível.",
+"Far-se-á-lhe a perícia, a qual realizar-se-á amanhã.",
+"Faria-se a perícia se houvesse perito disponível."
+],
+"e": "Com verbo no futuro do presente, sem palavra atrativa, no início da oração, usa-se MESÓCLISE (far-se-á). O pronome relativo \"a qual\" atrai o pronome (a qual se realizará). No futuro do pretérito: far-se-ia."
+},
+{
+"s": "Português",
+"t": "Pronomes – emprego",
+"q": "Assinale a frase em que o pronome está empregado de acordo com a norma-padrão.",
+"a": [
+"O delegado pediu para eu redigir o relatório.",
+"O delegado pediu para mim redigir o relatório.",
+"Entre eu e você não há divergência.",
+"Eu lhe vi na delegacia ontem.",
+"Esta é a testemunha cujo o depoimento foi anulado."
+],
+"e": "Antes de verbo no infinitivo, quando o pronome é sujeito, usa-se EU (para eu redigir). Depois de preposição: entre mim e você. VER é transitivo direto: eu o vi. CUJO não admite artigo depois."
+},
+{
+"s": "Português",
+"t": "Pronomes demonstrativos",
+"q": "\"Investigação e perícia são etapas complementares: ___ depende de método; ___, de técnica e laboratório.\" Considerando a retomada dos termos, as lacunas são preenchidas corretamente por:",
+"a": [
+"aquela / esta",
+"esta / aquela",
+"essa / essa",
+"esta / esta",
+"aquela / aquela"
+],
+"e": "Na retomada, AQUELA refere-se ao termo mais distante (investigação) e ESTA ao mais próximo (perícia)."
+},
+{
+"s": "Português",
+"t": "Pronomes relativos",
+"q": "Assinale a opção em que o pronome relativo está empregado corretamente.",
+"a": [
+"A cidade onde ocorreu o crime fica no interior.",
+"O processo onde o juiz decidiu foi arquivado.",
+"A testemunha que te falei chegou.",
+"O laudo de que o perito se referiu está pronto.",
+"O delegado cujo o nome foi citado depôs."
+],
+"e": "ONDE só retoma LUGAR (cidade). Para processo: \"no qual\". \"Falar DE\": a testemunha de que te falei. \"Referir-se A\": o laudo a que o perito se referiu. CUJO não aceita artigo."
+},
+{
+"s": "Português",
+"t": "Período composto – orações coordenadas",
+"q": "Na frase \"O suspeito tinha álibi, mas as imagens o desmentiram\", a oração introduzida por \"mas\" expressa ideia de:",
+"a": [
+"oposição (adversativa).",
+"conclusão (conclusiva).",
+"explicação (explicativa).",
+"alternância (alternativa).",
+"adição (aditiva)."
+],
+"e": "MAS é conjunção coordenativa ADVERSATIVA: indica oposição em relação à oração anterior."
+},
+{
+"s": "Português",
+"t": "Período composto – conjunções",
+"q": "\"Embora o laudo fosse inconclusivo, o delegado manteve o indiciamento.\" Substituindo \"embora\", sem alterar o sentido e com os ajustes necessários, tem-se:",
+"a": [
+"Ainda que o laudo fosse inconclusivo, o delegado manteve o indiciamento.",
+"Porque o laudo era inconclusivo, o delegado manteve o indiciamento.",
+"Desde que o laudo fosse inconclusivo, o delegado manteve o indiciamento.",
+"Logo que o laudo foi inconclusivo, o delegado manteve o indiciamento.",
+"Para que o laudo fosse inconclusivo, o delegado manteve o indiciamento."
+],
+"e": "EMBORA é concessiva: o fato não impediu a ação. AINDA QUE tem o mesmo valor. Porque é causal; desde que, condicional; logo que, temporal; para que, final."
+},
+{
+"s": "Português",
+"t": "Período composto – valor semântico",
+"q": "Assinale a opção em que a conjunção destacada estabelece relação de CONSEQUÊNCIA.",
+"a": [
+"A chuva foi TÃO forte QUE a perícia no local ficou prejudicada.",
+"Saíram cedo PARA QUE não houvesse atraso.",
+"COMO não havia provas suficientes, o inquérito policial acabou sendo arquivado.",
+"CASO surjam provas novas, o caso será reaberto.",
+"CONFORME determinou o juiz, o réu foi liberado."
+],
+"e": "TÃO… QUE introduz oração CONSECUTIVA (consequência). Para que = finalidade; como (no início) = causa; caso = condição; conforme = conformidade."
+},
+{
+"s": "Português",
+"t": "Orações subordinadas substantivas",
+"q": "Na frase \"É fundamental que as provas sejam preservadas\", a oração destacada \"que as provas sejam preservadas\" exerce, em relação à principal, a função de:",
+"a": [
+"sujeito.",
+"objeto direto.",
+"objeto indireto.",
+"adjunto adverbial.",
+"predicativo do sujeito."
+],
+"e": "Em \"É fundamental [isso]\", o que é fundamental? Que as provas sejam preservadas. A oração é SUBORDINADA SUBSTANTIVA SUBJETIVA (sujeito)."
+},
+{
+"s": "Português",
+"t": "Orações reduzidas",
+"q": "Na frase \"Encerrada a audiência, os advogados deixaram o fórum\", a oração reduzida \"Encerrada a audiência\" expressa ideia de:",
+"a": [
+"tempo.",
+"finalidade.",
+"concessão.",
+"comparação.",
+"conformidade."
+],
+"e": "Oração reduzida de particípio com valor TEMPORAL: \"Quando a audiência foi encerrada, os advogados deixaram o fórum\"."
+},
+{
+"s": "Português",
+"t": "Período composto – coordenadas explicativas e conclusivas",
+"q": "\"O suspeito confessou o crime; ___, o inquérito foi concluído rapidamente.\" A conjunção que preenche a lacuna com sentido de conclusão é:",
+"a": [
+"portanto",
+"porém",
+"embora",
+"contudo",
+"entretanto"
+],
+"e": "PORTANTO é conclusiva. Porém e contudo são adversativas; embora, concessiva; porque, causal/explicativa."
+}
+]
