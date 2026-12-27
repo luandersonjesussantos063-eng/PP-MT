@@ -37,3 +37,10 @@ test('app carrega teoria.js e guarda o resultado do módulo',()=>{
  assert.match(html,/teoria\.js\?v=/);assert.match(html,/id="zero-path"/);assert.match(sw,/missao\/teoria\.js/);
  assert.match(app,/PASS=70/);assert.match(app,/state\.trilha/);
 });
+test('simulado no formato oficial: PMMG 50 e PCMG 70 com base na última prova',()=>{
+ const app=fs.readFileSync('missao/app.js','utf8'),html=fs.readFileSync('missao/index.html','utf8');
+ assert.match(app,/pmmg:\{base:'pmmg2024'/);assert.match(app,/pcmg:\{base:'pcmg2025'/);
+ assert.match(html,/data-quick="sim-pmmg"/);assert.match(html,/id="submit-early"/);
+ const n=c=>ctx.window[c==='pmmg'?'EXAM_BANK':'PCMG_BANK'].questions.filter(q=>q.exam===(c==='pmmg'?'pmmg2024':'pcmg2025')).length;
+ assert.equal(n('pmmg'),50);assert.equal(n('pcmg'),70);
+});

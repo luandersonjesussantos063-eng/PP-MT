@@ -82,6 +82,7 @@ function chooseProfile(id){
 }
 function brand(id){
  const both=id==='jackeline';
+ const sp=document.querySelector('[data-quick=sim-pcmg]');if(sp)sp.hidden=!both;
  const sub=document.querySelector('.logo small');if(sub)sub.textContent=both?'PMMG SOLDADO · PCMG INVESTIGADOR':'TRILHA PMMG · SOLDADO';
  const foot=$('footer-target');if(foot)foot.textContent=both?'para a PMMG e a PCMG':'para a PMMG';
  const pt=$('path-title');if(pt)pt.textContent=both?'Trilha de preparação: Soldado PMMG e Investigador PCMG':'Trilha de preparação para Soldado';
@@ -199,6 +200,34 @@ function renderCountdown(){
   inp.addEventListener('change',()=>{if(inp.value)examDates()[k]=inp.value;else delete examDates()[k];save();renderHome();upcoming();});
   const lab=el('label','countdown-edit',d?'alterar':'informar data');lab.appendChild(inp);row.appendChild(lab);
  }
+}
+/* ===== Simulado no formato da prova ===== */
+const SIM={pmmg:{base:'pmmg2024',name:'PMMG · Soldado',min:150},pcmg:{base:'pcmg2025',name:'PCMG · Investigador',min:210}};
+function simuladoIds(contest){
+ const cfg=SIM[contest],base=DB.questions.filter(q=>q.exam===cfg.base);if(!base.length)return [];
+ const dist={};base.forEach(q=>dist[q.subject]=(dist[q.subject]||0)+1);
+ const pool=DB.questions.filter(q=>q.exam.startsWith(contest)&&!q.module&&C.isValid(q));
+ const rank=q=>{const p=state.progress[q.id];return (!p?0:p.correct===false?1:2)+Math.random();};
+ const out=[];
+ for(const [subj,n] of Object.entries(dist)){const cand=pool.filter(q=>q.subject===subj&&!out.includes(q.id)).sort((a,b)=>rank(a)-rank(b));out.push(...cand.slice(0,n).map(q=>q.id));}
+ return out;
+}
+function startSimulado(contest){
+ const ids=simuladoIds(contest),cfg=SIM[contest];
+ if(ids.length<10){toast('Não há questões suficientes para montar o simulado.');return;}
+ const t=$('timer-setting');let opt=[...t.options].find(o=>o.value===String(cfg.min));
+ if(!opt){opt=new Option('Simulado · '+Math.floor(cfg.min/60)+'h'+String(cfg.min%60).padStart(2,'0'),String(cfg.min));t.add(opt);}
+ t.value=String(cfg.min);
+ sessionNew({kind:'simulado',exam:contest,subject:'all',grading:'exam',ids,contest});
+ toast('Simulado '+cfg.name+': '+ids.length+' questões, '+Math.floor(cfg.min/60)+'h'+String(cfg.min%60).padStart(2,'0')+' (3 min por questão). O gabarito aparece no final.');
+}
+function simuladoReport(area,s){
+ const items=sessionItems().filter(q=>!q.annulled&&q.key);if(!items.length)return;
+ const by={};for(const q of items){const k=C.subjectGroup(q);const r=by[k]||(by[k]={t:0,c:0});r.t++;if(s.picks[q.id]===q.key)r.c++;}
+ const box=add(area,'div','sim-report');add(box,'strong','','Resultado por matéria');
+ const tb=add(box,'div','sim-table');
+ Object.entries(by).sort((a,b)=>a[1].c/a[1].t-b[1].c/b[1].t).forEach(([k,r])=>{const row=add(tb,'div','sim-row'+(r.c/r.t<.5?' weak':''));add(row,'span','',k);add(row,'span','',r.c+'/'+r.t);add(row,'span','',percent(r.c,r.t)+'%');});
+ if(s.started&&s.finishedAt){const min=Math.round((s.finishedAt-s.started)/60000);add(box,'p','fine','Tempo usado: '+Math.floor(min/60)+'h'+String(min%60).padStart(2,'0')+'. As matérias em vermelho ficaram abaixo de 50%: comece a revisão por elas.');}
 }
 /* ===== Trilha do zero ===== */
 const PASS=70,MODULE=new Map((TE.modulos||[]).map(m=>[m.id,m]));
@@ -335,7 +364,7 @@ function fillSubjects(){const exam=$("exam").value,old=$("subject").value;
  $("subject").value=subjects.includes(old)?old:"all";
 }
 function timerStop(){if(countdown){clearInterval(countdown);countdown=null;}}
-function timerDraw(){if(remaining<=0){timerStop();$("timer-display").textContent="00:00";toast("Seu tempo de foco acabou. Pode continuar ou fazer uma pausa.");return;}
+function timerDraw(){if(remaining<=0){timerStop();$("timer-display").textContent="00:00";toast(currentSession()?.kind==="simulado"?"O tempo do simulado acabou. Toque em Entregar agora para ver o resultado.":"Seu tempo de foco acabou. Pode continuar ou fazer uma pausa.");return;}
  $("timer-display").textContent=String(Math.floor(remaining/60)).padStart(2,"0")+":"+String(remaining%60).padStart(2,"0");}
 function timerStart(reset=false){
  timerStop();$('timer-setting').disabled=false;$('timer-toggle').disabled=false;$('timer-reset').disabled=false;const option=$('timer-setting').value;state.settings.timer=option;
@@ -373,7 +402,7 @@ async function sessionNew(options={}){
  if(!await window.MFAccount.allow(grading==='exam'?'exam':'block',list.filter(C.isValid).length)){return;}
  if(activeProfile!==requestedProfile)return;
  readerOpenKey=null;
- state.session={ids:list.map(q=>q.id),index:0,picks:{},checked:{},finished:false,reviewing:false,kind,exam,subject,grading,started:Date.now(),finishedAt:null,...(options.module?{module:options.module,contest:options.contest}:{})};
+ state.session={ids:list.map(q=>q.id),index:0,picks:{},checked:{},finished:false,reviewing:false,kind,exam,subject,grading,started:Date.now(),finishedAt:null,...(options.module?{module:options.module,contest:options.contest}:{}),...(options.kind==='simulado'?{contest:options.contest}:{})};
  if([...$("exam").options].some(o=>o.value===exam))$("exam").value=exam;
  fillSubjects();$("subject").value=subject;save();timerStart(true);show("train");
 }
@@ -404,7 +433,9 @@ function finish(){
  state.sessions.push({at:s.finishedAt,day:DAY,kind:s.kind,exam:s.exam,total:scored.length,correct,responded:scored.filter(q=>!!s.picks[q.id]).length});
  state.sessions=state.sessions.slice(-500);
  if(s.module){const t=state.trilha||(state.trilha={}),r=t[s.module]||(t[s.module]={tries:0,best:0});const pct=scored.length?Math.round(correct/scored.length*100):0;r.tries++;r.last=pct;r.best=Math.max(r.best||0,pct);r.at=Date.now();if(pct>=PASS)r.done=true;}
- timerStop();$("timer-setting").disabled=false;$("timer-toggle").disabled=false;$("timer-reset").disabled=false;save();renderAll();
+ timerStop();$("timer-setting").disabled=false;$("timer-toggle").disabled=false;$("timer-reset").disabled=false;
+ if(s.kind==="simulado"){state.settings.timer="off";$("timer-setting").value="off";}
+ save();renderAll();
 }
 function outcome(){
  const s=currentSession();if(!s)return null;
@@ -417,6 +448,7 @@ function showSessionResult(area){
  $("question-meta").textContent="Resultado desta sessão · "+contestLabel();
  const title=add(area,"h2","question-title",result.correct+" acerto(s) em "+result.valid+" questão(ões) válidas");
  if(s.module)zeroResultBanner(area,s,result);
+ if(s.kind==='simulado')simuladoReport(area,s);
  add(area,"p","dim","Você concluiu seu treino. O que importa agora é descobrir o que revisar, e não buscar uma nota perfeita no primeiro dia.");
  const cards=add(area,"div","metric-grid");cards.style.margin="18px 0";
  for(const [number,label] of [[result.correct,"Acertos"],[result.responded-result.correct,"Erros"],[result.valid-result.responded,"Em branco"],[result.annulled,"Anuladas"]]){
@@ -552,6 +584,7 @@ function renderQuestion(){
  c.textContent=s.index===items.length-1?"Finalizar e corrigir":"Salvar e avançar";c.disabled=false;
  }else if(s.checked[q.id]){c.textContent=s.index===items.length-1?"Concluir sessão":"Próxima questão";c.disabled=false;}
  else {c.textContent=q.annulled?"Continuar (anulada)":"Confirmar resposta";c.disabled=!chosen&&!q.annulled;}
+ $("submit-early").hidden=!(!s.finished&&s.grading==="exam"&&s.index<items.length-1);
  const nav=$("question-numbers");nav.replaceChildren();$("question-numbers-wrap").hidden=false;
  items.forEach((item,i)=>{
  const b=el("button",i===s.index?"current":"",String(i+1));b.type="button";b.title=C.subjectGroup(item)+" — Q"+item.number;
@@ -775,8 +808,10 @@ function initEvents(){
  $("review-shortcut").addEventListener("click",()=>outstandingMistakes().length?reviewNow():sessionNew({kind:"review",exam:"all",subject:"all",count:5,grading:"practice"}));
  $("exam").addEventListener("change",()=>{fillSubjects();renderSources();});
  $("create-session").addEventListener("click",()=>sessionNew());
+$("submit-early").addEventListener("click",()=>gradeAll());
 document.querySelectorAll('[data-quick]').forEach(btn=>btn.addEventListener('click',()=>{
  const k=btn.dataset.quick;
+ if(k==='sim-pmmg'||k==='sim-pcmg'){startSimulado(k.slice(4));return;}
  if(k==='favorites'){if(!(state.settings.favorites||[]).length){toast('Você ainda não salvou favoritas. Use ☆ Salvar nas questões.');return;}$('train-favorites').click();return;}
  if(k==='mistakes'){if(!outstandingMistakes().length){toast('Nenhum erro para revisar agora. Ótimo sinal!');return;}sessionNew({kind:'mistakes',exam:'all',subject:'all',count:10,grading:'practice'});return;}
  if(k==='new'){sessionNew({kind:'new',exam:'all',subject:$('subject').value||'all',count:Number($('quantity').value||10),grading:'practice'});return;}

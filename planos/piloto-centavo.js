@@ -1,4 +1,4 @@
-import {signIn,verifiedUser,runCentavoPremium,runMercadoPagoDiagnostic} from '../auth.js?v=3.5.4';
+import {signIn,verifiedUser,runCentavoPremium,runMercadoPagoDiagnostic} from '../auth.js?v=3.6.0';
 const $=id=>document.getElementById(id);
 let busy=false,enabled=false,created=false;
 function info(msg,error=false){

@@ -6,18 +6,18 @@
 <meta name="robots" content="noindex,follow">
 <link rel="icon" type="image/svg+xml" href="./icon.svg">
 
-<link rel="stylesheet" href="./ui.css?v=3.5.4">
+<link rel="stylesheet" href="./ui.css?v=3.6.0">
 <title>Missão Farda | Do zero à prova da PMMG</title>
-<script src="./banco-transcrito.js?v=3.5.4" defer=""></script>
-<script src="./pcmg-bank.js?v=3.5.4" defer=""></script>
-<script src="./ineditas.js?v=3.5.4" defer=""></script>
-<script src="./comentarios.js?v=3.5.4" defer=""></script>
-<script src="./teoria.js?v=3.5.4" defer=""></script>
-<script src="./core.js?v=3.5.4" defer=""></script>
-<script src="./sync.js?v=3.5.4" defer=""></script>
-<script src="./account-bridge.js?v=3.5.4" defer=""></script>
-<script src="./strike.js?v=3.5.4" defer=""></script>
-<script src="./app.js?v=3.5.4" defer=""></script>
+<script src="./banco-transcrito.js?v=3.6.0" defer=""></script>
+<script src="./pcmg-bank.js?v=3.6.0" defer=""></script>
+<script src="./ineditas.js?v=3.6.0" defer=""></script>
+<script src="./comentarios.js?v=3.6.0" defer=""></script>
+<script src="./teoria.js?v=3.6.0" defer=""></script>
+<script src="./core.js?v=3.6.0" defer=""></script>
+<script src="./sync.js?v=3.6.0" defer=""></script>
+<script src="./account-bridge.js?v=3.6.0" defer=""></script>
+<script src="./strike.js?v=3.6.0" defer=""></script>
+<script src="./app.js?v=3.6.0" defer=""></script>
 </head>
 <body>
 <a class="skip" href="#main">Pular para o conteúdo</a>
@@ -94,7 +94,8 @@
 <button type="button" data-quick="favorites"><span aria-hidden="true">★</span>Minhas favoritas</button>
 <button type="button" data-quick="new"><span aria-hidden="true">✚</span>Questões que nunca fiz</button>
 <button type="button" data-quick="full"><span aria-hidden="true">▣</span>Prova anterior completa</button>
-<button type="button" data-legacy-tool="simulados"><span aria-hidden="true">⏱</span>Simulado com tempo</button>
+<button type="button" data-quick="sim-pmmg"><span aria-hidden="true">⏱</span>Simulado PMMG · 50 questões</button>
+<button type="button" data-quick="sim-pcmg" hidden><span aria-hidden="true">⏱</span>Simulado PCMG · 70 questões</button>
 <button type="button" data-legacy-tool="videoaulas"><span aria-hidden="true">▶</span>Videoaulas</button>
 </div></section>
 <details class="panel config" id="training-config" open=""><summary>Escolher treino</summary><div class="config-body"><div class="field"><label for="subject">Disciplina</label><select id="subject"><option value="all">Todas as disciplinas</option></select></div><details class="training-options" id="training-options"><summary>Personalizar treino</summary><div class="field"><label for="exam">Edição da PMMG</label><select id="exam"><option value="pmmg2024">2024 · CFSd 2025 · 50 questões</option><option value="pmmg2023">2023 · CFSd 2023 · 50 questões</option><option value="pmmg2021">2021 · CFSd 2022 · 40 questões</option><option value="pmmg2018">2018 · CFSd 2019 · 40 questões · Tipo A</option><option value="pmmg2017">2017 · CFSd 2017 · 14 selecionadas · complementar</option><option value="pmmg2015">2015 · CFSd 2016 · 20 selecionadas · complementar</option></select><p id="exam-selection-note" hidden="" class="support-note small"></p></div><div class="field"><label for="mode">Tipo de treino</label><select id="mode">
@@ -104,7 +105,7 @@
 <div class="meter slim"><span id="quiz-meter"></span></div>
 <div id="question-area" class="question-area"><div class="empty-state"><div class="empty-mark">▤</div><h2>Pronto para sua primeira questão?</h2><p>Você só precisa escolher um treino. Seu progresso é salvo no aparelho, sem necessidade de login.</p></div></div>
 <div id="feedback" class="feedback" role="status" aria-live="polite" hidden=""></div>
-<div id="question-actions" class="question-actions" hidden=""><button type="button" id="previous" class="ghost">← Anterior</button><button type="button" id="check" class="primary" disabled="">Confirmar resposta</button><button type="button" id="next" class="ghost">Próxima →</button></div>
+<div id="question-actions" class="question-actions" hidden=""><button type="button" id="previous" class="ghost">← Anterior</button><button type="button" id="check" class="primary" disabled="">Confirmar resposta</button><button type="button" id="next" class="ghost">Próxima →</button><button type="button" id="submit-early" class="outline" hidden>Entregar agora</button></div>
 <details id="question-numbers-wrap" hidden="" class="question-navigation"><summary>Navegar entre questões</summary><div id="question-numbers" class="number-grid"></div></details>
 </div>
 </div>

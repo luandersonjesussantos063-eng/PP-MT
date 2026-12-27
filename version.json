@@ -1,7 +1,7 @@
 {
-  "version": "3.5.4",
+  "version": "3.6.0",
   "published_from": "PP-MT/main",
-  "purpose": "Interface mais clara: atalhos no Estudar, trilha resumida, teste para pular módulo e progresso da trilha no Desempenho",
+  "purpose": "Simulado no formato oficial (PMMG 50 e PCMG 70 questões, com tempo e resultado por matéria) e cabeçalho compacto",
   "updated_at": "2026-12-27",
   "public_study": true
 }
