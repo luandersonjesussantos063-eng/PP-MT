@@ -257,3 +257,10 @@ body{padding-bottom:calc(var(--mf-bottom-nav) + var(--mf-safe-bottom,env(safe-ar
  .logo small{font-size:.62rem;letter-spacing:.08em}
 }
 #submit-early{margin-left:auto}
+/* Enunciado com tabela */
+.actual-question .stmt-par{margin:0 0 10px;white-space:pre-line}
+.stmt-table-wrap{overflow-x:auto;margin:6px 0 14px}
+.stmt-table{border-collapse:collapse;font-size:.9em;font-weight:500;min-width:60%}
+.stmt-table th,.stmt-table td{border:1px solid #ffffff33;padding:6px 10px;text-align:center;white-space:nowrap}
+.stmt-table th{background:#ffffff14;font-weight:700}
+@media(max-width:600px){.stmt-table{font-size:.78em;width:100%}.stmt-table th,.stmt-table td{padding:5px 5px}.stmt-table th{white-space:normal}}

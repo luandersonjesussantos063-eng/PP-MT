@@ -1,7 +1,7 @@
 {
-  "version": "3.6.0",
+  "version": "3.6.1",
   "published_from": "PP-MT/main",
-  "purpose": "Simulado no formato oficial (PMMG 50 e PCMG 70 questões, com tempo e resultado por matéria) e cabeçalho compacto",
-  "updated_at": "2026-12-27",
+  "purpose": "Questões revisadas: colunas, tabelas e fórmulas reconstruídas pela prova original, anuladas explicadas",
+  "updated_at": "2026-12-28",
   "public_study": true
 }

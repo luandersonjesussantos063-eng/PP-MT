@@ -201,6 +201,19 @@ function renderCountdown(){
   const lab=el('label','countdown-edit',d?'alterar':'informar data');lab.appendChild(inp);row.appendChild(lab);
  }
 }
+function renderStatement(area,text){
+ const box=add(area,"div","actual-question");
+ const lines=String(text).split("\n");let buf=[],rows=[];
+ const flushText=()=>{if(buf.length){add(box,"p","stmt-par",buf.join("\n"));buf=[];}};
+ const flushTable=()=>{if(rows.length){const wrap=add(box,"div","stmt-table-wrap");const tb=add(wrap,"table","stmt-table");rows.forEach((r,i)=>{const tr=add(tb,"tr");r.forEach(c=>add(tr,i===0?"th":"td","",c));});rows=[];}};
+ const isRow=ln=>ln.split(/\s\|\s/).length>=2&&!/^\(\s*\)/.test(ln)&&ln.length<140;
+ for(let i=0;i<lines.length;i++){
+  let j=i;while(j<lines.length&&isRow(lines[j]))j++;
+  if(j-i>=3){flushText();for(let k=i;k<j;k++)rows.push(lines[k].split(/\s\|\s/).map(c=>c.trim()));flushTable();i=j-1;}
+  else buf.push(lines[i]);
+ }
+ flushText();
+}
 /* ===== Simulado no formato da prova ===== */
 const SIM={pmmg:{base:'pmmg2024',name:'PMMG · Soldado',min:150},pcmg:{base:'pcmg2025',name:'PCMG · Investigador',min:210}};
 function simuladoIds(contest){
@@ -482,7 +495,7 @@ function renderQuestion(){
  meter("quiz-meter",percent(items.filter(x=>s.checked[x.id]).length,items.length));
  const title=add(area,"h2","question-title",(q.module?"Aquecimento":info.original?"Inédita "+q.number:"Questão "+q.number)+" — "+C.subjectGroup(q));
  title.tabIndex=-1;
- add(area,"p","actual-question",q.text||"Enunciado em revisão.");
+ renderStatement(area,q.text||"Enunciado em revisão.");
  function sourceImages(paths,label,opened){
   if(!paths?.length)return;
   const details=add(area,"details","source-passage");details.open=opened;
@@ -537,7 +550,7 @@ function renderQuestion(){
  if(graded){
  const f=$("feedback");f.replaceChildren();f.hidden=false;
  f.className="feedback "+(q.annulled?"":chosen===q.key?"good":"bad");
- if(q.annulled){add(f,"strong","","Anulada no gabarito definitivo");add(f,"p","","Não conta como acerto nem erro. Continue estudando as demais questões.");}
+ if(q.annulled){add(f,"strong","","Anulada no gabarito definitivo");const cm=commentOf(q);const parts=cm?cm.split(/\n+/).slice(1):[];if(parts.length){const box=add(f,"div","comment-box");add(box,"strong","","Sobre esta questão");for(const par of parts)add(box,"p","",par);}else add(f,"p","","Não conta como acerto nem erro. Continue estudando as demais questões.");if(cm)add(f,"p","fine","Não conta como acerto nem erro.");}
  else if(!q.key){add(f,"strong","","Resposta registrada");add(f,"p","","Ainda não há gabarito definitivo conferido nesta versão. Sua escolha não será contada como erro nem acerto.");}
  else {
  add(f,"strong","",chosen===q.key?"✓ Você acertou!":chosen?"✗ Você errou esta":"Resposta em branco");
