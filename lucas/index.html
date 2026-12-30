@@ -234,6 +234,7 @@ let S={ans:{},sims:[],reais:{},log:{}};
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
 if(!S.reais||typeof S.reais!=="object")S.reais={};
 if(!S.log||typeof S.log!=="object")S.log={};
+if(!Array.isArray(S.sims))S.sims=[];if(!S.simv){S.sims=S.sims.filter(x=>!(x&&x.n===0&&x.r==null));S.simv=1;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 if(!S.logv){for(const a of Object.values(S.ans)){if(!a||!a.last)continue;const l=S.log[a.last]||(S.log[a.last]={n:0,k:0});l.n+=a.n||1;if(a.ok)l.k++}S.logv=1;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const $=i=>document.getElementById(i);
@@ -309,7 +310,7 @@ function home(){
   const w=weakest().slice(0,3);
   $("weak").innerHTML=w.length?w.map(x=>`<div style="display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)"><span>${esc(AS[x.k].nome)}</span><b style="color:var(--rose)">${x.s.p}%</b></div>`).join(""):"Responda pelo menos 3 questões de um assunto para aparecer aqui.";
   const sv=loadSim();$("go-sim").textContent=sv?`Continuar simulado (${sv.list.filter(x=>x.pick!==null).length}/40 respondidas)`:"Simulado completo (40 questões, 3h)";
-  $("sims").innerHTML=S.sims.length?S.sims.slice(-5).reverse().map(s=>`<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)"><span>${esc(s.d)}</span><span><b style="color:${s.n>=25?"var(--ok)":"var(--rose)"}">${s.n.toFixed(1).replace(".",",")}</b> / 50</span></div>`).join(""):"Nenhum simulado ainda.";
+  $("sims").innerHTML=S.sims.length?S.sims.slice(-5).reverse().map(s=>`<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)"><span>${esc(s.d)}</span><span><b style="color:${s.n>=25?"var(--ok)":"var(--rose)"}">${s.n.toFixed(1).replace(".",",")}</b> / 50${s.r!=null&&s.r<s.t?` <small class="mute">(${s.r}/${s.t} respondidas)</small>`:""}</span></div>`).join(""):"Nenhum simulado ainda.";
 }
 
 const resumoHTML=(k,open)=>AS[k]?`<details class="res-card" ${open?"open":""}><summary>Resumo · ${esc(AS[k].nome)}</summary><ul>${AS[k].r.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:"";
@@ -432,7 +433,9 @@ function finish(){
   const by={P:[0,0],L:[0,0],E:[0,0]};let nota=0;
   for(const it of run.list){by[it.q.m][1]++;if(it.pick===0){by[it.q.m][0]++;nota+=PESO[it.q.m]}
     if(it.pick!==null)grade(it.q,it.pick===0)}
-  const dt=new Date();S.sims.push({d:dt.toLocaleDateString("pt-BR"),n:nota});save();
+  const resp=run.list.filter(x=>x.pick!==null).length;
+  if(!resp){run=null;save();$("v-res").innerHTML=`<div class="res"><p class="mute">Simulado encerrado</p><h1>Nenhuma questão respondida</h1><p>O tempo acabou ou o simulado foi entregue sem respostas, por isso ele <b>não foi registrado</b> no seu desempenho. Quando puder, faça um simulado completo de uma vez.</p></div><button class="big" data-act="home">Voltar ao início</button>`;show("res");return}
+  const dt=new Date();S.sims.push({d:dt.toLocaleDateString("pt-BR"),n:nota,r:resp,t:run.list.length});save();
   const r=run;run={...r,sim:false,review:true,from:"sim"};resFrom="sim";
   $("v-res").innerHTML=`<div class="res"><p class="mute">Resultado do simulado</p><h1><b style="color:${nota>=25?"var(--ok)":"var(--rose)"}">${nota.toFixed(1).replace(".",",")}</b> / 50</h1>
   <p>${nota>=25?"Acima do mínimo de 25 pontos (50%). Como é cadastro de reserva, quem é chamado depende da classificação: busque o máximo.":"Abaixo do mínimo de 25 pontos (50%). Revise os erros e repita."}</p></div>
@@ -592,7 +595,7 @@ function exportText(){
    "Por assunto:",...(linhas.length?linhas:["- nenhum ainda"]),
    nunca.length?"Ainda sem respostas: "+nunca.join("; "):"",
    "Provas reais: "+(REAIS.filter(r=>S.reais[r.id]&&S.reais[r.id].fim).map(r=>{const sc=rScore(r,S.reais[r.id]);return r.ano+" = "+sc.k+"/"+sc.t+(Object.keys(sc.err).length?" (erros: "+Object.entries(sc.err).map(([k,n])=>AS[k].nome+" "+n).join(", ")+")":"")}).join("; ")||"nenhuma"),
-   "Simulados: "+(S.sims.length?S.sims.map(s=>s.d+" = "+s.n.toFixed(1).replace(".",",")+"/50").join("; "):"nenhum"),
+   "Simulados: "+(S.sims.length?S.sims.map(s=>s.d+" = "+s.n.toFixed(1).replace(".",",")+"/50"+(s.r!=null?" ("+s.r+"/"+s.t+" respondidas)":"")).join("; "):"nenhum"),
    "Erradas (ids): "+ids.filter(i=>!S.ans[i].ok).join(", ")].filter(Boolean).join("\n");
 }
 document.addEventListener("click",async e=>{

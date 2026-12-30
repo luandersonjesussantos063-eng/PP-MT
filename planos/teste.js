@@ -1,4 +1,4 @@
-import {signIn,verifiedUser,runBillingSandbox} from '../auth.js?v=3.6.1';
+import {signIn,verifiedUser,runBillingSandbox} from '../auth.js?v=3.6.2';
 const el=id=>document.getElementById(id);
 const login=el('login-card'),billing=el('billing-card'),session=el('session-status'),feedback=el('feedback');
 let busy=false;
