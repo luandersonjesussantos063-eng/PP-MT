@@ -91,7 +91,8 @@ label.sw input{width:22px;height:22px;accent-color:var(--rose)}
 
 <section id="v-train" hidden>
 <h2 style="font-size:32px;margin-bottom:6px">Treinar</h2>
-<p class="mute" style="margin-top:0">Escolha a matéria e, se quiser, um assunto. O resumo fica a um toque.</p>
+<button class="big" id="go-smart" style="margin:4px 0 14px">Treino inteligente: 20 questões dos assuntos novos e fracos</button>
+<p class="mute" style="margin-top:0">Ou escolha a matéria e, se quiser, um assunto. O resumo fica a um toque.</p>
 <div class="chips" id="filt"></div>
 <select id="assunto" aria-label="Assunto"></select>
 <label class="sw"><input type="checkbox" id="only-new"> Só questões que ainda não respondi</label>
@@ -101,6 +102,14 @@ label.sw input{width:22px;height:22px;accent-color:var(--rose)}
 </section>
 
 <style>
+.adapt{background:rgba(214,170,60,.12);border-left:4px solid #d6aa3c;padding:10px 12px;border-radius:10px;font-size:15px}
+.mapa{display:grid;gap:6px}
+.mp{display:flex;justify-content:space-between;gap:10px;padding:8px 10px;border-radius:10px;font-size:14px;border:1px solid var(--line)}
+.mp{align-items:center}.mp span{min-width:0}.mp b{font-size:12.5px;text-align:right;flex:0 0 auto;max-width:42%}
+.mp.fraco{background:rgba(220,80,90,.12)}.mp.fraco b{color:var(--rose)}
+.mp.novo{background:rgba(214,170,60,.10)}.mp.novo b{color:#d6aa3c}
+.mp.progresso b{color:inherit;opacity:.85}
+.mp.dominado{opacity:.75}.mp.dominado b{color:var(--ok)}
 .qhead{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute);margin-bottom:10px;flex-wrap:wrap}
 .tag{color:var(--dusk)}
 details.txt{background:var(--card);border-radius:14px;padding:12px 16px;margin-bottom:14px}
@@ -273,9 +282,35 @@ function statsOf(qs){const r=qs.filter(q=>S.ans[q.id]),k=r.filter(q=>S.ans[q.id]
 function weakest(m){
   return Object.keys(AS).filter(k=>!m||AS[k].m===m).map(k=>({k,s:statsOf(Q.filter(q=>asOf(q)===k))})).filter(x=>x.s.n>=3).sort((a,b)=>a.s.p-b.s.p);
 }
+/* ===== Estudo adaptativo: prioriza assuntos novos e fracos; os dominados só voltam como revisão ===== */
+function realErr(){const e={};for(const r of REAIS){const st=S.reais[r.id];if(st&&st.fim){const sc=rScore(r,st);for(const[k,n]of Object.entries(sc.err))e[k]=(e[k]||0)+n}}return e}
+function statusOf(k){const s=statsOf(Q.filter(q=>asOf(q)===k));if(!s.n)return{k,st:"novo",s};if(s.n>=5&&s.p>=85)return{k,st:"dominado",s};if(s.p<70)return{k,st:"fraco",s};return{k,st:"progresso",s}}
+const STN={novo:"Novo",fraco:"Reforçar",progresso:"Em andamento",dominado:"Só revisão"};
+function focoHoje(p){
+  if(!S.foco)S.foco={};
+  if(S.foco[TODAY]&&S.foco[TODAY].every(k=>AS[k]))return S.foco[TODAY];
+  const re=realErr(),plan=p?p.a:[];
+  const sc=Object.keys(AS).map(k=>{const x=statusOf(k);if(x.st==="dominado")return null;
+    let v=(x.st==="novo"?50:x.st==="fraco"?45:20)+(re[k]||0)*15+(plan.includes(k)?8:0)+(AS[k].m==="P"?4:0);
+    if(x.st==="progresso"&&x.s.n<5)v+=10;return{k,v}}).filter(Boolean).sort((a,b)=>b.v-a.v);
+  if(!sc.length)return[];
+  const a=sc[0].k,b=(sc.find(x=>AS[x.k].m!==AS[a].m)||sc[1]||{}).k;
+  S.foco[TODAY]=[a,b].filter(Boolean);for(const d of Object.keys(S.foco))if(d<addDays(TODAY,-14))delete S.foco[d];save();
+  return S.foco[TODAY];
+}
+function sessaoDoDia(as,n){
+  const rev=shuf(dueList()).slice(0,Math.min(5,Math.floor(n/3)));
+  const foco=pickForDay(Q.filter(q=>as.includes(asOf(q))&&!rev.includes(q)),n-rev.length);
+  return shuf([...rev,...foco]);
+}
+function mapaAssuntos(){
+  const ord={fraco:0,novo:1,progresso:2,dominado:3},list=Object.keys(AS).map(statusOf).sort((a,b)=>ord[a.st]-ord[b.st]||AS[a.k].m.localeCompare(AS[b.k].m));
+  return `<div class="mapa">${list.map(x=>`<div class="mp ${x.st}"><span>${esc(AS[x.k].nome)}</span><b>${STN[x.st]}${x.s.n?" · "+x.s.k+"/"+x.s.n:""}</b></div>`).join("")}</div>`;
+}
 function todayIndex(){let i=PLANO.findIndex(p=>p.d===TODAY);if(i<0)i=TODAY<PLANO[0].d?0:PLANO.length-1;return i}
 const FASE={teoria:"Fase 1 · Teoria + questões",questoes:"Fase 2 · Questões",simulado:"Fase 3 · Simulado",revisao:"Fase 3 · Revisão",leve:"Véspera",prova:"Dia da prova"};
 function dayAssuntos(p){
+  if(["teoria","questoes"].includes(p.f)&&p.d===TODAY&&!p.a.includes("*E")){const f=focoHoje(p);if(f.length)return f}
   let a=[];
   for(const k of p.a){
     if(k==="*E")a.push(...Object.keys(AS).filter(x=>AS[x].m==="E"));
@@ -329,7 +364,7 @@ function day(){
     <button class="big ghost" data-v="evo">Ver minha evolução</button>
     <button class="big ghost" data-act="daystart" data-n="10">Resolver mais 10 destes assuntos (opcional)</button>
     ${a.map(k=>resumoHTML(k,false)).join("")}`}
-    else body=`<p class="mute">${p.f==="teoria"?"1º leia o resumo de cada assunto (5 a 10 min). 2º resolva as questões. 3º leia a explicação de cada erro.":"Dia de questões: resolva, leia a explicação de cada erro e volte ao resumo quando errar."}</p>
+    else body=`${p.d===TODAY&&!p.a.includes("*E")?`<p class="adapt">Hoje o app escolheu os assuntos pelo seu desempenho: primeiro os que você ainda não fez ou está errando. Os que você já domina só voltam como revisão${dueList().length?` (${Math.min(dueList().length,Math.floor(n/3),5)} revisões entram junto hoje)`:""}.</p>`:""}<p class="mute">${p.f==="teoria"?"1º leia o resumo de cada assunto (5 a 10 min). 2º resolva as questões. 3º leia a explicação de cada erro.":"Dia de questões: resolva, leia a explicação de cada erro e volte ao resumo quando errar."}</p>
     ${p.a.includes("*E")?`<p class="mute">Hoje é revisão geral: os resumos estão fechados, abra só os que precisar.</p>`:""}
     ${a.map((k,i)=>resumoHTML(k,!p.a.includes("*E")&&i===0)).join("")}
     <p class="mute" style="font-size:14px">${qs.length} questões no banco para esses assuntos · ${s.n} já respondidas${s.n?" · "+s.p+"% de acerto":""}</p>
@@ -466,7 +501,7 @@ document.addEventListener("click",e=>{
   else if(a==="rtrainall"){const r=rOf(realId);realTrain(Object.keys(rScore(r,rState(realId)).err))}
   else if(a==="dprev"){dayIdx--;day()}
   else if(a==="dnext"){dayIdx++;day()}
-  else if(a==="daystart"){const p=PLANO[dayIdx],as=dayAssuntos(p);startList(pickForDay(Q.filter(q=>as.includes(asOf(q))),+b.dataset.n),"day")}
+  else if(a==="daystart"){const p=PLANO[dayIdx],as=dayAssuntos(p);startList(p.d===TODAY?sessaoDoDia(as,+b.dataset.n):pickForDay(Q.filter(q=>as.includes(asOf(q))),+b.dataset.n),"day")}
   else if(a==="rev"||b.id==="go-rev")startList(shuf(dueList()),"home")
   else if(a==="err"||b.id==="go-err")startList(shuf(Q.filter(q=>S.ans[q.id]&&!S.ans[q.id].ok)),"train")
   else if(a==="next"){if(run.i<run.list.length-1){run.i++;quiz()}else if(run.sim)finish();else if(run.review){run=null;home();show("home")}else summary()}
@@ -476,6 +511,7 @@ document.addEventListener("click",e=>{
   else if(a==="review"){if(!run.all)run.all=run.list;run.list=b.dataset.only?run.all.filter(x=>x.pick!==0):run.all;run.i=0;quiz()}
   else if(b.id==="go-train")startTrain();
   else if(b.id==="go-sim")startSim();
+  else if(b.id==="go-smart"){const ks=Object.keys(AS).map(statusOf).filter(x=>x.st!=="dominado").sort((a,b)=>({fraco:0,novo:1,progresso:2}[a.st]-{fraco:0,novo:1,progresso:2}[b.st])).slice(0,4).map(x=>x.k);startList(sessaoDoDia(ks,20),"train")}
 });
 
 
@@ -519,6 +555,7 @@ function evo(){
   const histH=hist.length?`<table><tr><th>Data</th><th>Prova</th><th>Nota</th><th>%</th></tr>${hist.map(h=>`<tr><td>${esc(h[0])}</td><td>${esc(h[1])}</td><td>${h[2]}</td><td style="color:${h[3]>=70?"var(--ok)":"var(--rose)"}">${h[3]}%</td></tr>`).join("")}</table>`:"<p class='mute' style='font-size:14px'>Nenhuma prova real ou simulado corrigido ainda.</p>";
   const tab=estud.slice().reverse().map(d=>`<tr><td>${wd(d)} ${br(d)}</td><td>${S.log[d].n}</td><td>${S.log[d].k}</td><td>${Math.round(S.log[d].k/S.log[d].n*100)}%</td></tr>`).join("");
   $("v-evo").innerHTML=`<h2 style="font-size:34px;margin-bottom:12px">Sua evolução</h2>
+  <div class="ch"><h3>Mapa dos assuntos</h3><p class="mute" style="font-size:14px;margin:0 0 10px">Reforçar e Novo entram primeiro no estudo do dia. Assuntos com 5 ou mais respostas e 85% ou mais de acerto ficam em “Só revisão”: voltam apenas quando a revisão vence.</p>${mapaAssuntos()}</div>
   <div class="stats"><div class="stat"><b>${tot}</b><span>respostas dadas</span></div><div class="stat"><b>${ids.length?Math.round(ok/ids.length*100)+"%":"—"}</b><span>acerto geral</span></div><div class="stat"><b>${seq}</b><span>dia${seq===1?"":"s"} seguido${seq===1?"":"s"}</span></div></div>
   <div class="ch"><h3>Questões por dia</h3><div class="cap" id="c1">Últimos 14 dias · toque numa barra</div>${c1}</div>
   <div class="ch"><h3>Acerto por dia estudado</h3><div class="cap" id="c2">Meta: ficar acima de 70% · toque num ponto</div>${c2}</div>

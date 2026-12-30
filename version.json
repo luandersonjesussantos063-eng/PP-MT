@@ -1,7 +1,7 @@
 {
-  "version": "3.6.2",
+  "version": "3.6.3",
   "published_from": "PP-MT/main",
-  "purpose": "Lucas: simulado sem respostas não é mais registrado como 0; histórico mostra quantas foram respondidas",
+  "purpose": "Lucas: estudo adaptativo (prioriza assuntos novos e fracos; dominados só como revisão), mapa dos assuntos e treino inteligente",
   "updated_at": "2026-12-30",
   "public_study": true
 }
