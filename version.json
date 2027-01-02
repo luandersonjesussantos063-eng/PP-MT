@@ -1,7 +1,7 @@
 {
-  "version": "3.6.3",
+  "version": "3.6.4",
   "published_from": "PP-MT/main",
-  "purpose": "Lucas: estudo adaptativo (prioriza assuntos novos e fracos; dominados só como revisão), mapa dos assuntos e treino inteligente",
-  "updated_at": "2026-12-30",
+  "purpose": "Lucas: alternativas embaralhadas a cada vez que a questão aparece (a correta muda de letra na revisão)",
+  "updated_at": "2027-01-02",
   "public_study": true
 }

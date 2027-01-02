@@ -380,6 +380,13 @@ function day(){
   <h2 style="font-size:28px;margin-bottom:12px">${esc(dayTitle(p))}</h2>${body}`;
   show("day");
 }
+// Embaralha as alternativas a cada vez que a questão aparece; a correta nunca fica na mesma letra da vez anterior.
+function ordem(id){
+  if(!S.lp||typeof S.lp!=="object")S.lp={};
+  const o=[0,1,2,3];for(let i=3;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}
+  const ant=S.lp[id]!=null?S.lp[id]:window.LRV_ORDEM(id).indexOf(0);
+  if(o.indexOf(0)===ant){const t=(ant+1+Math.floor(Math.random()*3))%4;[o[ant],o[t]]=[o[t],o[ant]]}
+  S.lp[id]=o.indexOf(0);return o}
 function pickForDay(qs,n){
   /* Quem já acerta 85% ou mais nestes assuntos recebe primeiro as questões difíceis (d:3). */
   const sx=statsOf(qs),forte=sx.n>=8&&sx.p>=85;
@@ -400,7 +407,7 @@ function trainView(){
 
 function startList(qs,from){
   if(!qs.length){$("v-quiz").innerHTML=`<h2 style="font-size:28px">Nada para resolver aqui</h2><p class="mute">Você já respondeu tudo neste filtro, ou não há erros e revisões pendentes.</p><button class="big" data-act="home">Voltar</button>`;run=null;show("quiz");return}
-  run={sim:false,from,list:qs.map(q=>({q,o:window.LRV_ORDEM(q.id),pick:null})),i:0};quiz();
+  run={sim:false,from,list:qs.map(q=>({q,o:ordem(q.id),pick:null})),i:0};quiz();
 }
 function startTrain(){
   let qs=Q;const a=$("assunto").value;
@@ -416,7 +423,7 @@ function startSim(){
   const txs=[...new Set(Q.filter(q=>q.x).map(q=>q.x))];
   const tx=txs[Math.random()*txs.length|0],pt=Q.filter(q=>q.m==="P"&&q.x===tx),pa=shuf(Q.filter(q=>q.m==="P"&&!q.x));
   const sel=[...pt.slice(0,10),...pa.slice(0,Math.max(0,10-pt.length)),...shuf(Q.filter(q=>q.m==="L")).slice(0,10),...shuf(Q.filter(q=>q.m==="E")).slice(0,20)];
-  run={sim:true,list:sel.map(q=>({q,o:window.LRV_ORDEM(q.id),pick:null})),i:0,end:Date.now()+3*3600e3};
+  run={sim:true,list:sel.map(q=>({q,o:ordem(q.id),pick:null})),i:0,end:Date.now()+3*3600e3};
   saveSim();startClock();quiz();
 }
 function startClock(){
