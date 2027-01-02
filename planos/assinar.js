@@ -1,4 +1,4 @@
-import {signIn,verifiedUser,runMonthlyBilling} from '../auth.js?v=3.6.5';
+import {signIn,verifiedUser,runMonthlyBilling} from '../auth.js?v=3.6.6';
 import {loginWithGoogle,myPremiumOffers} from '../account-services.js?v=2.20.4';
 
 const $=id=>document.getElementById(id);

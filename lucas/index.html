@@ -148,7 +148,7 @@ details.txt p{margin:10px 0;font-size:15px}
 <section id="v-res" hidden></section>
 <section id="v-provas" hidden>
 <h2 style="font-size:34px">Provas reais</h2>
-<p class="mute">Questões que já caíram, aplicadas pela Selecon em Lucas do Rio Verde. Abra a prova original, marque suas respostas na folha abaixo e o app corrige pelo gabarito oficial e mostra em que assunto você errou.</p>
+<p class="mute">Provas que a Selecon já aplicou, em Lucas do Rio Verde e em outras cidades de MT para cargos parecidos. Abra a prova original, marque suas respostas na folha abaixo e o app corrige pelo gabarito oficial e mostra em que assunto você errou.</p>
 <div id="reais"></div>
 <details class="res-card" style="margin-top:14px"><summary>Como fazer (e por que a prova abre em PDF)</summary><ul>
 <li>Toque em “Abrir prova” e deixe o PDF aberto em outra aba. Volte aqui para marcar.</li>
@@ -563,7 +563,7 @@ function evo(){
   const asH=as.length?as.map(x=>`<div class="bar"><header><span>${esc(AS[x.k].nome)}</span><span class="mute">${x.s.k}/${x.s.n} · ${x.s.p}%</span></header><div class="tr"><i style="width:${x.s.p}%;background:${x.s.p>=70?"var(--ok)":"var(--rose)"}"></i></div></div>`).join(""):"<p class='mute'>Sem respostas ainda.</p>";
   const nunca=Object.keys(AS).length-as.length;
   // provas reais e simulados
-  const hist=[...REAIS.flatMap(r=>((S.reais[r.id]||{}).h||[]).map(h=>[h.d,`Prova real ${r.ano}`,`${h.k}/${h.t}`,Math.round(h.k/h.t*100)])),...S.sims.map(s=>[s.d,"Simulado do app",s.n.toFixed(1).replace(".",",")+"/50",Math.round(s.n/50*100)])];
+  const hist=[...REAIS.flatMap(r=>((S.reais[r.id]||{}).h||[]).map(h=>[h.d,`Prova ${rLab(r)}`,`${h.k}/${h.t}`,Math.round(h.k/h.t*100)])),...S.sims.map(s=>[s.d,"Simulado do app",s.n.toFixed(1).replace(".",",")+"/50",Math.round(s.n/50*100)])];
   const histH=hist.length?`<table><tr><th>Data</th><th>Prova</th><th>Nota</th><th>%</th></tr>${hist.map(h=>`<tr><td>${esc(h[0])}</td><td>${esc(h[1])}</td><td>${h[2]}</td><td style="color:${h[3]>=70?"var(--ok)":"var(--rose)"}">${h[3]}%</td></tr>`).join("")}</table>`:"<p class='mute' style='font-size:14px'>Nenhuma prova real ou simulado corrigido ainda.</p>";
   const tab=estud.slice().reverse().map(d=>`<tr><td>${wd(d)} ${br(d)}</td><td>${S.log[d].n}</td><td>${S.log[d].k}</td><td>${Math.round(S.log[d].k/S.log[d].n*100)}%</td></tr>`).join("");
   $("v-evo").innerHTML=`<h2 style="font-size:34px;margin-bottom:12px">Sua evolução</h2>
@@ -587,12 +587,15 @@ function rScore(r,st){
     const mm=AS[as].m;by[mm][1]++;t++;if(ok){by[mm][0]++;k++}else err[as]=(err[as]||0)+1});
   return{k,t,by,err,fk,ft};
 }
+const rLab=r=>r.cid?`${r.cid} ${r.ano}`:`Lucas ${r.ano}`;
 function provas(){
-  $("reais").innerHTML=REAIS.map(r=>{const st=S.reais[r.id],marc=st?Object.keys(st.p).length:0;
+  const card=r=>{const st=S.reais[r.id],marc=st?Object.keys(st.p).length:0;
     let last="";
     if(st&&st.fim){const sc=rScore(r,st);last=`<div class="last">Última correção (${esc(st.fim)}): <b style="color:${sc.k/sc.t>=.7?"var(--ok)":"var(--rose)"}">${sc.k}/${sc.t}</b> no que cai em 2027${st.h.length>1?` · ${st.h.length} tentativas`:""}</div>`}
     else if(marc)last=`<div class="last">Em andamento: ${marc}/${r.q.length} marcadas</div>`;
-    return `<div class="rc"><h3>${esc(r.nome)}</h3><p>${esc(r.sub)}</p>${last}<div class="row"><a href="${r.pdf}" target="_blank" rel="noopener">Abrir prova (PDF)</a><button data-act="real" data-r="${r.id}">${st&&st.fim?"Ver correção":marc?"Continuar folha":"Folha de respostas"}</button></div></div>`}).join("");
+    return `<div class="rc"><h3>${esc(r.nome)}</h3><p>${esc(r.sub)}</p>${last}<div class="row"><a href="${r.pdf}" target="_blank" rel="noopener">Abrir prova (PDF)</a><button data-act="real" data-r="${r.id}">${st&&st.fim?"Ver correção":marc?"Continuar folha":"Folha de respostas"}</button></div></div>`};
+  const lu=REAIS.filter(r=>!r.cid),ou=REAIS.filter(r=>r.cid);
+  $("reais").innerHTML=`<div class="sec">Lucas do Rio Verde</div>${lu.map(card).join("")}`+(ou.length?`<div class="sec">Selecon em outras cidades de MT</div><p class="mute" style="font-size:14px;margin-top:0">Mesma banca, cargos parecidos (TAE, Secretário Escolar, Assistente Administrativo). Servem para pegar o jeito de cobrar da Selecon. Questões de assunto fora do seu edital aparecem marcadas e não entram na nota.</p>${ou.map(card).join("")}`:"");
   show("provas");
 }
 function realView(){
@@ -643,7 +646,7 @@ function exportText(){
    `Respondidas: ${ids.length} de ${Q.length} · acerto geral: ${ids.length?Math.round(ok/ids.length*100)+"%":"—"} · revisões pendentes: ${dueList().length}`,
    "Por assunto:",...(linhas.length?linhas:["- nenhum ainda"]),
    nunca.length?"Ainda sem respostas: "+nunca.join("; "):"",
-   "Provas reais: "+(REAIS.filter(r=>S.reais[r.id]&&S.reais[r.id].fim).map(r=>{const sc=rScore(r,S.reais[r.id]);return r.ano+" = "+sc.k+"/"+sc.t+(Object.keys(sc.err).length?" (erros: "+Object.entries(sc.err).map(([k,n])=>AS[k].nome+" "+n).join(", ")+")":"")}).join("; ")||"nenhuma"),
+   "Provas reais: "+(REAIS.filter(r=>S.reais[r.id]&&S.reais[r.id].fim).map(r=>{const sc=rScore(r,S.reais[r.id]);return rLab(r)+" = "+sc.k+"/"+sc.t+(Object.keys(sc.err).length?" (erros: "+Object.entries(sc.err).map(([k,n])=>AS[k].nome+" "+n).join(", ")+")":"")}).join("; ")||"nenhuma"),
    "Simulados: "+(S.sims.length?S.sims.map(s=>s.d+" = "+s.n.toFixed(1).replace(".",",")+"/50"+(s.r!=null?" ("+s.r+"/"+s.t+" respondidas)":"")).join("; "):"nenhum"),
    "Erradas (ids): "+ids.filter(i=>!S.ans[i].ok).join(", ")].filter(Boolean).join("\n");
 }

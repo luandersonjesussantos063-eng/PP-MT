@@ -1,7 +1,7 @@
 {
-  "version": "3.6.5",
+  "version": "3.6.6",
   "published_from": "PP-MT/main",
-  "purpose": "Lucas: simulado prioriza textos e questões que ainda não caíram em simulado; alternativas embaralhadas a cada aparição",
+  "purpose": "Lucas: 5 provas Selecon de outras cidades de MT (gabarito oficial) e 75 inéditas no padrão da banca",
   "updated_at": "2027-01-02",
   "public_study": true
 }
