@@ -417,12 +417,16 @@ function startTrain(){
   startList(shuf(qs),"train");
 }
 
+function simUso(){if(!S.simu||typeof S.simu!=="object")S.simu={q:{},x:{}};S.simu.q=S.simu.q||{};S.simu.x=S.simu.x||{};return S.simu}
 function startSim(){
   const saved=loadSim();
   if(saved){run=saved;startClock();if(run.end<=Date.now())finish();else quiz();return}
-  const txs=[...new Set(Q.filter(q=>q.x).map(q=>q.x))];
-  const tx=txs[Math.random()*txs.length|0],pt=Q.filter(q=>q.m==="P"&&q.x===tx),pa=shuf(Q.filter(q=>q.m==="P"&&!q.x));
-  const sel=[...pt.slice(0,10),...pa.slice(0,Math.max(0,10-pt.length)),...shuf(Q.filter(q=>q.m==="L")).slice(0,10),...shuf(Q.filter(q=>q.m==="E")).slice(0,20)];
+  // Prioriza textos e questões que ainda não caíram em simulado; só repete quando o banco esgotar.
+  const U=simUso(),uq=id=>U.q[id]||0,ut=t=>U.x[t]||0;
+  const menos=(arr,n)=>shuf(arr).sort((a,b)=>uq(a.id)-uq(b.id)).slice(0,n);
+  const txs=shuf([...new Set(Q.filter(q=>q.x).map(q=>q.x))]).sort((a,b)=>ut(a)-ut(b));
+  const tx=txs[0],pt=Q.filter(q=>q.m==="P"&&q.x===tx),pa=Q.filter(q=>q.m==="P"&&!q.x);
+  const sel=[...pt.slice(0,10),...menos(pa,Math.max(0,10-pt.length)),...menos(Q.filter(q=>q.m==="L"),10),...menos(Q.filter(q=>q.m==="E"),20)];
   run={sim:true,list:sel.map(q=>({q,o:ordem(q.id),pick:null})),i:0,end:Date.now()+3*3600e3};
   saveSim();startClock();quiz();
 }
@@ -476,6 +480,7 @@ function finish(){
   for(const it of run.list){by[it.q.m][1]++;if(it.pick===0){by[it.q.m][0]++;nota+=PESO[it.q.m]}
     if(it.pick!==null)grade(it.q,it.pick===0)}
   const resp=run.list.filter(x=>x.pick!==null).length;
+  if(resp){const U=simUso();for(const x of new Set(run.list.map(it=>it.q.x).filter(Boolean)))U.x[x]=(U.x[x]||0)+1;for(const it of run.list)U.q[it.q.id]=(U.q[it.q.id]||0)+1}
   if(!resp){run=null;save();$("v-res").innerHTML=`<div class="res"><p class="mute">Simulado encerrado</p><h1>Nenhuma questão respondida</h1><p>O tempo acabou ou o simulado foi entregue sem respostas, por isso ele <b>não foi registrado</b> no seu desempenho. Quando puder, faça um simulado completo de uma vez.</p></div><button class="big" data-act="home">Voltar ao início</button>`;show("res");return}
   const dt=new Date();S.sims.push({d:dt.toLocaleDateString("pt-BR"),n:nota,r:resp,t:run.list.length});save();
   const r=run;run={...r,sim:false,review:true,from:"sim"};resFrom="sim";

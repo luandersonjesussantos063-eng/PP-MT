@@ -1,7 +1,7 @@
 {
-  "version": "3.6.4",
+  "version": "3.6.5",
   "published_from": "PP-MT/main",
-  "purpose": "Lucas: alternativas embaralhadas a cada vez que a questão aparece (a correta muda de letra na revisão)",
+  "purpose": "Lucas: simulado prioriza textos e questões que ainda não caíram em simulado; alternativas embaralhadas a cada aparição",
   "updated_at": "2027-01-02",
   "public_study": true
 }
